@@ -1784,8 +1784,8 @@
       "state": "NH",
       "kind": "completed_recount",
       "authority": "New Hampshire Secretary of State",
-      "status": "Unofficial recount totals",
-      "summary": "The Secretary of State posted original and recount totals for this 2-seat district. Paul C. Paone led Pam Brown by 2 before the recount. Paul C. Paone leads Pam Brown by 1 after the recount.",
+      "status": "Unofficial recount totals. The Ballot Law Commission resolved the appeal on November 23",
+      "summary": "The Secretary of State’s original returns put Paul C. Paone 2 votes ahead of Pam Brown for the second seat. The recount narrowed that lead to 1 vote. On November 23, the New Hampshire Ballot Law Commission reviewed nine challenged ballots, reversed four determinations and declared Paone the winner of the second seat. The reversals offset and the district totals held.",
       "contests": [
         {
           "contest": "New Hampshire House, Rockingham District 14",
@@ -1797,7 +1797,7 @@
           "scope": "Full contest",
           "before": "Paul C. Paone 2,086; Pam Brown 2,084; Kenneth L. Weyler 2,159; Write-Ins 16",
           "after": "Paul C. Paone 2,085; Pam Brown 2,084; Kenneth L. Weyler 2,159; Write-Ins 16",
-          "change": "Paul C. Paone led Pam Brown by 2 before the recount. Paul C. Paone leads Pam Brown by 1 after the recount."
+          "change": "Paone led by 2 votes before the recount and by 1 afterward. The commission’s decision left the final one-vote margin intact."
         }
       ],
       "sources": [
@@ -1805,9 +1805,17 @@
           "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-house-rockingham.xlsx",
           "title": "Rockingham House returns, District 14",
           "publisher": "New Hampshire Secretary of State",
-          "version": "Original and recount columns",
+          "version": "Original, recount and Ballot Law Commission decision columns",
           "sha256": null,
-          "checked_at": "2026-11-19T14:15:39Z"
+          "checked_at": "2026-12-01T13:39:00Z"
+        },
+        {
+          "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/blc-minutes-draft-11.23.26.pdf",
+          "title": "November 23 Ballot Law Commission draft minutes",
+          "publisher": "New Hampshire Ballot Law Commission",
+          "version": "Draft minutes",
+          "sha256": null,
+          "checked_at": "2026-12-01T13:39:00Z"
         }
       ],
       "dates": {
@@ -1816,10 +1824,11 @@
         "effective": null,
         "printed": null,
         "first_observed": "2026-11-19",
-        "last_checked": "2026-11-19T14:15:39Z"
+        "last_checked": "2026-12-01T13:39:00Z"
       },
       "caveats": [
-        "Publication and completion dates are not stated in the workbook."
+        "Publication and completion dates are not stated in the workbook.",
+        "The commission’s draft minutes date the appeal decision to November 23, 2026. The minutes omit a publication date and a separate certification of the full contest."
       ]
     },
     {
@@ -7166,6 +7175,280 @@
       },
       "caveats": [
         "The signed statements identify the elected candidates. Prior totals and summarized certified margins are not stated in those statements. The commission separately provides ward-level tabulations."
+      ]
+    },
+    {
+      "id": "NH-2026-12-01-cheshire-18-recount",
+      "state": "NH",
+      "kind": "completed_recount",
+      "status": "Unofficial completed recount totals",
+      "authority": "New Hampshire Secretary of State",
+      "summary": "The Secretary of State published original and recount tallies for both seats. Sherman’s lead over Qualey for the second seat narrowed from 3 votes to 1.",
+      "contests": [
+        {
+          "contest": "New Hampshire House, Cheshire District 18",
+          "coverage": "State legislative chamber coverage",
+          "coverage_path": "/down-ballot/legislatures/",
+          "race_path": null,
+          "candidates": "Allen Davis, Rory Lovett Sherman, Rita Mattson, Jim Qualey",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": "Allen Davis 2,879; Rory Lovett Sherman 2,869; Rita Mattson 2,808; Jim Qualey 2,866; write-ins 7",
+          "after": "Allen Davis 2,878; Rory Lovett Sherman 2,869; Rita Mattson 2,810; Jim Qualey 2,868; write-ins 10",
+          "change": "Sherman’s lead over Qualey for the second seat narrowed from 3 votes to 1."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-house-cheshire.xlsx",
+          "title": "Cheshire District 18 original returns and recount worksheet",
+          "publisher": "New Hampshire Secretary of State",
+          "version": "Original and recount totals",
+          "sha256": null,
+          "checked_at": "2026-12-01T13:39:00Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": null,
+        "printed": null,
+        "first_observed": "2026-12-01",
+        "last_checked": "2026-12-01T13:39:00Z"
+      },
+      "caveats": [
+        "Publication and completion dates are not stated in the workbook."
+      ]
+    },
+    {
+      "id": "NH-2026-12-01-hillsborough-44-recount",
+      "state": "NH",
+      "kind": "completed_recount",
+      "status": "Unofficial completed recount totals",
+      "authority": "New Hampshire Secretary of State",
+      "summary": "The Secretary of State published original and recount tallies for both seats. Mazur’s lead over Jones for the second seat narrowed from 59 votes to 58.",
+      "contests": [
+        {
+          "contest": "New Hampshire House, Hillsborough District 44",
+          "coverage": "State legislative chamber coverage",
+          "coverage_path": "/down-ballot/legislatures/",
+          "race_path": null,
+          "candidates": "Chris Conroy, Bob Jones, Ross Berry, Lisa Mazur",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": "Chris Conroy 5,973; Bob Jones 5,642; Ross Berry 5,359; Lisa Mazur 5,701; write-ins 2",
+          "after": "Chris Conroy 5,976; Bob Jones 5,646; Ross Berry 5,359; Lisa Mazur 5,704; write-ins 4",
+          "change": "Mazur’s lead over Jones for the second seat narrowed from 59 votes to 58."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sos.nh.gov/sites/g/files/ehbemt561/files/media/media_document/2026-ge-house-hillsborough.xlsx",
+          "title": "Hillsborough District 44 original returns and recount worksheet",
+          "publisher": "New Hampshire Secretary of State",
+          "version": "Original and recount totals",
+          "sha256": null,
+          "checked_at": "2026-12-01T13:39:00Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": null,
+        "printed": null,
+        "first_observed": "2026-12-01",
+        "last_checked": "2026-12-01T13:39:00Z"
+      },
+      "caveats": [
+        "Publication and completion dates are not stated in the workbook."
+      ]
+    },
+    {
+      "id": "AK-2026-11-30-house-30-recount",
+      "state": "AK",
+      "kind": "completed_recount",
+      "status": "Completed recount. Revised result listed as unofficial pending verification of amended certification",
+      "authority": "Alaska Division of Elections",
+      "summary": "The Division of Elections completed the ranked-choice recount on November 30. Doug Massie and Kevin J. McCabe each gained one vote in the final round. Massie’s three-vote lead held.",
+      "contests": [
+        {
+          "contest": "Alaska House District 30",
+          "coverage": "State legislative chamber coverage",
+          "coverage_path": "/down-ballot/legislatures/",
+          "race_path": null,
+          "candidates": "Doug Massie, Kevin J. McCabe, Sandra D. Loomis",
+          "scope_kind": "full_contest",
+          "scope": "Full contest, final ranked-choice round",
+          "before": "Doug Massie 3,195; Kevin J. McCabe 3,192",
+          "after": "Doug Massie 3,196; Kevin J. McCabe 3,193",
+          "change": "Massie’s margin held at 3 votes."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.elections.alaska.gov/wp-content/uploads/2026/11/HD30-Recount.pdf",
+          "title": "November 30 House District 30 ranked-choice recount",
+          "publisher": "Alaska Division of Elections",
+          "version": "November 30 recount tabulation",
+          "sha256": null,
+          "checked_at": "2026-12-01T13:39:00Z"
+        },
+        {
+          "url": "https://www.elections.alaska.gov/enr/26GENR/results/RCV-HD30.pdf",
+          "title": "November 23 House District 30 ranked-choice results",
+          "publisher": "Alaska Division of Elections",
+          "version": "November 23 original tabulation",
+          "sha256": null,
+          "checked_at": "2026-12-01T13:39:00Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": "2026-11-30",
+        "certified": null,
+        "printed": "November 30, 2026, 4:48:37 p.m. (time zone not stated)",
+        "first_observed": "2026-12-01",
+        "last_checked": "2026-12-01T13:39:00Z"
+      },
+      "caveats": [
+        "The division’s recount report is labeled “Official results.” A separate amended certification and the report’s publication date are not stated in the cited records."
+      ]
+    },
+    {
+      "id": "CA-2026-12-01-riverside-county-certification",
+      "state": "CA",
+      "kind": "local_certification",
+      "status": "Riverside County returns certified",
+      "authority": "Riverside County Registrar of Voters",
+      "group_title": "Riverside County, six U.S. House districts",
+      "summary": "The Registrar of Voters posted certified November 3 returns in Update 28. The county return covers every precinct in CA-39. The Secretary of State’s districtwide results remain unofficial.",
+      "contests": [
+        {
+          "contest": "U.S. House, California District 23",
+          "coverage": "U.S. House race page",
+          "coverage_path": "/house/",
+          "race_path": "/house/ca-23/",
+          "candidates": "Jay Obernolte, Tessa Lynn Hodge",
+          "scope_kind": "local_unit",
+          "scope": "Riverside County return only; not a district total",
+          "before": "Jay Obernolte 8,197; Tessa Lynn Hodge 5,816",
+          "after": "Jay Obernolte 8,199; Tessa Lynn Hodge 5,816",
+          "change": "Obernolte’s Riverside margin rose from 2,381 to 2,383."
+        },
+        {
+          "contest": "U.S. House, California District 25",
+          "coverage": "U.S. House race page",
+          "coverage_path": "/house/",
+          "race_path": "/house/ca-25/",
+          "candidates": "Raul Ruiz, Joe Males",
+          "scope_kind": "local_unit",
+          "scope": "Riverside County return only; not a district total",
+          "before": "Raul Ruiz 117,466; Joe Males 60,734",
+          "after": "Raul Ruiz 117,473; Joe Males 60,734",
+          "change": "Ruiz’s Riverside margin rose from 56,732 to 56,739."
+        },
+        {
+          "contest": "U.S. House, California District 35",
+          "coverage": "U.S. House race page",
+          "coverage_path": "/house/",
+          "race_path": "/house/ca-35/",
+          "candidates": "Norma J. Torres, Mike Cargile",
+          "scope_kind": "local_unit",
+          "scope": "Riverside County return only; not a district total",
+          "before": "Norma J. Torres 27,918; Mike Cargile 21,023",
+          "after": "Norma J. Torres 27,919; Mike Cargile 21,023",
+          "change": "Torres’s Riverside margin rose from 6,895 to 6,896."
+        },
+        {
+          "contest": "U.S. House, California District 39",
+          "coverage": "U.S. House race page",
+          "coverage_path": "/house/",
+          "race_path": "/house/ca-39/",
+          "candidates": "Mark Takano, Steve Manos",
+          "scope_kind": "local_unit",
+          "scope": "Riverside County certification covers all 210 CA-39 precincts. The figures are not a statewide total.",
+          "before": "Mark Takano 138,270; Steve Manos 60,688",
+          "after": "Mark Takano 138,279; Steve Manos 60,690",
+          "change": "Takano’s margin rose from 77,582 to 77,589."
+        },
+        {
+          "contest": "U.S. House, California District 40",
+          "coverage": "U.S. House race page",
+          "coverage_path": "/house/",
+          "race_path": "/house/ca-40/",
+          "candidates": "Ken Calvert, Young Kim",
+          "scope_kind": "local_unit",
+          "scope": "Riverside County return only; not a district total",
+          "before": "Ken Calvert 84,583; Young Kim 75,602",
+          "after": "Ken Calvert 84,584; Young Kim 75,604",
+          "change": "Calvert’s Riverside margin moved from 8,981 to 8,980."
+        },
+        {
+          "contest": "U.S. House, California District 48",
+          "coverage": "U.S. House race page",
+          "coverage_path": "/house/",
+          "race_path": "/house/ca-48/",
+          "candidates": "Marni von Wilpert, Jim Desmond",
+          "scope_kind": "local_unit",
+          "scope": "Riverside County return only; not a district total",
+          "before": "Marni von Wilpert 81,361; Jim Desmond 58,528",
+          "after": "Marni von Wilpert 81,368; Jim Desmond 58,531",
+          "change": "Von Wilpert’s Riverside margin rose from 22,833 to 22,837."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://voteinfo.net/november-3-2026-general-election",
+          "title": "Riverside County general election certification posting",
+          "publisher": "Riverside County Registrar of Voters",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-01T13:39:00Z"
+        },
+        {
+          "url": "https://voteinfo.net/sites/g/files/aldnop371/files/ElectionResults/2026/Nov30/ElectionSummaryReportRPT_Nov3_Update28.pdf",
+          "title": "Riverside County final certified election results",
+          "publisher": "Riverside County Registrar of Voters",
+          "version": "Update 28",
+          "sha256": null,
+          "checked_at": "2026-12-01T13:39:00Z"
+        },
+        {
+          "url": "https://voteinfo.net/sites/g/files/aldnop371/files/ElectionResults/2026/Nov25/ElectionSummaryReportRPT-27.pdf",
+          "title": "Riverside County semi-final election results",
+          "publisher": "Riverside County Registrar of Voters",
+          "version": "Update 27",
+          "sha256": null,
+          "checked_at": "2026-12-01T13:39:00Z"
+        },
+        {
+          "url": "https://www.livevoterturnout.com/ENR/riversidecaenr/12/en/Index_12.html",
+          "title": "County-linked final certified results portal",
+          "publisher": "Riverside County Registrar of Voters",
+          "version": "November 30, 2026 update",
+          "sha256": null,
+          "checked_at": "2026-12-01T13:39:00Z"
+        },
+        {
+          "url": "https://electionresults.sos.ca.gov/returns/us-rep/district/39",
+          "title": "CA-39 districtwide results and county list",
+          "publisher": "California Secretary of State",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-01T13:39:00Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": null,
+        "printed": null,
+        "first_observed": "2026-12-01",
+        "last_checked": "2026-12-01T13:39:00Z"
+      },
+      "certification_date_unstated": true,
+      "caveats": [
+        "The portal shows a November 30, 2026 update at 8:17:49 p.m. (time zone not stated). The county does not state a separate publication or certification-signature date."
       ]
     }
   ]
