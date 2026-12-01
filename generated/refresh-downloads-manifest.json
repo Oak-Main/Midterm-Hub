@@ -12,10 +12,10 @@
     {
       "name": "midterm-watch-sources-2026-10-20.json",
       "format": "JSON",
-      "records": 260,
-      "description": "Source URLs, source vintages, research dates and limitations; includes separately dated November 2 updates. Includes separately dated Kansas poll-hours sources checked November 3, 2026 UTC. Includes separately dated Louisiana and Mississippi runoff sources checked November 15, 2026.",
-      "bytes": 86246,
-      "sha256": "2d48b5185833131103a268c91727b4ed425131693459c57af04187b038305328"
+      "records": 261,
+      "description": "Source URLs, source vintages, research dates and limitations; includes separately dated November 2 updates. Includes separately dated Kansas poll-hours sources checked November 3, 2026 UTC. Includes separately dated Louisiana and Mississippi runoff sources checked November 15, 2026. Includes the November 30 Mississippi general runoff notice.",
+      "bytes": 86858,
+      "sha256": "fd88e2ed76bbecc70ec538549838bf79bace44a2dc67eca81191889cec031b80"
     },
     {
       "name": "midterm-watch-house-2026-10-20.csv",
