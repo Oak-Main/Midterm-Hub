@@ -183,8 +183,13 @@ test('Louisiana runoff guidance links to the ballot and parish locations and kee
 });
 
 test('built runoff desk and linked guides show the local next actions', { skip: freshExport ? false : 'no fresh static export' }, () => {
-  const readExport = path => readFileSync(new URL('../../out/' + path + '/index.html', import.meta.url), 'utf8')
-    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, '');
+  const readExport = path => {
+    const html = readFileSync(new URL('../../out/' + path + '/index.html', import.meta.url), 'utf8');
+    const mainStart = html.indexOf('<main id="main">');
+    const mainEnd = html.indexOf('</main>', mainStart);
+    assert.ok(mainStart >= 0 && mainEnd > mainStart, path);
+    return html.slice(mainStart, mainEnd);
+  };
   const home = readFileSync(new URL('../../out/index.html', import.meta.url), 'utf8');
   const card = state => {
     const start = home.indexOf('data-state="' + state + '" data-runoff-phase=');
