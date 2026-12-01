@@ -37163,7 +37163,7 @@
       "voting_window": {
         "kind": "advance_voting",
         "first_day": "2026-11-23",
-        "first_day_note": "Starts as soon as possible and no later than November 23; Fulton County lists November 21.",
+        "first_day_note": "The schedule called for advance voting to start by November 23. Fulton County listed November 21 as its first day for a possible runoff.",
         "last_day": "2026-11-27",
         "last_day_conflict": [
           "2026-11-25",
@@ -37213,7 +37213,7 @@
       "voting_window": {
         "kind": "in_person_absentee",
         "first_day": null,
-        "first_day_note": "The Secretary of State calendar gives no first day for runoff in-person absentee voting; ask your circuit clerk.",
+        "first_day_note": "The Secretary of State calendar did not specify the first day for runoff in-person absentee voting.",
         "last_day": "2026-11-28",
         "last_day_time": "noon",
         "hours_note": "Circuit clerks' offices were open 8 a.m.\u2013noon on Saturdays November 21 and November 28 for runoff absentee voting.",
