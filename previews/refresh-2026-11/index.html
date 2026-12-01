@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runoff desk refresh · preview review · Midterm Watch</title>
+<meta name="robots" content="noindex">
+<style>
+  @font-face { font-family: "MW Serif"; src: url("after/assets/fonts/fraunces-latin.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+  @font-face { font-family: "MW Sans"; src: url("after/assets/fonts/dm-sans-latin.woff2") format("woff2"); font-weight: 100 1000; font-display: swap; }
+  :root {
+    --cream:#f5f4f2; --paper:#fbfaf8; --ink:#0f1c33; --navy:#0f2f66; --navy-deep:#0a1f45;
+    --red:#b1222f; --gold:#f0c844; --line:#d7d4cc; --muted:#57607a; --sans:"MW Sans",system-ui,sans-serif;
+    --serif:"MW Serif",Georgia,serif; --mono:ui-monospace,Consolas,monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--navy-deep); color:var(--cream); font-family:var(--sans); font-size:15px; line-height:1.5; }
+  a { color: inherit; }
+  .top { border-bottom:1px solid rgba(255,255,255,.14); }
+  .top__in { max-width:1560px; margin:0 auto; padding:14px 22px; display:flex; flex-wrap:wrap; align-items:center; gap:14px 22px; }
+  .brand { display:flex; align-items:center; gap:10px; text-decoration:none; }
+  .brand b { font-family:var(--serif); font-size:19px; letter-spacing:-.02em; }
+  .badge { font-family:var(--mono); font-size:10px; letter-spacing:.12em; text-transform:uppercase; padding:5px 9px; border:1px solid rgba(255,255,255,.28); border-radius:2px; color:rgba(245,244,242,.82); }
+  .badge--live { border-color:rgba(240,200,68,.6); color:var(--gold); }
+  .top__meta { margin-left:auto; display:flex; gap:18px; font-size:11.5px; color:rgba(245,244,242,.6); letter-spacing:.04em; }
+
+  .bar { position:sticky; top:0; z-index:20; background:rgba(10,31,69,.92); backdrop-filter:blur(8px); border-bottom:1px solid rgba(255,255,255,.14); }
+  .bar__in { max-width:1560px; margin:0 auto; padding:10px 22px; display:flex; flex-wrap:wrap; align-items:center; gap:10px 18px; }
+  .seg { display:inline-flex; border:1px solid rgba(255,255,255,.22); border-radius:3px; overflow:hidden; }
+  .seg button { padding:8px 13px; font-size:12.5px; font-weight:700; color:rgba(245,244,242,.72); background:transparent; border:0; cursor:pointer; min-height:38px; }
+  .seg button + button { border-left:1px solid rgba(255,255,255,.18); }
+  .seg button[aria-pressed="true"] { background:var(--cream); color:var(--navy-deep); }
+  .seg__label { font-size:10px; letter-spacing:.16em; text-transform:uppercase; color:rgba(245,244,242,.5); margin-right:-8px; }
+  .bar__spacer { flex:1; }
+  .hint { font-size:11.5px; color:rgba(245,244,242,.55); }
+  kbd { font-family:var(--mono); font-size:10px; border:1px solid rgba(255,255,255,.3); border-bottom-width:2px; border-radius:3px; padding:1px 4px; }
+
+  .main { max-width:1560px; margin:0 auto; padding:22px; display:grid; gap:22px; grid-template-columns:minmax(0,1fr); }
+  @media (min-width:1180px) { .main { grid-template-columns:minmax(0,1fr) 340px; align-items:start; } }
+
+  .stage { background:#0d2653; border:1px solid rgba(255,255,255,.14); border-radius:4px; overflow:hidden; }
+  .stage__head { display:flex; align-items:center; gap:10px; padding:9px 12px; border-bottom:1px solid rgba(255,255,255,.12); font-family:var(--mono); font-size:11px; color:rgba(245,244,242,.62); }
+  .stage__dots { display:flex; gap:5px; }
+  .stage__dots i { width:8px; height:8px; border-radius:50%; background:rgba(255,255,255,.22); display:block; }
+  .stage__url { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .stage__body { position:relative; background:#e7e4dd; overflow:hidden; display:flex; justify-content:center; align-items:flex-start; padding:16px 0; }
+  .stage__frame { border:0; display:block; background:var(--cream); box-shadow:0 14px 34px -22px rgba(15,28,51,.65); }
+  .stage__foot { display:flex; flex-wrap:wrap; gap:10px 16px; padding:9px 12px; border-top:1px solid rgba(255,255,255,.12); font-size:11.5px; color:rgba(245,244,242,.6); }
+  .stage__foot a { text-decoration:none; border-bottom:1px solid rgba(255,255,255,.3); }
+
+  .rail { display:grid; gap:14px; }
+  .card { background:rgba(255,255,255,.045); border:1px solid rgba(255,255,255,.13); border-radius:4px; padding:14px 16px; }
+  .card h2 { margin:0 0 8px; font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:rgba(245,244,242,.55); font-weight:700; }
+  .card h3 { margin:0 0 6px; font-family:var(--serif); font-size:18px; letter-spacing:-.01em; }
+  .card p { margin:0 0 8px; font-size:13px; color:rgba(245,244,242,.72); }
+  .card ul { margin:0; padding:0; list-style:none; display:grid; gap:8px; }
+  .card li { font-size:13px; color:rgba(245,244,242,.78); padding-left:16px; position:relative; }
+  .card li::before { content:""; position:absolute; left:0; top:7px; width:6px; height:6px; background:var(--red); border-radius:1px; }
+  .card li b { color:#fff; font-weight:700; }
+  .path { display:grid; gap:6px; }
+  .path div { display:flex; align-items:center; gap:8px; font-size:12.5px; color:rgba(245,244,242,.78); }
+  .path em { font-style:normal; width:20px; height:20px; border-radius:50%; background:var(--red); color:#fff; font:700 11px/20px var(--sans); text-align:center; flex:none; }
+  .path span { font-family:var(--mono); font-size:10px; color:rgba(245,244,242,.45); }
+  .shots { display:grid; gap:6px; font-size:12.5px; }
+  .shots a { display:flex; justify-content:space-between; gap:10px; text-decoration:none; padding:6px 0; border-bottom:1px solid rgba(255,255,255,.1); }
+  .shots a:hover { color:var(--gold); }
+  .shots span { color:rgba(245,244,242,.45); font-family:var(--mono); font-size:10.5px; }
+  .note { font-size:11.5px; color:rgba(245,244,242,.5); }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top__in">
+    <a class="brand" href="index.html">
+      <svg width="30" height="30" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <path d="M4 18C4 18 10 8 18 8C26 8 32 18 32 18C32 18 26 28 18 28C10 28 4 18 4 18Z" stroke="#b1222f" stroke-width="1.75" stroke-linejoin="round"/>
+        <circle cx="18" cy="18" r="6.5" fill="#f7f9fc"/>
+        <path d="M11.5 13.5H24.5V15.5H11.5ZM11.5 17.5H24.5V19.5H11.5ZM11.5 21.5H24.5V23.5H11.5Z" fill="#b1222f" clip-path="circle(6.5px at 18px 18px)"/>
+        <circle cx="18" cy="18" r="6.5" stroke="#0f2f66" stroke-width="0.75"/>
+      </svg>
+      <b>Midterm Watch</b>
+    </a>
+    <span class="badge badge--live">Preview only</span>
+    <span class="badge">Production untouched</span>
+    <div class="top__meta">
+      <span>Runoff desk refresh</span>
+      <span>22 Nov 2026</span>
+      <span>390 / 1440 px</span>
+    </div>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="bar__in">
+    <span class="seg__label">Page</span>
+    <div class="seg" role="group" aria-label="Page">
+      <button type="button" data-page="home" aria-pressed="true">Home</button>
+      <button type="button" data-page="ga" aria-pressed="false">Georgia</button>
+    </div>
+    <span class="seg__label">View</span>
+    <div class="seg" role="group" aria-label="View">
+      <button type="button" data-view="before" aria-pressed="false">Before</button>
+      <button type="button" data-view="after" aria-pressed="true">After</button>
+    </div>
+    <span class="seg__label">Width</span>
+    <div class="seg" role="group" aria-label="Width">
+      <button type="button" data-width="390" aria-pressed="true">390</button>
+      <button type="button" data-width="1440" aria-pressed="false">1440</button>
+    </div>
+    <div class="bar__spacer"></div>
+    <label class="hint"><input type="checkbox" id="tapPath"> Show tap path</label>
+    <span class="hint"><kbd>B</kbd> <kbd>A</kbd> toggle · <kbd>1</kbd> <kbd>2</kbd> width</span>
+  </div>
+</div>
+
+<main class="main">
+  <section class="stage" aria-label="Page preview">
+    <div class="stage__head">
+      <span class="stage__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="stage__url" id="stageUrl">midtermwatch.com/</span>
+    </div>
+    <div class="stage__body" id="stageBody">
+      <iframe class="stage__frame" id="frame" title="Page preview" src="after/home.html"></iframe>
+    </div>
+    <div class="stage__foot">
+      <a id="openFull" href="after/home.html" target="_blank" rel="noopener">Open this page full size ↗</a>
+      <span id="frameSize">390 × 760</span>
+      <span>Scroll inside the frame — it is the real page, not an image.</span>
+    </div>
+  </section>
+
+  <aside class="rail">
+    <div class="card">
+      <h2>What changed</h2>
+      <h3 id="railTitle">Home · mobile</h3>
+      <ul id="railList"></ul>
+    </div>
+
+    <div class="card">
+      <h2>Two taps or fewer</h2>
+      <div class="path">
+        <div><em>1</em><b>Home → Georgia card</b><span>1 tap</span></div>
+        <div><em>2</em><b>Card → Official instructions</b><span>1 tap</span></div>
+        <div><em>1</em><b>Georgia page → Official instructions</b><span>1 tap</span></div>
+      </div>
+      <p class="note" style="margin-top:10px">Every runoff card carries both destinations side by side, so the guide and the authority are never more than one tap from the card.</p>
+    </div>
+
+    <div class="card">
+      <h2>Screenshots</h2>
+      <div class="shots" id="shots"></div>
+      <p class="note" style="margin-top:8px">Full-page PNGs, 1× device pixel ratio.</p>
+    </div>
+
+    <div class="card">
+      <h2>Scope</h2>
+      <p>Two pages only: <b>/</b> and <b>/states/ga/</b>. Both were captured from production on 22 Nov 2026; the “before” frames are that capture, not a rebuild.</p>
+      <p class="note">Links inside the frames point at production. Nothing here is deployed, built, or wired into the Next.js app.</p>
+    </div>
+  </aside>
+</main>
+
+<script>
+(function () {
+  var state = { page: 'home', view: 'after', width: 390 };
+  var frame = document.getElementById('frame');
+  var body = document.getElementById('stageBody');
+  var stageUrl = document.getElementById('stageUrl');
+  var frameSize = document.getElementById('frameSize');
+  var openFull = document.getElementById('openFull');
+  var tapPath = document.getElementById('tapPath');
+
+  var ROUTE = { home: '/', ga: '/states/ga/' };
+  var NOTES = {
+    'home-after': {
+      title: 'Home · after',
+      items: [
+        '<b>State selector leads on mobile</b> — it is the first block in the DOM and above the headline.',
+        '<b>Compact runoff cards</b> — date, eligibility caveat, next applicable action, official instructions.',
+        '<b>Check dates are furniture</b> — the edition bar and every card carry the checked date.',
+        '<b>Citations expand</b> — source ID, publisher and check date sit behind one disclosure.',
+        '<b>Results are a destination</b> — a navy band with all 51 official-results links.',
+        '<b>November 3 is archived</b> — recessed band, dashed archive tag, dated stats.',
+        '<b>Forecasts are historical</b> — gold rule and an explicit “not a result” line.'
+      ]
+    },
+    'home-before': {
+      title: 'Home · before',
+      items: [
+        'Countdown masthead is spent after Election Day.',
+        'Runoff cards sit in a dense right rail; each is a wall of small source links.',
+        'State selector is a small combobox under the headline.',
+        'November 3 banner competes with live runoff dates.',
+        'Source-check dates are 10px mono at the end of each card.'
+      ]
+    },
+    'ga-after': {
+      title: 'Georgia · after',
+      items: [
+        '<b>Status strip</b> — general election closed, runoff conditional, two check dates.',
+        '<b>Two primary destinations</b> — official instructions and the results page, one tap each.',
+        '<b>Runoff summary with a timeline</b> — what closed, what is open, what to confirm.',
+        '<b>November 3 material archived</b> — tables become task rows on mobile, each with its evidence IDs.',
+        '<b>House outlook dated</b> — “historical forecast · Oct 20”, not a result.',
+        '<b>Sticky rail</b> — do this next, official destinations, how the page is dated.'
+      ]
+    },
+    'ga-before': {
+      title: 'Georgia · before',
+      items: [
+        'Official instructions are an underlined sentence, not a destination.',
+        'Dense tables with a 10px evidence column run edge to edge.',
+        'The runoff block sits below two tables and a 14-row district table.',
+        'No single “next applicable action”.',
+        'Archive and current instructions share one visual weight.'
+      ]
+    }
+  };
+
+  function file() {
+    return (state.view === 'before' ? 'before/' : 'after/') + state.page + '.html';
+  }
+
+  function layout() {
+    var avail = body.clientWidth;
+    var scale = state.width + 32 > avail ? (avail - 32) / state.width : 1;
+    var h = 760;
+    frame.style.width = state.width + 'px';
+    frame.style.height = Math.round(h / scale) + 'px';
+    frame.style.zoom = scale;
+    body.style.height = Math.round(h + 32) + 'px';
+    frameSize.textContent = state.width + ' × ' + Math.round(h / scale) + ' (shown at ' + Math.round(scale * 100) + '%)';
+  }
+
+  function render() {
+    var src = file();
+    if (state.view === 'after' && tapPath.checked) src += '?tapPath=1';
+    frame.src = src;
+    openFull.href = src;
+    stageUrl.textContent = 'midtermwatch.com' + ROUTE[state.page] + (state.view === 'before' ? ' · captured 22 Nov 2026' : ' · preview');
+    var note = NOTES[state.page + '-' + state.view];
+    document.getElementById('railTitle').textContent = note.title + (state.width === 390 ? ' · 390' : ' · 1440');
+    document.getElementById('railList').innerHTML = note.items.map(function (i) { return '<li>' + i + '</li>'; }).join('');
+    layout();
+  }
+
+  function bind(group, key, cast) {
+    document.querySelectorAll('[data-' + group + ']').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        state[key] = cast ? cast(btn.getAttribute('data-' + group)) : btn.getAttribute('data-' + group);
+        document.querySelectorAll('[data-' + group + ']').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+        render();
+      });
+    });
+  }
+  bind('page', 'page');
+  bind('view', 'view');
+  bind('width', 'width', Number);
+
+  tapPath.addEventListener('change', function () {
+    if (state.view !== 'after') return;
+    frame.src = file() + (tapPath.checked ? '?tapPath=1' : '');
+    openFull.href = frame.src;
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.target.tagName === 'INPUT') return;
+    var k = e.key.toLowerCase();
+    if (k === 'b') document.querySelector('[data-view="before"]').click();
+    if (k === 'a') document.querySelector('[data-view="after"]').click();
+    if (k === '1') document.querySelector('[data-width="390"]').click();
+    if (k === '2') document.querySelector('[data-width="1440"]').click();
+    if (k === 'g') document.querySelector('[data-page="ga"]').click();
+    if (k === 'h') document.querySelector('[data-page="home"]').click();
+  });
+
+  window.addEventListener('resize', layout);
+
+  var shots = [
+    ['before-home-390', 'Before · home · 390'],
+    ['before-home-1440', 'Before · home · 1440'],
+    ['after-home-390', 'After · home · 390'],
+    ['after-home-1440', 'After · home · 1440'],
+    ['before-ga-390', 'Before · Georgia · 390'],
+    ['before-ga-1440', 'Before · Georgia · 1440'],
+    ['after-ga-390', 'After · Georgia · 390'],
+    ['after-ga-1440', 'After · Georgia · 1440']
+  ];
+  document.getElementById('shots').innerHTML = shots.map(function (s) {
+    return '<a href="shots/' + s[0] + '.png" target="_blank" rel="noopener">' + s[1] + '<span>PNG</span></a>';
+  }).join('');
+
+  render();
+})();
+</script>
+</body>
+</html>
