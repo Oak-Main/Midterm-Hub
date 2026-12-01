@@ -32,15 +32,16 @@
     {
       "state": "AZ",
       "name": "Arizona",
-      "authority": "Arizona Secretary of State (results hosted by Enhanced Voting)",
-      "url": "https://app.enhancedvoting.com/results/public/Arizona/110326GeneralElection",
-      "requested_url": "https://app.enhancedvoting.com/results/public/Arizona/110326GeneralElection",
+      "authority": "Arizona Secretary of State",
+      "url": "https://azsos.gov/elections/election-information/2026-election-info",
+      "requested_url": "https://azsos.gov/elections/election-information/2026-election-info",
       "http_status": 200,
-      "checked_at": "2026-11-10T17:40:12Z",
+      "checked_at": "2026-12-01T03:34:52Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Plain headless-browser check at 2026-11-10T17:40:12Z: the page names '2026 General Election November 3, 2026' and displays the label 'UNOFFICIAL RESULTS', with 2026 general-election results posted.",
-      "label_seen": "UNOFFICIAL RESULTS"
+      "notes": "Under the 2026 General Election heading, open the canvass signed on November 23.",
+      "label_seen": "November 3, 2026 General Election Canvass",
+      "visitor_note": "Under the 2026 General Election heading, open the canvass signed on November 23."
     },
     {
       "state": "AR",
@@ -71,14 +72,15 @@
     {
       "state": "CO",
       "name": "Colorado",
-      "authority": "Colorado Secretary of State (statewide Election Night Reporting on Clarity)",
-      "url": "https://results.enr.clarityelections.com/CO/127407/",
-      "requested_url": "https://results.enr.clarityelections.com/CO/127407/",
+      "authority": "Colorado Secretary of State",
+      "url": "https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf",
+      "requested_url": "https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf",
       "http_status": 200,
-      "checked_at": "2026-11-02T23:29:07Z",
+      "checked_at": "2026-12-01T03:34:52Z",
       "page_kind": "2026_general",
-      "pending": true,
-      "notes": "URL taken from the Colorado SOS press release dated 2026-11-02 ('Election Night Reporting (ENR) System' link) at https://coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261102ElectionResults.html. The release says the ENR link will also be posted on the SOS home page and GoVoteColorado.gov on election night; the Clarity page is a JS app so its content was not inspected. SOS county-status map: https://www.coloradosos.gov/pubs/elections/Results/ENR/countyMapStatuses.html."
+      "pending": false,
+      "notes": "Open the statewide abstract certified by the Secretary of State on November 27.",
+      "visitor_note": "Open the statewide abstract certified by the Secretary of State on November 27."
     },
     {
       "state": "CT",
@@ -199,14 +201,15 @@
     {
       "state": "IA",
       "name": "Iowa",
-      "authority": "Iowa Secretary of State (electionresults.iowa.gov)",
+      "authority": "Iowa Secretary of State",
       "url": "https://electionresults.iowa.gov/IA/127077/",
       "requested_url": "https://electionresults.iowa.gov/IA/127077/",
       "http_status": 200,
-      "checked_at": "2026-11-14T08:22:39Z",
+      "checked_at": "2026-12-01T03:34:52Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Read the official linked results portal on November 14, 2026. The November 3 general-election results are posted; this observation does not establish a certification act."
+      "notes": "View the November 3 returns and see the certification record below for the governor and lieutenant governor exception.",
+      "visitor_note": "View the November 3 returns and see the certification record below for the governor and lieutenant governor exception."
     },
     {
       "state": "KS",
@@ -235,16 +238,16 @@
     {
       "state": "LA",
       "name": "Louisiana",
-      "authority": "Louisiana Secretary of State (live Graphical election results)",
-      "url": "https://voterportal.sos.la.gov/graphical",
-      "requested_url": "https://voterportal.sos.la.gov/graphical",
+      "authority": "Louisiana Secretary of State",
+      "url": "https://voterportal.sos.la.gov/static/2026-11-03/resultsRace/Statewide",
+      "requested_url": "https://voterportal.sos.la.gov/static/2026-11-03/resultsRace/Statewide",
       "http_status": 200,
-      "checked_at": "2026-11-14T08:22:39Z",
+      "checked_at": "2026-12-01T03:34:52Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Read the official page on November 14, 2026. Select November 3, 2026 for the general-election returns.",
-      "label_seen": "Unofficial Results",
-      "visitor_note": "Select November 3, 2026 for the general-election returns."
+      "notes": "The linked November 3 statewide returns include U.S. Senate, with separate district and runoff information available through the Secretary of State’s election results portal.",
+      "label_seen": "Official Election Results",
+      "visitor_note": "The linked November 3 statewide returns include U.S. Senate, with separate district and runoff information available through the Secretary of State’s election results portal."
     },
     {
       "state": "ME",
@@ -300,14 +303,14 @@
       "state": "MN",
       "name": "Minnesota",
       "authority": "Minnesota Secretary of State",
-      "url": "https://electionresults.sos.mn.gov/",
-      "requested_url": "https://electionresults.sos.mn.gov/",
+      "url": "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/",
+      "requested_url": "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/",
       "http_status": 200,
-      "checked_at": "2026-11-14T08:22:39Z",
+      "checked_at": "2026-12-01T03:34:52Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Read the official page on November 14, 2026. The portal carries 2026 general-election results; the separate official updates below identify the two completed district certifications.",
-      "visitor_note": "The portal carries 2026 general-election results; the separate official updates below identify the two completed district certifications."
+      "notes": "The Secretary of State links the general-election returns, the state canvass and recount results.",
+      "visitor_note": "The Secretary of State links the general-election returns, the state canvass and recount results."
     },
     {
       "state": "MS",
@@ -352,14 +355,15 @@
       "state": "NE",
       "name": "Nebraska",
       "authority": "Nebraska Secretary of State",
-      "url": "https://electionresults.nebraska.gov/",
-      "requested_url": "https://electionresults.nebraska.gov/",
+      "url": "https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf",
+      "requested_url": "https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf",
       "http_status": 200,
-      "checked_at": "2026-11-10T17:33:08Z",
+      "checked_at": "2026-12-01T03:34:52Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Plain headless-browser check at 2026-11-10T17:33:08Z: the page names 'GENERAL ELECTION NOVEMBER 3, 2026' and displays the label 'Unofficial Results', with 2026 general-election results posted. Located via https://sos.nebraska.gov/elections.",
-      "label_seen": "Unofficial Results"
+      "notes": "Open the Board of State Canvassers’ official report for the November 3 election.",
+      "label_seen": "OFFICIAL REPORT",
+      "visitor_note": "Open the Board of State Canvassers’ official report for the November 3 election."
     },
     {
       "state": "NV",
@@ -404,11 +408,12 @@
       "url": "https://electionresults.sos.nm.gov/",
       "requested_url": "https://electionresults.sos.nm.gov/",
       "http_status": 200,
-      "checked_at": "2026-11-10T17:33:30Z",
+      "checked_at": "2026-12-01T03:34:52Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Plain headless-browser check at 2026-11-10T17:33:30Z: the page names 'GENERAL 2026 NOVEMBER 3, 2026' and displays the label 'Unofficial Results', with 2026 general-election results posted. Located via https://www.sos.nm.gov/.",
-      "label_seen": "Unofficial Results"
+      "notes": "Use the official portal to select federal and statewide races.",
+      "label_seen": "Official Results",
+      "visitor_note": "Use the official portal to select federal and statewide races."
     },
     {
       "state": "NY",
@@ -631,13 +636,14 @@
       "state": "WI",
       "name": "Wisconsin",
       "authority": "Wisconsin Elections Commission",
-      "url": "https://elections.wi.gov/elections/election-results",
-      "requested_url": "https://elections.wi.gov/elections/election-results",
-      "http_status": 403,
-      "checked_at": "2026-11-02T23:43:08Z",
-      "page_kind": "landing",
-      "pending": true,
-      "notes": "WEC says Wisconsin has no statewide unofficial election-night reporting site; unofficial numbers come from the 72 county clerks, and WEC posts official results after canvass (latest entry 2026 Partisan Primary). Landing page recorded; pending until canvass. Plain curl returned 403 (Cloudflare bot protection); the page opens (200) when curl sends browser Accept headers."
+      "url": "https://elections.wi.gov/election-result/november-3-2026-general-election-results",
+      "requested_url": "https://elections.wi.gov/election-result/november-3-2026-general-election-results",
+      "http_status": 200,
+      "checked_at": "2026-12-01T03:34:52Z",
+      "page_kind": "2026_general",
+      "pending": false,
+      "notes": "Open the November 30 results release for the signed canvass statements and ward-by-ward reports.",
+      "visitor_note": "Open the November 30 results release for the signed canvass statements and ward-by-ward reports."
     },
     {
       "state": "WY",
