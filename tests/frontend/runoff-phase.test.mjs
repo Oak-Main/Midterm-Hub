@@ -86,6 +86,10 @@ test('desk facts cite dated register entries; earlier check dates are not overwr
   assert.equal(byId.get('LA-DATES').retrieved_on, '2026-10-20');
   assert.equal(byId.get('MS-CALENDAR').retrieved_on, '2026-10-20');
   assert.equal(byId.get('GA-SOS-2026-RUNOFF').retrieved_on, '2026-11-02');
+  const msRunoffNotice = 'MS-GENERAL-RUNOFF-NOTICE-20261130';
+  assert.ok(runoff('MS').source_ids.includes(msRunoffNotice));
+  assert.ok(runoff('MS').desk_source_ids.includes(msRunoffNotice));
+  assert.equal(byId.get(msRunoffNotice).source_updated, '2026-11-24');
 });
 
 test('contests come only from an official ballot source, with no candidate names', () => {
@@ -141,7 +145,7 @@ test('built home page: runoff title, description budget, Event data and section 
     assert.equal(event.organizer, undefined);
   }
 
-  assert.ok(home.includes('The 2026 midterms · Runoff desk · checked November 15, 2026'));
+  assert.ok(home.includes('The 2026 midterms · Runoff desk · checked November 30, 2026'));
   assert.ok(home.includes('Runoffs: Georgia and Mississippi on December 1, Louisiana on December 12.'));
   const desk = home.indexOf('data-runoff-desk');
   const electionDay = home.indexOf('Election Day results · November 3, 2026');

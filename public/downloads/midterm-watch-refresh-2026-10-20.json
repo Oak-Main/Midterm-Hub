@@ -37195,6 +37195,7 @@
       "offices": "Eligible general/special nonpartisan contests, if needed; not a Senate general-election runoff rule",
       "registration_date": "2026-11-02",
       "source_ids": [
+        "MS-GENERAL-RUNOFF-NOTICE-20261130",
         "MS-CALENDAR",
         "MS-GUIDE",
         "VOTE-MAIL"
@@ -37202,7 +37203,7 @@
       "publishable": true,
       "existing_calendar_id": "b7d3d9575f9d794c",
       "early_voting_note": "No general early voting. For qualifying absentee voters, in-person absentee voting ends at noon November 28.",
-      "ordinary_absentee_return": "Mail: postmark by December 1; delivery within five business days, by December 8. Eligibility and permitted return method still apply.",
+      "ordinary_absentee_return": "Mail: postmark by December 1. The circuit clerk must receive the ballot by 5 p.m. Central time December 8. Eligibility and permitted return method still apply.",
       "election_day_hours": "7 a.m.\u20137 p.m. local time",
       "election_name": "General/special election runoff",
       "voting_window": {
@@ -37221,6 +37222,7 @@
         "MS-CALENDAR-20261115"
       ],
       "desk_source_ids": [
+        "MS-GENERAL-RUNOFF-NOTICE-20261130",
         "MS-CALENDAR-20261115",
         "MS-CALENDAR-SUMMARY-20261115"
       ]
