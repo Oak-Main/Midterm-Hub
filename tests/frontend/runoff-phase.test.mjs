@@ -105,6 +105,7 @@ test('the calendar link requires current early-voting and absentee-return instru
   const ics = decodeIcs(readFileSync(new URL('../../public/downloads/midterm-watch-voting-2026-10-20.ics', import.meta.url)));
   assert.equal(icsHasCurrentRunoffEvent(ics, runoff('LA')), true);
   const ms = runoff('MS');
+  assert.match(ms.early_voting_note, /ended at noon Central time on November 28/);
   assert.equal(icsHasCurrentRunoffEvent(ics, ms), true);
   const stale = ics.replace('5 p.m. Central time December 8', 'December 8');
   assert.equal(icsHasCurrentRunoffEvent(stale, ms), false);
