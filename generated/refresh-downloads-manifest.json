@@ -6,8 +6,8 @@
       "format": "JSON",
       "records": 435,
       "description": "Complete dated refresh: race ratings, polls, voting guides, down-ballot watchlists and attribution. Schema 2.0; independent collections. Georgia runoff timing correction documented November 2, 2026. Kansas poll-hours correction documented November 3, 2026 UTC. Runoff desk fields (voting windows, Louisiana December 12 contests, authority links) added November 15, 2026; no earlier runoff value changed. Includes the November 30 Mississippi runoff source and mail receipt cutoff.",
-      "bytes": 1262941,
-      "sha256": "8d6c0c6038e19ef4ec98de848abb754734c4657b43877da791b77e2669e059a7"
+      "bytes": 1263091,
+      "sha256": "d97abbbc8ab1bd97efb6755472e605760cfac5f676049f2162e43ecd25e71317"
     },
     {
       "name": "midterm-watch-sources-2026-10-20.json",
@@ -38,8 +38,8 @@
       "format": "ICS",
       "records": 196,
       "description": "All-day civil-date reminders for general elections, registration routes and conditional runoffs. Instructions and local cutoffs remain in event descriptions; this is not a polling-place schedule. Kansas poll-hours correction dated November 3, 2026 UTC. Includes the Mississippi runoff mail receipt cutoff verified November 30, 2026.",
-      "bytes": 96800,
-      "sha256": "bf3d7d1ced9b52fce96ab214ad935d17d60412e43e60374095a32ebe26eced92"
+      "bytes": 96826,
+      "sha256": "f0eb3ebc099f1c4128b705640f2e46ae03d862baefdbe179959288580ab218f9"
     },
     {
       "name": "midterm-watch-pec-forecast-2026-11-02.json",
