@@ -101,10 +101,13 @@ test('contests come only from an official ballot source, with no candidate names
   }
 });
 
-test('the calendar link is offered only where the .ics event carries the current early-voting text', () => {
+test('the calendar link requires current early-voting and absentee-return instructions', () => {
   const ics = decodeIcs(readFileSync(new URL('../../public/downloads/midterm-watch-voting-2026-10-20.ics', import.meta.url)));
   assert.equal(icsHasCurrentRunoffEvent(ics, runoff('LA')), true);
-  assert.equal(icsHasCurrentRunoffEvent(ics, runoff('MS')), true);
+  const ms = runoff('MS');
+  assert.equal(icsHasCurrentRunoffEvent(ics, ms), true);
+  const stale = ics.replace('5 p.m. Central time December 8', 'December 8');
+  assert.equal(icsHasCurrentRunoffEvent(stale, ms), false);
   // The October 20 file's Georgia event still says "through November 25".
   assert.equal(icsHasCurrentRunoffEvent(ics, runoff('GA')), false);
 });

@@ -37,9 +37,9 @@
       "name": "midterm-watch-voting-2026-10-20.ics",
       "format": "ICS",
       "records": 196,
-      "description": "All-day civil-date reminders for general elections, registration routes and conditional runoffs. Instructions and local cutoffs remain in event descriptions; this is not a polling-place schedule. Kansas poll-hours correction dated November 3, 2026 UTC.",
-      "bytes": 96749,
-      "sha256": "362834f0ec4ccdda33c035ada2d7d9f9d8633b5d9c0fd4c211ef67599a012de6"
+      "description": "All-day civil-date reminders for general elections, registration routes and conditional runoffs. Instructions and local cutoffs remain in event descriptions; this is not a polling-place schedule. Kansas poll-hours correction dated November 3, 2026 UTC. Includes the Mississippi runoff mail receipt cutoff verified November 30, 2026.",
+      "bytes": 96788,
+      "sha256": "dd7dc8fc1cb6fbc03ded5de64c001d0c18cb0e167edb043c07fa611d060ac8d0"
     },
     {
       "name": "midterm-watch-pec-forecast-2026-11-02.json",
