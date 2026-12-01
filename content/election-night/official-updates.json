@@ -5913,6 +5913,1260 @@
       "caveats": [
         "November 25 is the report run date. The records do not separately state the first publication or certification act date or provide a preceding tally."
       ]
+    },
+    {
+      "id": "AZ-2026-11-23-state-canvass-certification",
+      "state": "AZ",
+      "kind": "certification",
+      "status": "Certified in the signed statewide canvass",
+      "group_title": "Arizona statewide general-election canvass",
+      "authority": "Arizona Secretary of State and state canvassing officials",
+      "summary": "The Arizona Secretary of State posted the signed November 3 general-election canvass. The office identifies November 23 as the signing date.",
+      "contests": [
+        {
+          "contest": "U.S. House, Arizona District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/az-1/",
+          "candidates": "Amish Shah; Jay Feely",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Amish Shah 185,813; Jay Feely 161,118 (24,695-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Arizona District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/az-2/",
+          "candidates": "Eli Crane; Jonathan Nez",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Eli Crane 163,530; Jonathan Nez 160,084 (3,446-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Arizona District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/az-3/",
+          "candidates": "Yassamin Ansari; Alan Aversa",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Yassamin Ansari 130,716; Alan Aversa 9,068 (121,648-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Arizona District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/az-4/",
+          "candidates": "Greg Stanton; Zuhdi Jasser",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Greg Stanton 159,251; Zuhdi Jasser 89,811 (69,440-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Arizona District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/az-5/",
+          "candidates": "Mark Lamb; Elizabeth Lee",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Mark Lamb 167,969; Elizabeth Lee 157,036 (10,933-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Arizona District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/az-6/",
+          "candidates": "JoAnna Mendoza; Juan Ciscomani",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "JoAnna Mendoza 190,058; Juan Ciscomani 160,972 (29,086-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Arizona District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/az-7/",
+          "candidates": "Adelita Grijalva; Daniel Butierez",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Adelita Grijalva 148,177; Daniel Butierez 57,712 (90,465-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Arizona District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/az-8/",
+          "candidates": "Abraham Hamadeh; Bernadette Greene-Placentia",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Abraham Hamadeh 147,023; Bernadette Greene-Placentia 140,203 (6,820-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Arizona District 9",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/az-9/",
+          "candidates": "Paul Gosar; Danielle Sterbinsky",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Paul Gosar 166,469; Danielle Sterbinsky 123,129 (43,340-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "Governor and Lieutenant Governor",
+          "coverage": "Governor race coverage",
+          "race_path": null,
+          "candidates": "Katie Hobbs / John Giles; Andy Biggs / Sine Kerr",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Katie Hobbs / John Giles 1,434,824; Andy Biggs / Sine Kerr 1,094,393 (340,431-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/governors/"
+        },
+        {
+          "contest": "Attorney general",
+          "coverage": "Selected statewide executive race",
+          "race_path": null,
+          "candidates": "Kris Mayes; Warren Petersen",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Kris Mayes 1,414,242; Warren Petersen 1,132,437 (281,805-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Secretary of state",
+          "coverage": "Selected statewide executive race",
+          "race_path": null,
+          "candidates": "Adrian Fontes; Alexander Kolodin",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Adrian Fontes 1,402,340; Alexander Kolodin 1,113,173 (289,167-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Arizona Senate",
+          "coverage": "State legislature, covered at chamber level",
+          "race_path": null,
+          "candidates": "Candidates by district in the signed canvass",
+          "scope_kind": "full_contest",
+          "scope": "Full contests in the listed chamber",
+          "before": null,
+          "after": "District returns certified",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/legislatures/"
+        },
+        {
+          "contest": "Arizona House",
+          "coverage": "State legislature, covered at chamber level",
+          "race_path": null,
+          "candidates": "Candidates by district in the signed canvass",
+          "scope_kind": "full_contest",
+          "scope": "Full contests in the listed chamber",
+          "before": null,
+          "after": "District returns certified",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/legislatures/"
+        },
+        {
+          "contest": "Arizona Supreme Court, John Lopez IV retention",
+          "coverage": "Selected judicial contest",
+          "race_path": null,
+          "candidates": "Yes; No",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Yes 1,180,798; No 811,829 (368,969-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/courts/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf",
+          "title": "November 3, 2026 General Election Canvass",
+          "publisher": "Arizona Secretary of State",
+          "version": "Signed statewide canvass",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        },
+        {
+          "url": "https://azsos.gov/elections/election-information/2026-election-info",
+          "title": "2026 Election Information, general-election canvass",
+          "publisher": "Arizona Secretary of State",
+          "version": "Signed November 23, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": "2026-11-23",
+        "printed": null,
+        "first_observed": "2026-11-30",
+        "last_checked": "2026-12-01T03:34:52Z"
+      },
+      "caveats": [
+        "Comparable prior figures are not retained in this record. Reported margins are the difference between the two listed totals.",
+        "The elections office identifies the signature date. A separate publication date is not stated."
+      ]
+    },
+    {
+      "id": "CO-2026-11-27-state-canvass-certification",
+      "state": "CO",
+      "kind": "certification",
+      "status": "Certified by the Colorado Secretary of State",
+      "group_title": "Colorado statewide general-election certification",
+      "authority": "Colorado Secretary of State Jena Griswold",
+      "summary": "The secretary certified the statewide general election after county canvasses and a bipartisan post-election audit. The signed statewide abstract provides the certified totals.",
+      "contests": [
+        {
+          "contest": "U.S. Senate",
+          "coverage": "U.S. Senate race coverage",
+          "race_path": null,
+          "candidates": "John Hickenlooper; Mark Baisley",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "John Hickenlooper 1,629,604; Mark Baisley 942,159 (687,445-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/senate/"
+        },
+        {
+          "contest": "U.S. House, Colorado District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/co-1/",
+          "candidates": "Melat Kiros; Christy Peterson",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Melat Kiros 239,082; Christy Peterson 43,070 (196,012-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Colorado District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/co-2/",
+          "candidates": "Joe Neguse; Kelley Anne Dennison",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Joe Neguse 278,547; Kelley Anne Dennison 87,372 (191,175-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Colorado District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/co-3/",
+          "candidates": "Jeff Hurd; Dwayne L. Romero",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Jeff Hurd 165,502; Dwayne L. Romero 159,516 (5,986-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Colorado District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/co-4/",
+          "candidates": "Eileen Laubacher; Lauren Boebert",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Eileen Laubacher 187,752; Lauren Boebert 184,226 (3,526-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Colorado District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/co-5/",
+          "candidates": "Jessica Killin; Jeff Crank",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Jessica Killin 157,803; Jeff Crank 141,986 (15,817-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Colorado District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/co-6/",
+          "candidates": "Jason Crow; Jason Clark",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Jason Crow 195,047; Jason Clark 92,314 (102,733-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Colorado District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/co-7/",
+          "candidates": "Brittany Pettersen; Tim Bennett",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Brittany Pettersen 230,042; Tim Bennett 136,990 (93,052-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Colorado District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/co-8/",
+          "candidates": "Manny Rutinel; Gabe Evans",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Manny Rutinel 160,955; Gabe Evans 117,709 (43,246-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "Governor and Lieutenant Governor",
+          "coverage": "Governor race coverage",
+          "race_path": null,
+          "candidates": "Phil Weiser / Lesley Dahlkemper; Victor Marx / George Washington Markert",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Phil Weiser / Lesley Dahlkemper 1,639,208; Victor Marx / George Washington Markert 890,538 (748,670-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/governors/"
+        },
+        {
+          "contest": "Attorney general",
+          "coverage": "Selected statewide executive race",
+          "race_path": null,
+          "candidates": "Jena Griswold; Michael J. Allen",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Jena Griswold 1,561,708; Michael J. Allen 1,083,814 (477,894-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Secretary of state",
+          "coverage": "Selected statewide executive race",
+          "race_path": null,
+          "candidates": "Amanda Gonzalez; James Wiley",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Amanda Gonzalez 1,600,313; James Wiley 975,549 (624,764-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Amendment 86",
+          "coverage": "Selected statewide ballot measure",
+          "race_path": null,
+          "candidates": "No; Yes",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "No 1,376,968; Yes 1,215,054 (161,914-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/measures/"
+        },
+        {
+          "contest": "Proposition 134",
+          "coverage": "Selected statewide ballot measure",
+          "race_path": null,
+          "candidates": "Yes; No",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Yes 1,379,381; No 1,265,237 (114,144-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/measures/"
+        },
+        {
+          "contest": "Proposition 135",
+          "coverage": "Selected statewide ballot measure",
+          "race_path": null,
+          "candidates": "Yes; No",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Yes 1,374,010; No 1,273,662 (100,348-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/measures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html",
+          "title": "Colorado Secretary of State certifies statewide 2026 general election",
+          "publisher": "Colorado Secretary of State",
+          "version": "November 27 release",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        },
+        {
+          "url": "https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf",
+          "title": "Statewide abstract of votes cast for the 2026 General Election",
+          "publisher": "Colorado Secretary of State",
+          "version": "Signed statewide abstract",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-11-27",
+        "effective": null,
+        "certified": "2026-11-27",
+        "printed": null,
+        "first_observed": null,
+        "last_checked": "2026-12-01T03:34:52Z"
+      },
+      "caveats": [
+        "Comparable prior figures are not retained in this record. Reported margins are the difference between the two listed totals."
+      ]
+    },
+    {
+      "id": "CT-2026-11-25-congressional-canvass",
+      "state": "CT",
+      "kind": "official_canvass",
+      "status": "Official congressional canvass completed",
+      "group_title": "Connecticut congressional canvass",
+      "authority": "Connecticut Board of Canvassers, announced by the Secretary of the State",
+      "summary": "The Secretary of the State, Treasurer and Comptroller signed the formal canvass documents and declared the highest vote-getters duly elected. The Secretary says the vote reports will go to the General Assembly for final acceptance in January.",
+      "contests": [
+        {
+          "contest": "U.S. House, Connecticut District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ct-1/",
+          "candidates": "Luke Bronin; Amy Chai",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Formal congressional canvass completed",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Connecticut District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ct-2/",
+          "candidates": "George Austin; Joe Courtney",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Formal congressional canvass completed",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Connecticut District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ct-3/",
+          "candidates": "Rosa L. DeLauro; Christopher Lancia",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Formal congressional canvass completed",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Connecticut District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ct-4/",
+          "candidates": "Michael Goldstein; Jim Himes",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Formal congressional canvass completed",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Connecticut District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ct-5/",
+          "candidates": "Jahana Hayes; Chris Shea",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Formal congressional canvass completed",
+          "coverage_path": "/house/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://portal.ct.gov/sots/press-releases/2026-press-releases/connecticut-completes-official-canvass-of-2026-general-election-results",
+          "title": "Connecticut Completes Official Canvass of 2026 General Election Results",
+          "publisher": "Connecticut Secretary of the State",
+          "version": "November 25 release",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-11-25",
+        "effective": "2026-11-25",
+        "certified": null,
+        "printed": null,
+        "first_observed": "2026-11-30",
+        "last_checked": "2026-12-01T03:34:52Z"
+      },
+      "caveats": [
+        "The release does not list contest-level totals or prior figures. It says the official Statement of Vote will be available in early 2027.",
+        "The release describes congressional and legislative canvasses. The Connecticut statewide executive races are outside this record."
+      ]
+    },
+    {
+      "id": "IA-2026-11-24-state-canvass-certification",
+      "state": "IA",
+      "kind": "certification",
+      "status": "Certified by the Iowa State Board of Canvassers",
+      "group_title": "Iowa general-election certification, excluding governor and lieutenant governor",
+      "authority": "Iowa State Board of Canvassers, announced by Secretary of State Paul Pate",
+      "summary": "The board certified the November 3 general-election returns on November 24. The office expressly excepted the governor and lieutenant governor contest, which goes to the Iowa Legislature for separate certification.",
+      "contests": [
+        {
+          "contest": "U.S. Senate",
+          "coverage": "U.S. Senate race coverage",
+          "race_path": null,
+          "candidates": "Josh Turek; Ashley Hinson",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Josh Turek 688,613; Ashley Hinson 631,276 (57,337-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/senate/"
+        },
+        {
+          "contest": "U.S. House, Iowa District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ia-1/",
+          "candidates": "Christina Bohannan; Mariannette Miller-Meeks",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Christina Bohannan 184,011; Mariannette Miller-Meeks 150,720 (33,291-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Iowa District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ia-2/",
+          "candidates": "Lindsay James; Joe Mitchell",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Lindsay James 171,577; Joe Mitchell 157,775 (13,802-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Iowa District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ia-3/",
+          "candidates": "Sarah Trone Garriott; Zach Nunn",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Sarah Trone Garriott 189,435; Zach Nunn 163,687 (25,748-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Iowa District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ia-4/",
+          "candidates": "Chris McGowan; Dave Dawson",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Chris McGowan 178,960; Dave Dawson 124,128 (54,832-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "Attorney general",
+          "coverage": "Selected statewide executive race",
+          "race_path": null,
+          "candidates": "Nate Willems; Brenna Bird",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Nate Willems 683,177; Brenna Bird 658,090 (25,087-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Secretary of state",
+          "coverage": "Selected statewide executive race",
+          "race_path": null,
+          "candidates": "Paul D. Pate; Ryan Peterman",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Paul D. Pate 712,522; Ryan Peterman 627,868 (84,654-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Iowa Senate",
+          "coverage": "State legislature, covered at chamber level",
+          "race_path": null,
+          "candidates": "Candidates by district in the official results portal",
+          "scope_kind": "full_contest",
+          "scope": "Full contests in the listed chamber",
+          "before": null,
+          "after": "District returns certified",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/legislatures/"
+        },
+        {
+          "contest": "Iowa House",
+          "coverage": "State legislature, covered at chamber level",
+          "race_path": null,
+          "candidates": "Candidates by district in the official results portal",
+          "scope_kind": "full_contest",
+          "scope": "Full contests in the listed chamber",
+          "before": null,
+          "after": "District returns certified",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sos.iowa.gov/news-resources/iowa-state-board-canvassers-certifies-2026-midterm-election-results",
+          "title": "Iowa State Board of Canvassers certifies 2026 Midterm Election results",
+          "publisher": "Iowa Secretary of State",
+          "version": "November 24 release",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        },
+        {
+          "url": "https://electionresults.iowa.gov/IA/127077/",
+          "title": "2026 General Election results",
+          "publisher": "Iowa Secretary of State",
+          "version": "Portal updated November 24",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-11-24",
+        "effective": null,
+        "certified": "2026-11-24",
+        "printed": null,
+        "first_observed": "2026-11-30",
+        "last_checked": "2026-12-01T03:34:52Z"
+      },
+      "caveats": [
+        "Comparable prior figures are not retained in this record. Reported margins are the difference between the two listed totals."
+      ]
+    },
+    {
+      "id": "MN-2026-11-30-senate-4-recount",
+      "state": "MN",
+      "kind": "completed_recount",
+      "status": "Completed recount totals are unofficial pending State Canvassing Board action",
+      "authority": "Minnesota Secretary of State",
+      "summary": "The Secretary of State reported that the full district recount across Becker and Clay counties was complete. The release reports 31 challenged ballots and says the State Canvassing Board will adjudicate the challenges and consider certification on December 8.",
+      "contests": [
+        {
+          "contest": "Minnesota Senate District 4",
+          "coverage": "State legislature, covered at chamber level",
+          "race_path": null,
+          "candidates": "Austin Peterson (R); Rob Kupec (DFL)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": "Peterson 18,107; Kupec 18,103 (4-vote certified pre-recount margin)",
+          "after": "Peterson 18,143; Kupec 18,138 (5-vote unofficial recount margin)",
+          "change": "Peterson’s lead increased by 1 vote in the unofficial recount display",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sos.mn.gov/about-the-office/news-room/first-results-from-recount-in-congressional-district-1-now-available/",
+          "title": "November 30 release confirming two legislative recount outcomes",
+          "publisher": "Minnesota Secretary of State",
+          "version": "November 30 release",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        },
+        {
+          "url": "https://electionresults.sos.mn.gov/Results/Recount/Index?ersElectionId=201&recountId=62&scenario=RecountStatewide",
+          "title": "State Senate District 4 recount detail",
+          "publisher": "Minnesota Secretary of State",
+          "version": "Unofficial recount display, updated November 25",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        },
+        {
+          "url": "https://www.sos.mn.gov/about-the-office/news-room/state-canvassing-board-certifies-results-of-the-2026-general-election/",
+          "title": "State Canvassing Board certifies 2026 general-election results",
+          "publisher": "Minnesota Secretary of State",
+          "version": "November 19 release",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-11-30",
+        "effective": null,
+        "certified": null,
+        "printed": null,
+        "first_observed": "2026-11-30",
+        "last_checked": "2026-12-01T03:34:52Z"
+      },
+      "caveats": [
+        "The release does not separately state the recount completion date. The portal lists every precinct as recounted and labels the figures unofficial."
+      ]
+    },
+    {
+      "id": "MN-2026-11-24-house-32a-post-recount-certification",
+      "state": "MN",
+      "kind": "certification",
+      "status": "Winner certified following a completed recount",
+      "authority": "Anoka County Canvassing Board, as confirmed by the Minnesota Secretary of State",
+      "summary": "The Secretary of State announced November 30 that the Anoka County Canvassing Board certified Nolan West as elected on November 24 after the House District 32A recount. The contest is wholly within Anoka County.",
+      "contests": [
+        {
+          "contest": "Minnesota House District 32A",
+          "coverage": "State legislature, covered at chamber level",
+          "race_path": null,
+          "candidates": "Nolan West (R); Amanda Matchett (DFL)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": "West 11,833; Matchett 11,811 (22-vote certified pre-recount margin)",
+          "after": "West certified elected. Certified post-recount totals are not stated in the announcement.",
+          "change": "Certified winner unchanged",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sos.mn.gov/about-the-office/news-room/first-results-from-recount-in-congressional-district-1-now-available/",
+          "title": "November 30 release confirming two legislative recount outcomes",
+          "publisher": "Minnesota Secretary of State",
+          "version": "November 30 release",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        },
+        {
+          "url": "https://electionresults.sos.mn.gov/Results/Recount/Index?ersElectionId=201&recountId=61&scenario=RecountStatewide",
+          "title": "State House District 32A recount detail",
+          "publisher": "Minnesota Secretary of State",
+          "version": "Unofficial recount display, updated November 24",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-11-30",
+        "effective": null,
+        "certified": "2026-11-24",
+        "printed": null,
+        "first_observed": "2026-11-30",
+        "last_checked": "2026-12-01T03:34:52Z"
+      },
+      "caveats": [
+        "The portal still labels its recount figures unofficial. The display shows West 11,840 and Matchett 11,827, a 13-vote margin. These are portal figures, and the announcement confirms the winner without supplying a certified tally."
+      ]
+    },
+    {
+      "id": "NE-2026-11-30-state-canvass-certification",
+      "state": "NE",
+      "kind": "certification",
+      "status": "Certified general-election results published in the official canvass book",
+      "certification_date_unstated": true,
+      "group_title": "Nebraska certified general-election canvass",
+      "authority": "Nebraska Board of State Canvassers, published by the Nebraska Secretary of State",
+      "summary": "The Secretary of State identifies the board’s 2026 General Election Official Report as the certified results. The report identifies elected candidates and their official totals.",
+      "contests": [
+        {
+          "contest": "U.S. Senate",
+          "coverage": "U.S. Senate race coverage",
+          "race_path": null,
+          "candidates": "Pete Ricketts; Dan Osborn",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Pete Ricketts 382,401; Dan Osborn 338,741 (43,660-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/senate/"
+        },
+        {
+          "contest": "U.S. House, Nebraska District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ne-1/",
+          "candidates": "Mike Flood; Christopher Backemeyer",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Mike Flood 128,955; Christopher Backemeyer 121,416 (7,539-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Nebraska District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ne-2/",
+          "candidates": "Denise Powell; Brinker Harding",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Denise Powell 147,699; Brinker Harding 105,417 (42,282-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Nebraska District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ne-3/",
+          "candidates": "Adrian Smith; Becky Lynn Stille",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Adrian Smith 174,552; Becky Lynn Stille 49,109 (125,443-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "Governor and Lieutenant Governor",
+          "coverage": "Governor race coverage",
+          "race_path": null,
+          "candidates": "Jim Pillen / Joe Kelly; Lynne Walz / Ben Steffen",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Jim Pillen / Joe Kelly 385,502; Lynne Walz / Ben Steffen 328,306 (57,196-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/governors/"
+        },
+        {
+          "contest": "Attorney general",
+          "coverage": "Selected statewide executive race",
+          "race_path": null,
+          "candidates": "Mike Hilgers; Jocelyn Brasher",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Mike Hilgers 416,670; Jocelyn Brasher 330,924 (85,746-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Secretary of state",
+          "coverage": "Selected statewide executive race",
+          "race_path": null,
+          "candidates": "Scott Petersen; Sarah J. Slattery",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Scott Petersen 403,134; Sarah J. Slattery 308,544 (94,590-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/executives/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_General_Canvass_Book.pdf",
+          "title": "Nebraska Board of State Canvassers official report",
+          "publisher": "Nebraska Secretary of State",
+          "version": "Official 2026 General Election Canvass Book",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        },
+        {
+          "url": "https://sos.nebraska.gov/elections",
+          "title": "2026 Elections, General Election Official Results",
+          "publisher": "Nebraska Secretary of State",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": null,
+        "printed": null,
+        "first_observed": "2026-11-30",
+        "last_checked": "2026-12-01T03:34:52Z"
+      },
+      "caveats": [
+        "Comparable prior figures are not retained in this record. Reported margins are the difference between the two listed totals.",
+        "The official results page and canvass book do not separately state a publication date or the date of the certification act. November 30 is the first observation recorded here."
+      ]
+    },
+    {
+      "id": "NM-2026-11-24-state-canvass-certification",
+      "state": "NM",
+      "kind": "certification",
+      "status": "Certified by the New Mexico State Canvassing Board",
+      "group_title": "New Mexico statewide general-election certification",
+      "authority": "New Mexico State Canvassing Board, announced by the New Mexico Secretary of State",
+      "summary": "The board unanimously certified the general election, signed the Certificate of Canvass, and reported that no contest reached the automatic-recount threshold.",
+      "contests": [
+        {
+          "contest": "U.S. Senate",
+          "coverage": "U.S. Senate race coverage",
+          "race_path": null,
+          "candidates": "Ben Ray Luján; Larry E. Marker",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Ben Ray Luján 459,052; Larry E. Marker 266,524 (192,528-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/senate/"
+        },
+        {
+          "contest": "U.S. House, New Mexico District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nm-1/",
+          "candidates": "Melanie Ann Stansbury; Ndidiamaka Okpareke",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Melanie Ann Stansbury 179,880; Ndidiamaka Okpareke 102,788 (77,092-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New Mexico District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nm-2/",
+          "candidates": "Gabriel Vasquez; Gregory G. Cunningham",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Gabriel Vasquez 123,757; Gregory G. Cunningham 86,875 (36,882-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New Mexico District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nm-3/",
+          "candidates": "Teresa Leger Fernandez; Martin Zamora",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Teresa Leger Fernandez 141,512; Martin Zamora 87,969 (53,543-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "Governor and Lieutenant Governor",
+          "coverage": "Governor race coverage",
+          "race_path": null,
+          "candidates": "Deb Haaland / Stephanie Garcia Richard; Greggory D. Hull / David M. Gallegos",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Deb Haaland / Stephanie Garcia Richard 416,455; Greggory D. Hull / David M. Gallegos 309,547 (106,908-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/governors/"
+        },
+        {
+          "contest": "Attorney general",
+          "coverage": "Selected statewide executive race",
+          "race_path": null,
+          "candidates": "Raúl Torrez; Samuel Isaiah Kane Sr.",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Raúl Torrez 454,231; Samuel Isaiah Kane Sr. 266,487 (187,744-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Secretary of state",
+          "coverage": "Selected statewide executive race",
+          "race_path": null,
+          "candidates": "Amanda López Askin; Ramona L. Goolsby",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Amanda López Askin 436,913; Ramona L. Goolsby 280,074 (156,839-vote margin)",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/executives/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sos.nm.gov/2026/11/24/state-canvassing-board-certifies-2026-general-election-results/",
+          "title": "State Canvassing Board Certifies 2026 General Election Results",
+          "publisher": "New Mexico Secretary of State",
+          "version": "November 24 release",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        },
+        {
+          "url": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=FED&map=CTY",
+          "title": "Certified federal returns",
+          "publisher": "New Mexico Secretary of State",
+          "version": "Official Results, November 24 update",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        },
+        {
+          "url": "https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY",
+          "title": "Certified statewide returns",
+          "publisher": "New Mexico Secretary of State",
+          "version": "Official Results, November 24 update",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-11-24",
+        "effective": null,
+        "certified": "2026-11-24",
+        "printed": null,
+        "first_observed": "2026-11-30",
+        "last_checked": "2026-12-01T03:34:52Z"
+      },
+      "caveats": [
+        "Comparable prior figures are not retained in this record. Reported margins are the difference between the two listed totals."
+      ]
+    },
+    {
+      "id": "WI-2026-11-30-state-canvass-certification",
+      "state": "WI",
+      "kind": "certification",
+      "status": "Certified in the signed Wisconsin Elections Commission canvass statements",
+      "group_title": "Wisconsin statewide general-election certification",
+      "authority": "Wisconsin Elections Commission Chair Don M. Millis",
+      "summary": "The Wisconsin Elections Commission posted signed canvass statements for the November 3 general election and confirmed the November 30 certification date.",
+      "contests": [
+        {
+          "contest": "Governor and Lieutenant Governor",
+          "coverage": "Governor race coverage",
+          "race_path": null,
+          "candidates": "David Crowley / Sarah Godlewski; Tom Tiffany / David Varnam",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "David Crowley and Sarah Godlewski certified elected",
+          "change": "State certification recorded",
+          "coverage_path": "/governors/"
+        },
+        {
+          "contest": "Attorney general",
+          "coverage": "Selected statewide executive race",
+          "race_path": null,
+          "candidates": "Josh Kaul; Eric Toney",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Josh Kaul certified elected",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Secretary of state",
+          "coverage": "Selected statewide executive race",
+          "race_path": null,
+          "candidates": "JoCasta Zamarripa; Jay Schroeder",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "JoCasta Zamarripa certified elected",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "U.S. House, Wisconsin District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wi-1/",
+          "candidates": "Mitchell Berman; Bryan Steil",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Mitchell Berman certified elected",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Wisconsin District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wi-2/",
+          "candidates": "Mark Pocan",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Mark Pocan certified elected",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Wisconsin District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wi-3/",
+          "candidates": "Rebecca Cooke; Derrick Van Orden",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Rebecca Cooke certified elected",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Wisconsin District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wi-4/",
+          "candidates": "Gwen Moore; Tim Rogers",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Gwen Moore certified elected",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Wisconsin District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wi-5/",
+          "candidates": "Scott Fitzgerald; Andrew Beck",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Scott Fitzgerald certified elected",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Wisconsin District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wi-6/",
+          "candidates": "Glenn Grothman; Bradley Smith",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Glenn Grothman certified elected",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Wisconsin District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wi-7/",
+          "candidates": "Michael Alfonso; Fred Clark",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Michael Alfonso certified elected",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Wisconsin District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wi-8/",
+          "candidates": "Tony Wied; Rick Crosson",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Tony Wied certified elected",
+          "change": "State certification recorded",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "Wisconsin Senate",
+          "coverage": "State legislature, covered at chamber level",
+          "race_path": null,
+          "candidates": "Candidates by district in the signed canvass",
+          "scope_kind": "full_contest",
+          "scope": "Full contests in the listed chamber",
+          "before": null,
+          "after": "All 17 contests in odd-numbered districts 1 through 33 certified",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/legislatures/"
+        },
+        {
+          "contest": "Wisconsin Assembly",
+          "coverage": "State legislature, covered at chamber level",
+          "race_path": null,
+          "candidates": "Candidates by district in the signed canvass",
+          "scope_kind": "full_contest",
+          "scope": "Full contests in the listed chamber",
+          "before": null,
+          "after": "All 99 district contests certified",
+          "change": "State certification recorded",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Canvass%20Statements_Signed.pdf",
+          "title": "Signed November 3 general-election canvass statements",
+          "publisher": "Wisconsin Elections Commission",
+          "version": "Signed November 30",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        },
+        {
+          "url": "https://elections.wi.gov/election-result/november-3-2026-general-election-results",
+          "title": "November 3, 2026 General Election Results",
+          "publisher": "Wisconsin Elections Commission",
+          "version": "November 30 results release",
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        },
+        {
+          "url": "https://elections.wi.gov/sites/default/files/documents/November%203%202026%20General%20Election%20Ward%20by%20Ward%20Report.xlsx",
+          "title": "Official general-election ward-by-ward report",
+          "publisher": "Wisconsin Elections Commission",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-01T03:34:52Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-11-30",
+        "effective": null,
+        "certified": "2026-11-30",
+        "printed": null,
+        "first_observed": "2026-11-30",
+        "last_checked": "2026-12-01T03:34:52Z"
+      },
+      "caveats": [
+        "The signed statements identify the elected candidates. Prior totals and summarized certified margins are not stated in those statements. The commission separately provides ward-level tabulations."
+      ]
     }
   ]
 }
