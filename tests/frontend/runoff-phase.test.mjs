@@ -183,7 +183,13 @@ test('Louisiana runoff guidance links to the ballot and parish locations and kee
 });
 
 test('built runoff desk and linked guides show the local next actions', { skip: freshExport ? false : 'no fresh static export' }, () => {
-  const readExport = path => readFileSync(new URL('../../out/' + path + '/index.html', import.meta.url), 'utf8');
+  const readExport = path => {
+    const html = readFileSync(new URL('../../out/' + path + '/index.html', import.meta.url), 'utf8');
+    const mainStart = html.indexOf('<main id="main">');
+    const mainEnd = html.indexOf('</main>', mainStart);
+    assert.ok(mainStart >= 0 && mainEnd > mainStart, path);
+    return html.slice(mainStart, mainEnd);
+  };
   const home = readFileSync(new URL('../../out/index.html', import.meta.url), 'utf8');
   const card = state => {
     const start = home.indexOf('data-state="' + state + '" data-runoff-phase=');
@@ -199,17 +205,39 @@ test('built runoff desk and linked guides show the local next actions', { skip: 
   const georgia = card('GA');
   assert.ok(georgia.includes('href="/states/ga/#doraville-runoff"'));
   assert.match(georgia, /District 2, Post 2 At Large.*Advance voting ended November 25\. For the December 1 election/);
+  assert.match(georgia, /Advance voting ended in November/);
+  assert.match(georgia, /The application deadline passed on November 20/);
+  assert.match(georgia, /Early-voting drop boxes could close before that deadline/);
+  assert.ok(georgia.includes('href="/states/ga/#chatham-school-board-runoff"'));
   const lookup = georgia.indexOf('href="' + georgiaLookupUrl + '"');
   assert.ok(lookup >= 0 && lookup < georgia.indexOf('Georgia general runoff calendar'));
   assert.ok(georgia.includes('href="' + countyElectionsUrl + '"'));
-  for (const path of ['states/ga', 'elections/GA/georgia/da691886f7a6ce57']) {
+  // The dated election entries render the same fragments through DeadlineList.
+  for (const path of ['states/ga', 'results/ga', 'elections/GA/georgia/da691886f7a6ce57']) {
     const guide = readExport(path);
     const doraville = guide.indexOf('id="doraville-runoff"');
     assert.notEqual(doraville, -1, path);
     const note = guide.slice(doraville, guide.indexOf('</p>', doraville));
     assert.match(note, /Election Day is Tuesday, December 1, 2026\. Advance voting ended November 25/);
     assert.ok(note.includes('href="' + georgiaLookupUrl + '"'), path);
+    const chatham = guide.indexOf('id="chatham-school-board-runoff"');
+    assert.notEqual(chatham, -1, path);
+    assert.match(guide.slice(chatham, guide.indexOf('</div>', chatham)), /lists 15 participating precincts/);
+    assert.match(guide, /The absentee application deadline passed on November 20/);
   }
   const mississippi = card('MS');
   assert.ok(!mississippi.includes(sampleBallotUrl) && !mississippi.includes(georgiaLookupUrl));
+  assert.match(mississippi, /Only precincts with a runoff contest are participating/);
+  assert.match(mississippi, /Circuit clerks&#x27; offices were open/);
+  for (const path of ['states/ms', 'results/ms', 'elections/MS/mississippi/b7d3d9575f9d794c']) {
+    const guide = readExport(path);
+    assert.match(guide, /Poll hours for participating precincts: 7 a\.m\. to 7 p\.m\. Central time/);
+    assert.match(guide, /In-person absentee voting ended at noon Central time on November 28/);
+    assert.match(guide, /receive the ballot by 5 p\.m\. Central time on December 8/);
+  }
+  const texas = readExport('states/tx');
+  assert.match(texas, /id="webb-laredo-district-eight"[^<]*<\/h3>\s*<p>Election Day: Saturday, December 5, 2026/);
+  assert.match(texas, /id="webb-joint-general-runoff"[^<]*<\/h3>\s*<p>Election Day: Saturday, December 12, 2026/);
+  assert.match(texas, /December 1 is the deadline for the .* to receive ballot-by-mail applications/);
+  assert.match(texas, /id="el-paso-city-runoff".*Saturday, December 12, 2026.*hours in Mountain time/s);
 });

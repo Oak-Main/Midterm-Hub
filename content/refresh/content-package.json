@@ -37148,9 +37148,9 @@
       "existing_calendar_id": "da691886f7a6ce57",
       "registration_state_local": "2026-10-05",
       "registration_federal": "2026-11-02",
-      "early_voting_note": "Advance voting begins as soon as possible and no later than November 23. Official sources differ on the last day; check the county election authority for its dates and hours. Fulton County lists November 21 as its first early-voting day for a possible runoff; confirm the local schedule.",
+      "early_voting_note": "December 1, 2026 update. Advance voting ended in November. The statewide schedule called for a start by November 23. Official sources differed on the last day. Check the county election authority for the dates it used. Fulton County listed November 21 as its first early-voting day for a possible runoff.",
       "absentee_request_date": "2026-11-20",
-      "ordinary_absentee_return": "Received by close of polls December 1; early-voting drop boxes can close earlier.",
+      "ordinary_absentee_return": "Ballot receipt deadline: close of polls December 1. Early-voting drop boxes could close before that deadline. Check with your county registrar for Election Day return options.",
       "election_day_hours": "7 a.m.\u20137 p.m. local time",
       "early_voting_note_previous_superseded": "Statewide: starts as soon as possible, no later than November 23, through November 25. Some counties, including Fulton, schedule a November 21 start; use the local calendar.",
       "early_voting_note_correction": "Corrected November 2, 2026: Georgia.gov lists November 23\u201325, while the Secretary of State calendar lists November 27 as the last day. Do not assert a uniform November 25 ending.",
@@ -37163,7 +37163,7 @@
       "voting_window": {
         "kind": "advance_voting",
         "first_day": "2026-11-23",
-        "first_day_note": "Starts as soon as possible and no later than November 23; Fulton County lists November 21.",
+        "first_day_note": "The schedule called for advance voting to start by November 23. Fulton County listed November 21 as its first day for a possible runoff.",
         "last_day": "2026-11-27",
         "last_day_conflict": [
           "2026-11-25",
@@ -37213,10 +37213,10 @@
       "voting_window": {
         "kind": "in_person_absentee",
         "first_day": null,
-        "first_day_note": "The Secretary of State calendar gives no first day for runoff in-person absentee voting; ask your circuit clerk.",
+        "first_day_note": "The Secretary of State calendar did not specify the first day for runoff in-person absentee voting.",
         "last_day": "2026-11-28",
         "last_day_time": "noon",
-        "hours_note": "Circuit clerks' offices are open 8 a.m.\u2013noon on Saturdays November 21 and November 28 for runoff absentee voting.",
+        "hours_note": "Circuit clerks' offices were open 8 a.m.\u2013noon on Saturdays November 21 and November 28 for runoff absentee voting.",
         "closed_days": [],
         "source_ids": [
           "MS-CALENDAR-20261115"
