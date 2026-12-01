@@ -34,6 +34,7 @@ function RunoffCard({ card, today }: { card: DeskCard; today: string | null }) {
   const left = countdown(today, card.date);
   const louisiana = card.state === "LA";
   const georgia = card.state === "GA";
+  const mississippi = card.state === "MS";
   const guideHref = card.guideHref + (louisiana ? "#louisiana-runoff" : georgia ? "#doraville-runoff" : "");
   const timeZone = louisiana ? " (Central time)" : "";
   return (
@@ -44,6 +45,8 @@ function RunoffCard({ card, today }: { card: DeskCard; today: string | null }) {
       </div>
       {louisiana && <p className="mt-3 text-sm">For December 12, first <a className="editorial-link" href="https://voterportal.sos.la.gov/sampleballot">check your sample ballot</a> for your parish, ward and precinct. If your ballot lists a contest, <a className="editorial-link" href="https://voterportal.sos.la.gov/earlyvoting">find early voting locations in your parish</a>.</p>}
       {georgia && <p className="mt-3 text-sm"><strong>DeKalb County · City of Doraville Special Election Runoff, District 2, Post 2 At Large</strong><br />Advance voting ended November 25. For the December 1 election, <a className="editorial-link" href="https://mvp.sos.ga.gov/s/">check your assigned polling place in Georgia’s My Voter Page</a>. <a className="editorial-link" href="https://dekalbcountyga.gov/departments/voter-registration-and-elections">DeKalb County election information</a>.</p>}
+      {georgia && <p className="mt-3 text-sm"><Link className="editorial-link" href="/states/ga/#chatham-school-board-runoff">Chatham County School Board District 2 runoff</Link> · December 1</p>}
+      {mississippi && <p className="mt-3 text-sm"><a className="editorial-link" href="https://myelectionday.sos.state.ms.us/">Check My Election Day</a> for a runoff in your precinct and your sample ballot. Only precincts with a runoff contest are participating.</p>}
       <p className={georgia ? "mt-3 rule-label" : "mt-1 rule-label"}>{georgia ? "Georgia general runoff calendar" : card.electionName}{card.conditional ? " · if required" : ""}</p>
       {status && <p className="mt-3 font-bold leading-snug">{status}</p>}
       <dl className="mt-3 grid gap-x-4 gap-y-2 text-sm sm:grid-cols-[9.5rem_1fr]">
