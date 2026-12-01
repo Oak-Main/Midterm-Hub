@@ -2267,15 +2267,17 @@ URL:https://sos.ga.gov/sites/default/files/forms/2026%20Elections%20Calen
 END:VEVENT
 BEGIN:VEVENT
 UID:b7d3d9575f9d794c@midtermwatch.com
-DTSTAMP:20261020T202241Z
+DTSTAMP:20261201T092138Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:MS — conditional runoff
-DESCRIPTION:Eligible general/special nonpartisan contests\, if needed\; n
- ot a Senate general-election runoff rule\nNo general early voting. For q
- ualifying absentee voters\, in-person absentee voting ends at noon Novem
- ber 28.\nMail: postmark by December 1\; delivery within five business da
- ys\, by December 8. Eligibility and permitted return method still apply.
+DESCRIPTION:Eligible general/special nonpartisan contests\, if needed\; no
+ t a Senate general-election runoff rule\nNovember 30\, 2026 update: No gen
+ eral early voting. In-person absentee voting for eligible voters ended at 
+ noon Central time on November 28\, 2026.\nMail: postmark by December 1. Th
+ e circuit clerk must receive the ballot by 5 p.m. Central time December 8.
+  Eligibility and permitted return method still apply.
 URL:https://www.sos.ms.gov/content/documents/elections/2026%20Elections%2
  0Calendar.pdf
 END:VEVENT

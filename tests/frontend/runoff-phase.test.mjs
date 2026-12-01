@@ -86,6 +86,10 @@ test('desk facts cite dated register entries; earlier check dates are not overwr
   assert.equal(byId.get('LA-DATES').retrieved_on, '2026-10-20');
   assert.equal(byId.get('MS-CALENDAR').retrieved_on, '2026-10-20');
   assert.equal(byId.get('GA-SOS-2026-RUNOFF').retrieved_on, '2026-11-02');
+  const msRunoffNotice = 'MS-GENERAL-RUNOFF-NOTICE-20261130';
+  assert.ok(runoff('MS').source_ids.includes(msRunoffNotice));
+  assert.ok(runoff('MS').desk_source_ids.includes(msRunoffNotice));
+  assert.equal(byId.get(msRunoffNotice).source_updated, '2026-11-24');
 });
 
 test('contests come only from an official ballot source, with no candidate names', () => {
@@ -97,10 +101,15 @@ test('contests come only from an official ballot source, with no candidate names
   }
 });
 
-test('the calendar link is offered only where the .ics event carries the current early-voting text', () => {
+test('the calendar link requires current early-voting and absentee-return instructions', () => {
   const ics = decodeIcs(readFileSync(new URL('../../public/downloads/midterm-watch-voting-2026-10-20.ics', import.meta.url)));
   assert.equal(icsHasCurrentRunoffEvent(ics, runoff('LA')), true);
-  assert.equal(icsHasCurrentRunoffEvent(ics, runoff('MS')), true);
+  const ms = runoff('MS');
+  assert.match(ms.early_voting_note, /^November 30, 2026 update:.*ended at noon Central time on November 28, 2026/);
+  assert.ok(ms.early_voting_note_source_ids.includes('MS-GENERAL-RUNOFF-NOTICE-20261130'));
+  assert.equal(icsHasCurrentRunoffEvent(ics, ms), true);
+  const stale = ics.replace('5 p.m. Central time December 8', 'December 8');
+  assert.equal(icsHasCurrentRunoffEvent(stale, ms), false);
   // The October 20 file's Georgia event still says "through November 25".
   assert.equal(icsHasCurrentRunoffEvent(ics, runoff('GA')), false);
 });
@@ -141,7 +150,7 @@ test('built home page: runoff title, description budget, Event data and section 
     assert.equal(event.organizer, undefined);
   }
 
-  assert.ok(home.includes('The 2026 midterms · Runoff desk · checked November 15, 2026'));
+  assert.ok(home.includes('The 2026 midterms · Runoff desk · checked November 30, 2026'));
   assert.ok(home.includes('Runoffs: Georgia and Mississippi on December 1, Louisiana on December 12.'));
   const desk = home.indexOf('data-runoff-desk');
   const electionDay = home.indexOf('Election Day results · November 3, 2026');
