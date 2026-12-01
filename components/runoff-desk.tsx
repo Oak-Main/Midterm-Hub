@@ -25,7 +25,12 @@ const icsText = icsFile ? decodeIcs(readFileSync(join(process.cwd(), 'public/dow
 function card(record: RunoffRecord): DeskCard {
   const sources = (record.desk_source_ids ?? record.source_ids).map(source);
   const authority = source((record.authority_source_ids ?? record.source_ids)[0]);
-  const request = record.absentee_request_date ? `Request by ${record.absentee_request_time ? `${record.absentee_request_time} ` : ''}${longDate(record.absentee_request_date)}.` : '';
+  const requestDate = record.absentee_request_date && longDate(record.absentee_request_date);
+  const request = requestDate
+    ? record.state === 'GA'
+      ? `The application deadline passed on ${requestDate}.`
+      : `Request by ${record.absentee_request_time ? `${record.absentee_request_time} ` : ''}${requestDate}.`
+    : '';
   return {
     ...record,
     name: guideFor(record.state)?.name ?? record.state,
