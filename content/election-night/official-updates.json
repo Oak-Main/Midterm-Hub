@@ -7450,6 +7450,143 @@
       "caveats": [
         "The portal shows a November 30, 2026 update at 8:17:49 p.m. (time zone not stated). The county does not state a separate publication or certification-signature date."
       ]
+    },
+    {
+      "id": "KS-2026-12-01-state-certification",
+      "state": "KS",
+      "kind": "certification",
+      "status": "Certified general-election results",
+      "group_title": "Kansas November 3 general election",
+      "authority": "Kansas State Board of Canvassers",
+      "summary": "On December 1, the Kansas State Board of Canvassers certified the November 3 general election after reviewing returns from all 105 counties. The Secretary of State's official report gives certified vote totals for the eight contests listed below.",
+      "contests": [
+        {
+          "contest": "U.S. Senate",
+          "coverage": "U.S. Senate race coverage",
+          "race_path": null,
+          "candidates": "Adam Hamilton; Roger Marshall; David C Graham",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Adam Hamilton 572,401 (51.17%); Roger Marshall 512,385 (45.80%); David C Graham 33,947 (3.03%). Hamilton led by 60,016 votes.",
+          "change": "Awaiting state certification → certified December 1",
+          "coverage_path": "/senate/"
+        },
+        {
+          "contest": "U.S. House, Kansas District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ks-1/",
+          "candidates": "Tracey Mann; Lauren Reinhold; Steven Jacob",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Tracey Mann 152,521 (59.18%); Lauren Reinhold 98,159 (38.09%); Steven Jacob 7,024 (2.73%). Mann led by 54,362 votes.",
+          "change": "Awaiting state certification → certified December 1",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Kansas District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ks-2/",
+          "candidates": "Derek Schmidt; Don Coover; John Hauer",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Derek Schmidt 127,189 (51.06%); Don Coover 112,472 (45.15%); John Hauer 9,423 (3.78%). Schmidt led by 14,717 votes.",
+          "change": "Awaiting state certification → certified December 1",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Kansas District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ks-3/",
+          "candidates": "Sharice L. Davids; Eric Jenkins; Steven A Hohe",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Sharice L. Davids 204,691 (59.63%); Eric Jenkins 131,489 (38.30%); Steven A Hohe 7,089 (2.07%). Davids led by 73,202 votes.",
+          "change": "Awaiting state certification → certified December 1",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Kansas District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ks-4/",
+          "candidates": "Ron Estes; Katy Tyndell; Drew Cranmer",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Ron Estes 141,349 (53.34%); Katy Tyndell 117,291 (44.26%); Drew Cranmer 6,350 (2.40%). Estes led by 24,058 votes.",
+          "change": "Awaiting state certification → certified December 1",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "Governor and Lieutenant Governor",
+          "coverage": "Governor race coverage",
+          "race_path": null,
+          "candidates": "Cindy Holscher / KC Ohaebosim; Ty Masterson / Jeffrey Klemp",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Cindy Holscher / KC Ohaebosim 562,367 (50.50%); Ty Masterson / Jeffrey Klemp 551,225 (49.50%). The Holscher / Ohaebosim ticket led by 11,142 votes.",
+          "change": "Awaiting state certification → certified December 1",
+          "coverage_path": "/governors/"
+        },
+        {
+          "contest": "Secretary of State",
+          "coverage": "Selected statewide executive race",
+          "race_path": null,
+          "candidates": "Pat Proctor; Jennifer Day; Scott E. Morgan",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Pat Proctor 531,709 (48.13%); Jennifer Day 526,060 (47.61%); Scott E. Morgan 47,043 (4.26%). Proctor led by 5,649 votes.",
+          "change": "Awaiting state certification → certified December 1",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Attorney General",
+          "coverage": "Selected statewide executive race",
+          "race_path": null,
+          "candidates": "Chris Mann; Kris Kobach",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Chris Mann 563,794 (50.76%); Kris Kobach 546,854 (49.24%). Mann led by 16,940 votes.",
+          "change": "Awaiting state certification → certified December 1",
+          "coverage_path": "/down-ballot/executives/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html",
+          "title": "State Board of Canvassers certification announcement",
+          "publisher": "Kansas Secretary of State",
+          "version": "December 1, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-02T09:08:30Z"
+        },
+        {
+          "url": "https://www.sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
+          "title": "2026 General Election Official Vote Totals",
+          "publisher": "Kansas Secretary of State",
+          "version": null,
+          "sha256": "6cffb7f75c94fa090a0680c4ac1c324177542488c190d9bae9a19c558f674b5b",
+          "checked_at": "2026-12-02T09:08:27Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-12-01",
+        "effective": "2026-12-01",
+        "certified": "2026-12-01",
+        "printed": null,
+        "first_observed": "2026-12-01",
+        "last_checked": "2026-12-02T09:08:34Z"
+      },
+      "caveats": [
+        "The linked records do not state prior unofficial tallies for these contests. Margins are calculated from the certified first- and second-place totals.",
+        "December 1 is the publication date of the certification announcement. The vote-totals report does not state a separate publication date."
+      ]
     }
   ]
 }

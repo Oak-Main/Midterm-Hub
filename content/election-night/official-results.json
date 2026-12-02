@@ -215,13 +215,15 @@
       "state": "KS",
       "name": "Kansas",
       "authority": "Kansas Secretary of State",
-      "url": "https://sos.ks.gov/elections/election-results.html",
-      "requested_url": "https://sos.ks.gov/elections/election-results.html",
+      "url": "https://www.sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
+      "requested_url": "https://www.sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf",
       "http_status": 200,
-      "checked_at": "2026-11-02T23:33:31Z",
-      "page_kind": "landing",
-      "pending": true,
-      "notes": "Official results landing page lists 2026 Primary results only. A Kansas SOS press release (sos.ks.gov, 11-05-24) says the unofficial election-night reporting page goes live on the SOS website at 5 p.m. on election day and official results are posted on this page after the State Board of Canvassers certifies."
+      "checked_at": "2026-12-02T09:08:27Z",
+      "page_kind": "2026_general",
+      "pending": false,
+      "notes": "The Secretary of State's election results archive links this report as the 2026 official general election results. The state board certified the results on December 1, 2026.",
+      "label_seen": "2026 General Election Official Vote Totals",
+      "visitor_note": "The linked report lists certified vote totals for the November 3 general election."
     },
     {
       "state": "KY",
