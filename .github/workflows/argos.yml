@@ -1,13 +1,12 @@
-name: Argos visual preflight
+name: Argos visual tests
 
-# Capture-only preflight for the existing setup draft.
-# Argos uploads remain disabled until account usage and project linkage are verified.
-# This workflow requires no Argos credentials and never requests an OIDC token.
+# Takes screenshots of the built site and uploads them to Argos for visual review.
+# Sign-in to Argos uses GitHub OIDC (id-token: write). There is no ARGOS_TOKEN.
 on:
   workflow_dispatch:
     inputs:
       upload:
-        description: "Uploads are disabled during preflight; leave this false"
+        description: Upload this run's 12 screenshots to Argos
         type: boolean
         default: false
   pull_request:
@@ -71,15 +70,25 @@ concurrency:
 
 jobs:
   argos:
+    # No runner or install until the repository pilot is enabled. The selected
+    # same-repository PR is explicitly opted in, including while it is a draft.
     if: >-
-      (github.event_name == 'pull_request' &&
-       github.event.pull_request.head.repo.full_name == github.repository &&
-       github.event.pull_request.number == 85) ||
-      (github.event_name == 'workflow_dispatch' && inputs.upload != true)
+      vars.ARGOS_PILOT_ENABLED == 'true' &&
+      (
+        github.event_name == 'push' ||
+        github.event_name == 'workflow_dispatch' ||
+        (
+          github.event_name == 'pull_request' &&
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          format('{0}', github.event.pull_request.number) == vars.ARGOS_PILOT_PR
+        )
+      )
     permissions:
       contents: read
+      id-token: write
     env:
-      ARGOS_UPLOAD: "false"
+      # Manual diagnostics capture locally unless the upload input is checked.
+      ARGOS_UPLOAD: ${{ github.event_name != 'workflow_dispatch' && 'true' || inputs.upload && 'true' || 'false' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -116,11 +125,11 @@ jobs:
         working-directory: visual-tests
         run: npx playwright test
 
-      - name: Preserve the twelve preflight captures
-        if: ${{ !cancelled() }}
+      - name: Preserve failure diagnostics
+        if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: argos-preflight-${{ github.run_id }}-${{ github.run_attempt }}
-          path: visual-tests/test-results/**/argos/**
+          name: argos-failure-${{ github.run_id }}-${{ github.run_attempt }}
+          path: visual-tests/test-results/
           if-no-files-found: ignore
           retention-days: 7
