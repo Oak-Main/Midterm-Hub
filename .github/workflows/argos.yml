@@ -1,0 +1,54 @@
+name: Argos visual tests
+
+# Takes screenshots of the built site and uploads them to Argos for visual review.
+# Sign-in to Argos uses GitHub OIDC (id-token: write). There is no ARGOS_TOKEN.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: argos-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  argos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Build the site (same steps as the test workflow)
+        env:
+          SITE_ORIGIN: https://midtermwatch.com
+          SITE_CNAME: midtermwatch.com
+        run: |
+          npm ci
+          python -m pip install -r requirements.txt
+          npm run build
+
+      - name: Install the visual tests
+        working-directory: visual-tests
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+
+      - name: Run the visual tests and upload to Argos
+        working-directory: visual-tests
+        run: npx playwright test
