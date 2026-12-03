@@ -261,4 +261,7 @@ test('built runoff desk and linked guides show the local next actions', { skip: 
   assert.match(elPortal, /does not provide prepaid return postage/);
   assert.ok(elPortal.includes('href="https://www.votemiamidade.gov/elections/voters/information.page"'));
   assert.doesNotMatch(elPortal, /November 19|early voting/i);
+  const decemberFirst = florida.match(/<section id="miami-dade-municipal-runoffs"[\s\S]*?<\/section>/)?.[0] ?? '';
+  assert.match(decemberFirst, /Sunny Isles Beach held municipal runoffs/);
+  assert.doesNotMatch(decemberFirst, /hold municipal runoffs|have temporarily changed|confirm your assigned Election Day polling place/i);
 });
