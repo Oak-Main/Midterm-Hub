@@ -238,6 +238,27 @@ test('built runoff desk and linked guides show the local next actions', { skip: 
   const texas = readExport('states/tx');
   assert.match(texas, /id="webb-laredo-district-eight"[^<]*<\/h3>\s*<p>Election Day: Saturday, December 5, 2026/);
   assert.match(texas, /id="webb-joint-general-runoff"[^<]*<\/h3>\s*<p>Election Day: Saturday, December 12, 2026/);
-  assert.match(texas, /December 1 is the deadline for the .* to receive ballot-by-mail applications/);
+  assert.match(texas, /Early voting ended December 1/);
+  assert.match(texas, /to receive ballot-by-mail applications for this runoff expired December 1/);
   assert.match(texas, /id="el-paso-city-runoff".*Saturday, December 12, 2026.*hours in Mountain time/s);
+
+  const hub = readExport('states');
+  assert.ok(hub.includes('href="/states/tx/#corpus-christi-runoff"'));
+  assert.ok(hub.includes('href="/states/fl/#el-portal-runoff"'));
+  const corpus = texas.match(/<section id="corpus-christi-runoff"[\s\S]*?<\/section>/)?.[0] ?? '';
+  assert.match(corpus, /December 12, 2026, from 7 a\.m\. to 7 p\.m\. Central time/);
+  assert.match(corpus, /November 30 through Friday, December 4, from 8 a\.m\. to 5 p\.m\./);
+  assert.match(corpus, /December 7 and Tuesday, December 8, from 7 a\.m\. to 7 p\.m\./);
+  assert.match(corpus, /application expired Tuesday, December 1, at 5 p\.m\./);
+  assert.match(corpus, /Texas voter portal/);
+  assert.match(corpus, /Runoff Election Day Resources/);
+
+  const florida = readExport('states/fl');
+  const elPortal = florida.match(/<section id="el-portal-runoff"[\s\S]*?<\/section>/)?.[0] ?? '';
+  assert.match(elPortal, /December 8, 2026, vote at your assigned precinct between 7 a\.m\. and 7 p\.m\. Eastern time/);
+  assert.match(elPortal, /request deadline expired Thursday, November 26, at 5 p\.m\./);
+  assert.match(elPortal, /must receive your completed ballot by 7 p\.m\. Eastern time on Tuesday, December 8/);
+  assert.match(elPortal, /does not provide prepaid return postage/);
+  assert.ok(elPortal.includes('href="https://www.votemiamidade.gov/elections/voters/information.page"'));
+  assert.doesNotMatch(elPortal, /November 19|early voting/i);
 });
