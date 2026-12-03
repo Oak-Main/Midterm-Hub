@@ -7,18 +7,26 @@ export default defineConfig({
   testDir: "./tests",
   fullyParallel: true,
   forbidOnly: !!process.env.CI,
-  retries: process.env.CI ? 1 : 0,
+  retries: 0,
   reporter: [
     process.env.CI ? ["dot"] : ["list"],
     [
       "@argos-ci/playwright/reporter",
-      // Screenshots are uploaded to Argos only in CI. Local runs just take them.
-      createArgosReporterOptions({ uploadToArgos: !!process.env.CI }),
+      // CI alone never authorizes an upload. The workflow explicitly opts each run in.
+      createArgosReporterOptions({
+        uploadToArgos: !!process.env.CI && process.env.ARGOS_UPLOAD === "true",
+      }),
     ],
   ],
   use: {
     baseURL: `http://127.0.0.1:${PORT}`,
     trace: "off",
+    screenshot: "off",
+    video: "off",
+    locale: "en-US",
+    timezoneId: "UTC",
+    colorScheme: "light",
+    reducedMotion: "reduce",
     // Argos's recommended flags for stable text rendering.
     launchOptions: { args: ["--disable-lcd-text", "--font-render-hinting=none"] },
   },

@@ -1,23 +1,86 @@
-name: Argos visual tests
+name: Argos visual preflight
 
-# Takes screenshots of the built site and uploads them to Argos for visual review.
-# Sign-in to Argos uses GitHub OIDC (id-token: write). There is no ARGOS_TOKEN.
+# Capture-only preflight for the existing setup draft.
+# Argos uploads remain disabled until account usage and project linkage are verified.
+# This workflow requires no Argos credentials and never requests an OIDC token.
 on:
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: "Uploads are disabled during preflight; leave this false"
+        type: boolean
+        default: false
   pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - 'app/**'
+      - 'components/**'
+      - 'lib/**'
+      - 'content/**'
+      - 'public/**'
+      - 'assets/**'
+      - 'civic/**'
+      - 'intake/**'
+      - 'seed/**'
+      - 'generated/**'
+      - 'scripts/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'requirements*.txt'
+      - 'pyproject.toml'
+      - 'uv.lock'
+      - 'schema.sql'
+      - 'next.config.*'
+      - 'postcss.config.*'
+      - 'tsconfig.json'
+      - 'visual-tests/**'
+      - '.github/workflows/argos.yml'
   push:
     branches: [main]
+    paths:
+      - 'app/**'
+      - 'components/**'
+      - 'lib/**'
+      - 'content/**'
+      - 'public/**'
+      - 'assets/**'
+      - 'civic/**'
+      - 'intake/**'
+      - 'seed/**'
+      - 'generated/**'
+      - 'scripts/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'requirements*.txt'
+      - 'pyproject.toml'
+      - 'uv.lock'
+      - 'schema.sql'
+      - 'next.config.*'
+      - 'postcss.config.*'
+      - 'tsconfig.json'
+      - 'visual-tests/**'
+      - '.github/workflows/argos.yml'
 
 permissions:
   contents: read
-  id-token: write
 
 concurrency:
-  group: argos-${{ github.ref }}
-  cancel-in-progress: true
+  group: argos-${{ github.head_ref || github.ref_name }}
+  # Preserve main baseline runs; superseded PR captures may be cancelled.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   argos:
-    runs-on: ubuntu-latest
+    if: >-
+      (github.event_name == 'pull_request' &&
+       github.event.pull_request.head.repo.full_name == github.repository &&
+       github.event.pull_request.number == 85) ||
+      (github.event_name == 'workflow_dispatch' && inputs.upload != true)
+    permissions:
+      contents: read
+    env:
+      ARGOS_UPLOAD: "false"
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -49,6 +112,15 @@ jobs:
           npm ci
           npx playwright install --with-deps chromium
 
-      - name: Run the visual tests and upload to Argos
+      - name: Capture the visual tests (upload only when explicitly enabled)
         working-directory: visual-tests
         run: npx playwright test
+
+      - name: Preserve the twelve preflight captures
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: argos-preflight-${{ github.run_id }}-${{ github.run_attempt }}
+          path: visual-tests/test-results/**/argos/**
+          if-no-files-found: ignore
+          retention-days: 7
