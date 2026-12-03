@@ -26,11 +26,6 @@ const HIDE_CSS = `
 // A fixed "today", so countdowns and date-dependent sections render the same on every run.
 const FIXED_NOW = new Date("2026-12-01T12:00:00-08:00");
 
-// Temporary test-only negative control: only the two home captures should change.
-// Never merge this diagnostic outline into the pilot suite.
-const HOME_OUTLINE_CONTROL =
-  "main { outline: 6px solid #ff00ff !important; outline-offset: -6px !important; }";
-
 for (const [name, path, heading] of PAGES) {
   test(`${name} (${path})`, async ({ page, baseURL }) => {
     await page.clock.setFixedTime(FIXED_NOW);
@@ -44,7 +39,7 @@ for (const [name, path, heading] of PAGES) {
     await expect(page).toHaveURL(new URL(path, baseURL).href);
     await argosScreenshot(page, name, {
       viewports: VIEWPORTS,
-      argosCSS: name === "home" ? `${HIDE_CSS}\n${HOME_OUTLINE_CONTROL}` : HIDE_CSS,
+      argosCSS: HIDE_CSS,
       // Argos calls this for each viewport, preserving the existing image names.
       beforeScreenshot: async () => {
         const h1 = page.getByRole("heading", { level: 1 });
