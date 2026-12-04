@@ -7587,6 +7587,600 @@
         "The linked records do not state prior unofficial tallies for these contests. Margins are calculated from the certified first- and second-place totals.",
         "December 1 is the publication date of the certification announcement. The vote-totals report does not state a separate publication date."
       ]
+    },
+    {
+      "id": "AZ-2026-12-02-house-27-recount-certification",
+      "state": "AZ",
+      "kind": "certification",
+      "status": "Recount results certified by the court",
+      "group_title": "Arizona House Legislative District 27 recount",
+      "authority": "Maricopa County Superior Court",
+      "summary": "Judge Gregory S. Como signed the order certifying the full Legislative District 27 recount on December 2. Deborah Howard and Lisa Fink remained the two highest vote-getters. Fink’s margin over Tony Rivero for the second seat narrowed from 313 to 312 votes.",
+      "contests": [
+        {
+          "contest": "Arizona House, Legislative District 27",
+          "coverage": "State legislative chamber coverage",
+          "race_path": null,
+          "candidates": "Deborah Howard (D); Lisa Fink (R); Tony Rivero (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest for two seats",
+          "before": "Deborah Howard 40,167; Lisa Fink 33,731; Tony Rivero 33,418 (Fink ahead of Rivero by 313 votes)",
+          "after": "Deborah Howard 40,169; Lisa Fink 33,732; Tony Rivero 33,420 (Fink ahead of Rivero by 312 votes)",
+          "change": "Original general-election count → court-certified recount. Howard and Fink remained first and second. Fink’s second-seat margin narrowed by one vote.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.azsos.gov/election/2026/canvass/Order-Certifiying-Recount-Results-LD27.pdf",
+          "title": "Superior Court order certifying Legislative District 27 recount results",
+          "publisher": "Arizona Secretary of State",
+          "version": "CV2026-057494, filed December 2, 2026",
+          "sha256": "737910180ea365524fdb87f46c701b4b4a866635ccb76937fd6448cc49befb5b",
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://apps.azsos.gov/election/2026/canvass/Report-Recount-Results-LD27.pdf",
+          "title": "Secretary of State’s Legislative District 27 recount report and original-count comparison",
+          "publisher": "Arizona Secretary of State",
+          "version": "December 2, 2026 recount report",
+          "sha256": "2abce04a053a49d358bbe2bffdd90c4e9746a9f923d38860d6223bcdfa842e21",
+          "checked_at": "2026-12-04T00:54:10Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": "2026-12-02",
+        "certified": "2026-12-02",
+        "printed": "Court filing stamped December 2, 2026, 1:40 p.m. (time zone not stated)",
+        "first_observed": "2026-12-02",
+        "last_checked": "2026-12-04T00:54:10Z"
+      },
+      "caveats": [
+        "The order gives the filing and certification date. The election office does not state a separate web publication date."
+      ]
+    },
+    {
+      "id": "AK-2026-12-03-house-6-recount",
+      "state": "AK",
+      "kind": "completed_recount",
+      "status": "Completed district recount with unofficial totals pending amended certification",
+      "authority": "Alaska Division of Elections",
+      "summary": "The Division’s December 2 recount report covers all nine precincts in House District 6. Brent Johnson’s lead over Sarah L. Vance narrowed from 59 to 53 votes.",
+      "contests": [
+        {
+          "contest": "Alaska House District 6",
+          "coverage": "State legislative chamber coverage",
+          "race_path": null,
+          "candidates": "Brent Johnson (nonpartisan); Sarah L. Vance (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Brent Johnson 5,088; Sarah L. Vance 5,029; write-ins 11 (Johnson ahead by 59 votes)",
+          "after": "Brent Johnson 5,087; Sarah L. Vance 5,034; write-ins 11 (Johnson ahead by 53 votes)",
+          "change": "Original official returns → completed recount with unofficial results. Johnson’s lead narrowed by six votes.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT%20HD6%20Recount.pdf",
+          "title": "House District 6 recount election summary",
+          "publisher": "Alaska Division of Elections",
+          "version": "December 2, 2026 report",
+          "sha256": "e49c4e3ac0c6910f6eaad1be8f5106b894bd1278d8b95cfbae37fa00d91f62ee",
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://www.elections.alaska.gov/enr/26GENR/results/StatementOfVotesCastRPT%20HD6%20Recount.pdf",
+          "title": "House District 6 recount statement of votes cast",
+          "publisher": "Alaska Division of Elections",
+          "version": "December 2, 2026 report",
+          "sha256": "16f7773b3bb1a21ccc9765ff3e6d997630dbf4e507fd1c26fed72dae674c1e6d",
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://www.elections.alaska.gov/enr/26GENR/results/HD6.pdf",
+          "title": "House District 6 statement of votes cast before the recount",
+          "publisher": "Alaska Division of Elections",
+          "version": "November 23, 2026 report",
+          "sha256": "a6781ad111d021eabefaec51cefa54f5cb98761f8e18b6c29ac81a55ae5d15f1",
+          "checked_at": "2026-12-04T00:54:10Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": null,
+        "printed": "December 2, 2026, 2:24:04 p.m. on the recount summary (time zone not stated)",
+        "first_observed": "2026-12-03",
+        "last_checked": "2026-12-04T00:54:10Z"
+      },
+      "caveats": [
+        "A separate publication date and exact recount completion date are not stated. The results index was last updated December 2 and the report was first observed December 3.",
+        "The report is headed “Official Recount Results.” The cited records do not document an amended certification for this contest."
+      ]
+    },
+    {
+      "id": "MD-2026-12-03-general-election-certification",
+      "state": "MD",
+      "kind": "certification",
+      "status": "Certified by the Maryland State Board of Canvassers",
+      "group_title": "Maryland governor and lieutenant governor, attorney general and eight U.S. House contests",
+      "authority": "Maryland State Board of Canvassers",
+      "summary": "On December 3 the board approved the tabulation, signed the statewide statement and announced certification. For the ten Midterm Watch contests below, the two leading tickets or candidates retained their December 1 vote totals and margins.",
+      "contests": [
+        {
+          "contest": "Maryland Governor and Lieutenant Governor",
+          "coverage": "Governor race coverage",
+          "race_path": null,
+          "candidates": "Wes Moore and Aruna Miller; Dan Cox and Rob Krop",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": "Wes Moore and Aruna Miller 1,477,881; Dan Cox and Rob Krop 684,056 (793,825-vote margin)",
+          "after": "Wes Moore and Aruna Miller 1,477,881; Dan Cox and Rob Krop 684,056 (793,825-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/governors/"
+        },
+        {
+          "contest": "Maryland Attorney General",
+          "coverage": "State executive race coverage",
+          "race_path": null,
+          "candidates": "Anthony G. Brown; James B. Rutledge, III",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": "Anthony G. Brown 1,568,006; James B. Rutledge, III 675,152 (892,854-vote margin)",
+          "after": "Anthony G. Brown 1,568,006; James B. Rutledge, III 675,152 (892,854-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "U.S. House, Maryland District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/md-1/",
+          "candidates": "Andy Harris; Dan Schwartz",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Andy Harris 165,256; Dan Schwartz 151,285 (13,971-vote margin)",
+          "after": "Andy Harris 165,256; Dan Schwartz 151,285 (13,971-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Maryland District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/md-2/",
+          "candidates": "John “Johnny O” Olszewski, Jr.; Dave Wallace",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "John “Johnny O” Olszewski, Jr. 189,855; Dave Wallace 101,464 (88,391-vote margin)",
+          "after": "John “Johnny O” Olszewski, Jr. 189,855; Dave Wallace 101,464 (88,391-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Maryland District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/md-3/",
+          "candidates": "Sarah Elfreth; Berney Flowers",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Sarah Elfreth 212,087; Berney Flowers 100,088 (111,999-vote margin)",
+          "after": "Sarah Elfreth 212,087; Berney Flowers 100,088 (111,999-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Maryland District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/md-4/",
+          "candidates": "Glenn F. Ivey; George E. McDermott",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Glenn F. Ivey 186,318; George E. McDermott 12,382 (173,936-vote margin)",
+          "after": "Glenn F. Ivey 186,318; George E. McDermott 12,382 (173,936-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Maryland District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/md-5/",
+          "candidates": "Adrian Boafo; Chris Chaffee",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Adrian Boafo 229,408; Chris Chaffee 92,643 (136,765-vote margin)",
+          "after": "Adrian Boafo 229,408; Chris Chaffee 92,643 (136,765-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Maryland District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/md-6/",
+          "candidates": "April McClain Delaney; Robin Ficker",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "April McClain Delaney 165,031; Robin Ficker 104,682 (60,349-vote margin)",
+          "after": "April McClain Delaney 165,031; Robin Ficker 104,682 (60,349-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Maryland District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/md-7/",
+          "candidates": "Kweisi Mfume; Scott M. Collier",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Kweisi Mfume 186,984; Scott M. Collier 31,818 (155,166-vote margin)",
+          "after": "Kweisi Mfume 186,984; Scott M. Collier 31,818 (155,166-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Maryland District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/md-8/",
+          "candidates": "Jamie Raskin; Cheryl Riley",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Jamie Raskin 245,950; Cheryl Riley 42,947 (203,003-vote margin)",
+          "after": "Jamie Raskin 245,950; Cheryl Riley 42,947 (203,003-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/house/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=ttXGu5wc158",
+          "title": "December 3 State Board of Canvassers certification recording",
+          "publisher": "Maryland State Board of Elections",
+          "version": "Official meeting recording, published December 3, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://elections.maryland.gov/elections/2026/general_results/index.html",
+          "title": "Official 2026 Gubernatorial General Election Results",
+          "publisher": "Maryland State Board of Elections",
+          "version": "Official results edition",
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_1.html",
+          "title": "Official totals for Governor and Lieutenant Governor",
+          "publisher": "Maryland State Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_3.html",
+          "title": "Official totals for Attorney General",
+          "publisher": "Maryland State Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_4.html",
+          "title": "Official totals for U.S. House Districts 1–8",
+          "publisher": "Maryland State Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-12-03",
+        "effective": "2026-12-03",
+        "certified": "2026-12-03",
+        "printed": null,
+        "first_observed": "2026-12-03",
+        "last_checked": "2026-12-04T00:54:10Z"
+      },
+      "caveats": [
+        "December 3 is the publication date of the board’s official meeting recording. The results tables do not state a separate publication date.",
+        "The before-and-after comparison covers the two leading tickets or candidates. The linked official tables list the remaining candidates and write-ins."
+      ]
+    },
+    {
+      "id": "WA-2026-12-03-state-canvass-certification",
+      "state": "WA",
+      "kind": "certification",
+      "status": "Certified in the signed statewide canvass",
+      "group_title": "Washington’s ten U.S. House and five Supreme Court contests",
+      "authority": "Washington Secretary of State Steve Hobbs",
+      "summary": "Secretary of State Steve Hobbs signed the statewide canvass of the November 3 general election on December 3. The same named-candidate totals and margins carry forward from the previously checked VoteWA returns for the ten U.S. House districts and five Supreme Court seats tracked here.",
+      "contests": [
+        {
+          "contest": "U.S. House, Washington District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-1/",
+          "candidates": "Suzan DelBene; Mary Silva",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Suzan DelBene 199,779; Mary Silva 95,216 (104,563-vote margin)",
+          "after": "Suzan DelBene 199,779; Mary Silva 95,216 (104,563-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-2/",
+          "candidates": "Rick Larsen; Edwin H. Feller",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Rick Larsen 232,344; Edwin H. Feller 115,537 (116,807-vote margin)",
+          "after": "Rick Larsen 232,344; Edwin H. Feller 115,537 (116,807-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-3/",
+          "candidates": "Marie Gluesenkamp Perez; John Braun",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Marie Gluesenkamp Perez 190,680; John Braun 161,207 (29,473-vote margin)",
+          "after": "Marie Gluesenkamp Perez 190,680; John Braun 161,207 (29,473-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-4/",
+          "candidates": "Amanda McKinney; John Duresky",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Amanda McKinney 131,334; John Duresky 113,521 (17,813-vote margin)",
+          "after": "Amanda McKinney 131,334; John Duresky 113,521 (17,813-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-5/",
+          "candidates": "Michael Baumgartner; Carmela Conroy",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Michael Baumgartner 173,037; Carmela Conroy 157,742 (15,295-vote margin)",
+          "after": "Michael Baumgartner 173,037; Carmela Conroy 157,742 (15,295-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-6/",
+          "candidates": "Emily Randall; Teresa Fox",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Emily Randall 225,213; Teresa Fox 134,575 (90,638-vote margin)",
+          "after": "Emily Randall 225,213; Teresa Fox 134,575 (90,638-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-7/",
+          "candidates": "Pramila Jayapal; Nirav Sheth",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Pramila Jayapal 328,359; Nirav Sheth 45,013 (283,346-vote margin)",
+          "after": "Pramila Jayapal 328,359; Nirav Sheth 45,013 (283,346-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-8/",
+          "candidates": "Kim Schrier; Spencer Meline",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Kim Schrier 195,458; Spencer Meline 145,683 (49,775-vote margin)",
+          "after": "Kim Schrier 195,458; Spencer Meline 145,683 (49,775-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 9",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-9/",
+          "candidates": "Adam Smith; Doug Basler",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Adam Smith 192,103; Doug Basler 59,705 (132,398-vote margin)",
+          "after": "Adam Smith 192,103; Doug Basler 59,705 (132,398-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 10",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-10/",
+          "candidates": "Marilyn Strickland; Chris D. Chung",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Marilyn Strickland 178,607; Chris D. Chung 98,656 (79,951-vote margin)",
+          "after": "Marilyn Strickland 178,607; Chris D. Chung 98,656 (79,951-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "Washington Supreme Court Position 1",
+          "coverage": "Selected judicial race coverage",
+          "race_path": null,
+          "candidates": "Colleen Melody; Scott Edwards",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": "Colleen Melody 1,771,757; Scott Edwards 1,174,919 (596,838-vote margin)",
+          "after": "Colleen Melody 1,771,757; Scott Edwards 1,174,919 (596,838-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/down-ballot/courts/"
+        },
+        {
+          "contest": "Washington Supreme Court Position 3",
+          "coverage": "Selected judicial race coverage",
+          "race_path": null,
+          "candidates": "Jaime Michelle Hawk; David Stevens",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": "Jaime Michelle Hawk 1,699,444; David Stevens 1,232,992 (466,452-vote margin)",
+          "after": "Jaime Michelle Hawk 1,699,444; David Stevens 1,232,992 (466,452-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/down-ballot/courts/"
+        },
+        {
+          "contest": "Washington Supreme Court Position 4",
+          "coverage": "Selected judicial race coverage",
+          "race_path": null,
+          "candidates": "Sean O’Donnell; Ian Birk",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": "Sean O’Donnell 1,468,120; Ian Birk 1,431,306 (36,814-vote margin)",
+          "after": "Sean O’Donnell 1,468,120; Ian Birk 1,431,306 (36,814-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/down-ballot/courts/"
+        },
+        {
+          "contest": "Washington Supreme Court Position 5",
+          "coverage": "Selected judicial race coverage",
+          "race_path": null,
+          "candidates": "Theo Angelis; Dave Larson",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": "Theo Angelis 1,630,194; Dave Larson 1,286,639 (343,555-vote margin)",
+          "after": "Theo Angelis 1,630,194; Dave Larson 1,286,639 (343,555-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/down-ballot/courts/"
+        },
+        {
+          "contest": "Washington Supreme Court Position 7",
+          "coverage": "Selected judicial race coverage",
+          "race_path": null,
+          "candidates": "Debra L. Stephens; Todd A. Bloom",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": "Debra L. Stephens 1,854,147; Todd A. Bloom 1,060,801 (793,346-vote margin)",
+          "after": "Debra L. Stephens 1,854,147; Todd A. Bloom 1,060,801 (793,346-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/down-ballot/courts/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf",
+          "title": "Signed December 3 Official Canvass of the Returns",
+          "publisher": "Washington Secretary of State",
+          "version": "Signed December 3, 2026",
+          "sha256": "71882b10f79b4b3c0caad72519d8a960c4dfd7a799254b659e7f01e287b7c730",
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://results.votewa.gov/results/public/washington/elections/20261103",
+          "title": "VoteWA November 3 general-election results",
+          "publisher": "Washington Secretary of State",
+          "version": "December 3 final results display",
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://results.votewa.gov/results/public/washington/elections/20261103/ballot-items/01000000-c099-693d-7874-08df1b28d7d2",
+          "title": "VoteWA Supreme Court Position 4 results",
+          "publisher": "Washington Secretary of State",
+          "version": "December 3 final results display",
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://www.sos.wa.gov/elections/data-research/election-data-and-maps/election-results-and-voters-pamphlets/2026-general-election-voters-guide/2026-general-election-voters-pamphlet-audio-guide",
+          "title": "Official voters’ pamphlet, Supreme Court seat labels",
+          "publisher": "Washington Secretary of State",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": "2026-12-03",
+        "certified": "2026-12-03",
+        "printed": null,
+        "first_observed": "2026-12-03",
+        "last_checked": "2026-12-04T00:54:10Z"
+      },
+      "caveats": [
+        "The signed canvass gives the certification date. The election office does not state a separate web publication date.",
+        "Page 8 of the signed canvass repeats “Position 3” above the Ian Birk and Sean O’Donnell row. The state’s voters’ pamphlet and VoteWA identify them as Position 4, and the Position 4 results show the same vote totals."
+      ]
+    },
+    {
+      "id": "MN-2026-12-03-us-house-1-recount",
+      "state": "MN",
+      "kind": "completed_recount",
+      "status": "Completed district recount with unofficial totals pending State Canvassing Board action",
+      "authority": "Minnesota Secretary of State",
+      "summary": "The Secretary of State’s December 3 update records 750 of 750 precincts and 100% of ballots recounted in U.S. House District 1. Jake Johnson’s lead narrowed from 324 votes in the November 19 certified canvass to 317 in the unofficial recount.",
+      "contests": [
+        {
+          "contest": "U.S. House, Minnesota District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mn-1/",
+          "candidates": "Jake Johnson (DFL); Brad Finstad (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Jake Johnson 163,065; Brad Finstad 162,741 (324-vote margin in the November 19 certified canvass)",
+          "after": "Jake Johnson 163,154; Brad Finstad 162,837 (317-vote unofficial recount margin)",
+          "change": "November 19 certified returns → completed recount with unofficial totals. Johnson’s margin narrowed by seven votes.",
+          "coverage_path": "/house/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://electionresults.sos.mn.gov/Results/Recount/Index?ersElectionId=201&recountId=63&scenario=RecountStatewide",
+          "title": "U.S. House District 1 statewide recount totals",
+          "publisher": "Minnesota Secretary of State",
+          "version": "December 3, 2026, 5:21 p.m. portal update",
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://electionresults.sos.mn.gov/Results/Recount/Index?ersElectionId=201&recountId=63&scenario=RecountCounty",
+          "title": "U.S. House District 1 recount results by county",
+          "publisher": "Minnesota Secretary of State",
+          "version": "December 3, 2026, 5:21 p.m. portal update",
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://www.sos.mn.gov/about-the-office/news-room/state-canvassing-board-certifies-results-of-the-2026-general-election/",
+          "title": "November 19 State Canvassing Board certification release",
+          "publisher": "Minnesota Secretary of State",
+          "version": "November 19 certification and pre-recount margin",
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": null,
+        "printed": "Results portal last updated December 3, 2026, 5:21 p.m. (time zone not stated)",
+        "first_observed": "2026-12-03",
+        "last_checked": "2026-12-04T00:54:10Z"
+      },
+      "caveats": [
+        "A separate publication date and exact recount completion time are not stated. The December 3 portal update shows all precincts recounted.",
+        "The totals include challenged ballots as initially counted. The board may adjust the result when it rules on the challenges. The recount totals remain unofficial."
+      ]
     }
   ]
 }

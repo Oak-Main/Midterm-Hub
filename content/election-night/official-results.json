@@ -22,12 +22,12 @@
       "url": "https://www.elections.alaska.gov/election-results/e/?id=26genr",
       "requested_url": "https://www.elections.alaska.gov/election-results/e/?id=26genr",
       "http_status": 200,
-      "checked_at": "2026-11-25T02:09:24Z",
+      "checked_at": "2026-12-04T00:54:10Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "The division links the official summary and final ranked-choice tabulations.",
+      "notes": "The division links the official general-election summary and a later House District 6 recount report. The cited recount record gives no amended certification.",
       "label_seen": "Results Status: Official",
-      "visitor_note": "The division links the official summary and final ranked-choice tabulations."
+      "visitor_note": "The Division links the certified general-election results and the later House District 6 recount report."
     },
     {
       "state": "AZ",
@@ -36,12 +36,12 @@
       "url": "https://azsos.gov/elections/election-information/2026-election-info",
       "requested_url": "https://azsos.gov/elections/election-information/2026-election-info",
       "http_status": 200,
-      "checked_at": "2026-12-01T03:34:52Z",
+      "checked_at": "2026-12-04T00:54:10Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Under the 2026 General Election heading, open the canvass signed on November 23.",
+      "notes": "The Secretary of State links the November 23 canvass and the December 2 order certifying the Legislative District 27 recount.",
       "label_seen": "November 3, 2026 General Election Canvass",
-      "visitor_note": "Under the 2026 General Election heading, open the canvass signed on November 23."
+      "visitor_note": "Under the 2026 General Election heading, open the November 23 canvass or the December 2 Legislative District 27 recount order."
     },
     {
       "state": "AR",
@@ -271,11 +271,12 @@
       "url": "https://elections.maryland.gov/elections/2026/general_results/index.html",
       "requested_url": "https://elections.maryland.gov/elections/2026/general_results/index.html",
       "http_status": 200,
-      "checked_at": "2026-11-10T17:41:51Z",
+      "checked_at": "2026-12-04T00:54:10Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Plain headless-browser check at 2026-11-10T17:41:51Z: the page names 'Unofficial 2026 Gubernatorial General Election Results' and displays the label 'Unofficial', with 2026 general-election results posted.",
-      "label_seen": "Unofficial"
+      "notes": "The State Board of Elections publishes official results. The State Board of Canvassers announced certification during its December 3 meeting.",
+      "label_seen": "Official 2026 Gubernatorial General Election Results",
+      "visitor_note": "The Maryland State Board of Canvassers certified the November 3 results on December 3."
     },
     {
       "state": "MA",
@@ -308,11 +309,11 @@
       "url": "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/",
       "requested_url": "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/",
       "http_status": 200,
-      "checked_at": "2026-12-01T03:34:52Z",
+      "checked_at": "2026-12-04T00:54:10Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "The Secretary of State links the general-election returns, the state canvass and recount results.",
-      "visitor_note": "The Secretary of State links the general-election returns, the state canvass and recount results."
+      "notes": "The Secretary of State links the November 19 canvass and the district recount reports. The U.S. House District 1 recount shows 100% complete with unofficial results.",
+      "visitor_note": "The Secretary of State links the certified general-election returns and the completed, unofficial U.S. House District 1 recount."
     },
     {
       "state": "MS",
@@ -616,11 +617,12 @@
       "url": "https://results.votewa.gov/results/public/washington/elections/20261103",
       "requested_url": "https://results.votewa.gov/results/public/washington/elections/20261103",
       "http_status": 200,
-      "checked_at": "2026-11-10T17:36:12Z",
+      "checked_at": "2026-12-04T00:54:10Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Plain headless-browser check at 2026-11-10T17:36:12Z: the page names '2026 General November 3, 2026' and displays the label 'UNOFFICIAL RESULTS', with 2026 general-election results posted. Located via https://www.sos.wa.gov/elections/data-research/election-data-and-maps/election-results-and-voters-pamphlets.",
-      "label_seen": "UNOFFICIAL RESULTS"
+      "notes": "VoteWA shows Final Results. The Secretary of State signed the statewide canvass on December 3.",
+      "label_seen": "FINAL RESULTS",
+      "visitor_note": "The Washington Secretary of State signed the statewide canvass on December 3."
     },
     {
       "state": "WV",
