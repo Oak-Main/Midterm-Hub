@@ -112,6 +112,7 @@ def built_site(tmp_path_factory) -> dict[str, str]:
             registration_deadline="2026-10-05", early_voting_start="2026-10-19",
             early_voting_end="2026-10-30", confidence="official",
             source_url="https://sos.example.gov/tx",
+            notes="Historical Texas election retained for the dated site rendering fixture.",
         ),
         ElectionRecord(
             state="VA", jurisdiction_type="municipality",

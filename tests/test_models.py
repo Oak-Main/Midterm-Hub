@@ -152,6 +152,18 @@ class TestOrderingWarnings:
 
 
 class TestRecencyHardFailure:
+    def test_thirty_day_cutoff(self, monkeypatch):
+        # The validator reads datetime.date.today() inside civic.models.
+        class DecemberFourth(datetime.date):
+            @classmethod
+            def today(cls):
+                return cls(2026, 12, 4)
+
+        monkeypatch.setattr("civic.models.datetime.date", DecemberFourth)
+        assert _valid(election_date="2026-11-04").election_date.isoformat() == "2026-11-04"
+        with pytest.raises(ValidationError, match="more than 30 days in the past"):
+            _valid(election_date="2026-11-03")
+
     def test_stale_date_without_historical_fails(self):
         old = (datetime.date.today() - datetime.timedelta(days=120)).isoformat()
         with pytest.raises(ValidationError):
