@@ -8181,6 +8181,139 @@
         "A separate publication date and exact recount completion time are not stated. The December 3 portal update shows all precincts recounted.",
         "The totals include challenged ballots as initially counted. The board may adjust the result when it rules on the challenges. The recount totals remain unofficial."
       ]
+    },
+    {
+      "id": "MS-2026-11-30-federal-election-certification",
+      "state": "MS",
+      "kind": "certification",
+      "status": "Certified by the Mississippi Secretary of State",
+      "group_title": "Mississippi U.S. Senate and U.S. House general-election results",
+      "authority": "Mississippi Secretary of State",
+      "summary": "Secretary of State Michael Watson signed five certificates on November 30 for the November 3 U.S. Senate and U.S. House elections. Each certificate identifies the candidate elected and includes the full contest totals.",
+      "contests": [
+        {
+          "contest": "U.S. Senate, Mississippi",
+          "coverage": "U.S. Senate coverage",
+          "race_path": null,
+          "candidates": "Scott Colom (D); Cindy Hyde-Smith (R); Ty Pinkins (I)",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Scott Colom 480,153; Cindy Hyde-Smith 472,122; Ty Pinkins 20,469 (8,031-vote margin)",
+          "change": "County returns available → full contest certified November 30.",
+          "coverage_path": "/senate/"
+        },
+        {
+          "contest": "U.S. House, Mississippi District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ms-1/",
+          "candidates": "Trent Kelly (R); Cliff Johnson (D); Johnny Baucom (L)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Trent Kelly 141,401; Cliff Johnson 99,147; Johnny Baucom 3,390 (42,254-vote margin)",
+          "change": "County returns available → full contest certified November 30.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Mississippi District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ms-2/",
+          "candidates": "Bennie G. Thompson (D); Ron Eller (R); Bennie Foster (I)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Bennie G. Thompson 169,048; Ron Eller 73,941; Bennie Foster 6,004 (95,107-vote margin)",
+          "change": "County returns available → full contest certified November 30.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Mississippi District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ms-3/",
+          "candidates": "Michael Guest (R); Michael A. Chiaradio (D); Erik Kiehle (L)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Michael Guest 147,295; Michael A. Chiaradio 106,650; Erik Kiehle 3,225 (40,645-vote margin)",
+          "change": "County returns available → full contest certified November 30.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Mississippi District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ms-4/",
+          "candidates": "Mike Ezell (R); Jeffrey Hulum III (D); Carl Boyanton",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Mike Ezell 133,614; Jeffrey Hulum III 79,367; Carl Boyanton 6,726 (54,247-vote margin)",
+          "change": "County returns available → full contest certified November 30.",
+          "coverage_path": "/house/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sos.ms.gov/elections/electionresults/2026GeneralCertified/Certification%20of%20Vote%20for%20United%20States%20Senate.pdf",
+          "title": "Certification of Vote for United States Senate",
+          "publisher": "Mississippi Secretary of State",
+          "version": "Signed November 30, 2026, with November 25 tabulation",
+          "sha256": "81986f277d75e5ca48bdb1290c05afa8d589e43d87124ca109b2de33f7386970",
+          "checked_at": "2026-12-04T22:43:39Z"
+        },
+        {
+          "url": "https://www.sos.ms.gov/elections/electionresults/2026GeneralCertified/Certification%20of%20Vote%20for%20United%20States%20House%20of%20Representatives,%20District%20One.pdf",
+          "title": "Certification of Vote for United States House of Representatives, District One",
+          "publisher": "Mississippi Secretary of State",
+          "version": "Signed November 30, 2026, with November 25 tabulation",
+          "sha256": "c493321f2a070390239189ee354712459f52912f38579f0f157920b975c1751e",
+          "checked_at": "2026-12-04T22:43:39Z"
+        },
+        {
+          "url": "https://www.sos.ms.gov/elections/electionresults/2026GeneralCertified/Certification%20of%20Vote%20for%20United%20States%20House%20of%20Representatives,%20District%20Two.pdf",
+          "title": "Certification of Vote for United States House of Representatives, District Two",
+          "publisher": "Mississippi Secretary of State",
+          "version": "Signed November 30, 2026, with November 25 tabulation",
+          "sha256": "ea79c62ff2643aa50523e2d2c37309130e384a8ed3b1f420e869c185583a5b26",
+          "checked_at": "2026-12-04T22:43:39Z"
+        },
+        {
+          "url": "https://www.sos.ms.gov/elections/electionresults/2026GeneralCertified/Certification%20of%20Vote%20for%20United%20States%20House%20of%20Representatives%2C%20District%20Three.pdf",
+          "title": "Certification of Vote for United States House of Representatives, District Three",
+          "publisher": "Mississippi Secretary of State",
+          "version": "Signed November 30, 2026, with November 25 tabulation",
+          "sha256": "b03606b7d8c45a6f553cb95b86cf38c318bec6d5c67a69d3f2aba9d9a73482dc",
+          "checked_at": "2026-12-04T22:43:39Z"
+        },
+        {
+          "url": "https://www.sos.ms.gov/elections/electionresults/2026GeneralCertified/Certification%20of%20Vote%20for%20United%20States%20House%20of%20Representatives,%20District%20Four.pdf",
+          "title": "Certification of Vote for United States House of Representatives, District Four",
+          "publisher": "Mississippi Secretary of State",
+          "version": "Signed November 30, 2026, with November 25 tabulation",
+          "sha256": "cd748bea52ffe65806a81b93d1f151ffab5805ebcf8028dc39b944c1de51e61f",
+          "checked_at": "2026-12-04T22:43:39Z"
+        },
+        {
+          "url": "https://www.sos.ms.gov/elections/electionresults_aspx/elections_results_2026_certified.aspx",
+          "title": "Official 2026 general election certified results index",
+          "publisher": "Mississippi Secretary of State",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-04T22:43:39Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": "2026-11-30",
+        "certified": "2026-11-30",
+        "printed": "Attached tabulation reports dated November 25, 2026",
+        "first_observed": "2026-12-03",
+        "last_checked": "2026-12-04T22:43:39Z"
+      },
+      "caveats": [
+        "The Secretary of State gives November 30 as the signature date on all five certificates. The certification index and certificates do not state a separate web publication date.",
+        "The certificates do not show a prior tally. Margins are calculated from the certified first- and second-place totals."
+      ]
     }
   ]
 }

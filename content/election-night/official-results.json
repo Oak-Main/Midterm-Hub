@@ -319,15 +319,15 @@
       "state": "MS",
       "name": "Mississippi",
       "authority": "Mississippi Secretary of State",
-      "url": "https://www.sos.ms.gov/elections-voting/election-results/2026/2026-general-election-results",
-      "requested_url": "https://www.sos.ms.gov/elections-voting/election-results/2026/2026-general-election-results",
+      "url": "https://www.sos.ms.gov/elections/electionresults_aspx/elections_results_2026_certified.aspx",
+      "requested_url": "https://www.sos.ms.gov/elections/electionresults_aspx/elections_results_2026_certified.aspx",
       "http_status": 200,
-      "checked_at": "2026-11-19T14:20:18Z",
+      "checked_at": "2026-12-04T22:43:39Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "The Secretary of State’s index links 82 county recapitulation sheets. The index does not document a statewide certification act.",
-      "label_seen": "OFFICIAL 2026 GENERAL ELECTION RESULTS",
-      "visitor_note": "The Secretary of State’s index links 82 county recapitulation sheets. The index does not document a statewide certification act."
+      "notes": "The Secretary of State’s certified-results index links the signed November 30 certificates and attached full contest totals for the U.S. Senate and all four U.S. House districts.",
+      "label_seen": "OFFICIAL 2026 GENERAL ELECTION CERTIFIED RESULTS",
+      "visitor_note": "Open the signed certificates for the U.S. Senate and all four U.S. House districts."
     },
     {
       "state": "MO",
