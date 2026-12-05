@@ -34,12 +34,19 @@ function walk(dir) {
   });
 }
 
+// Schemes that never name a page of this site. `data:` and `vbscript:` are
+// listed with `javascript:` so no inline payload is ever treated as a route.
+const nonPageSchemes = ['mailto:', 'tel:', 'javascript:', 'data:', 'vbscript:'];
+
 function attributes(tag) {
   return Object.fromEntries([...tag.matchAll(/([a-zA-Z:_-]+)="([^"]*)"/g)].map(match => [match[1].toLowerCase(), match[2]]));
 }
 
+const entities = new Map([['amp', '&'], ['quot', '"'], ['#39', "'"], ['lt', '<'], ['gt', '>']]);
+
+// One pass, so a decoded entity is never decoded a second time.
 function decodeEntities(value) {
-  return value.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&#39;', "'").replaceAll('&lt;', '<').replaceAll('&gt;', '>');
+  return value.replace(/&(amp|quot|#39|lt|gt);/g, (match, name) => entities.get(name));
 }
 
 // The site's own hosts. A link to any of them is an internal link, including
@@ -114,7 +121,7 @@ export function audit(root) {
     const value = raw.trim();
     if (!value) return null;
     if (value.startsWith('#')) return null;
-    if (value.startsWith('mailto:') || value.startsWith('tel:') || value.startsWith('javascript:')) return null;
+    if (nonPageSchemes.some(scheme => value.startsWith(scheme))) return null;
     try {
       return new URL(value, canonicalOrigin + '/');
     } catch {
