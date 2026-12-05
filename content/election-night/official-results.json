@@ -116,11 +116,12 @@
       "url": "https://electionresults.dcboe.org/election_results/2026-General-Election",
       "requested_url": "https://electionresults.dcboe.org/election_results/2026-General-Election",
       "http_status": 200,
-      "checked_at": "2026-11-10T17:40:52Z",
+      "checked_at": "2026-12-05T09:09:22Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Plain headless-browser check at 2026-11-10T17:40:52Z: the page names 'General Election 2026 - Election Night Unofficial Results (Election Date: Tuesday, November 3rd 2026)' and displays the label 'Election Night Unofficial Results', with 2026 general-election results posted.",
-      "label_seen": "Election Night Unofficial Results"
+      "notes": "DCBOE’s results portal labels the general-election returns Certified Results. The citywide page was last updated December 2.",
+      "label_seen": "Certified Results",
+      "visitor_note": "DCBOE has posted certified returns and final ranked-choice reports."
     },
     {
       "state": "FL",
@@ -178,13 +179,14 @@
       "state": "IL",
       "name": "Illinois",
       "authority": "Illinois State Board of Elections",
-      "url": "https://elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx",
-      "requested_url": "https://elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx",
+      "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx?ID=sejIrI%2bQmww%3d&OfficeType=LpWf6lpbWOfBN3kEuxRi3A%3d%3d",
+      "requested_url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx?ID=sejIrI%2bQmww%3d&OfficeType=LpWf6lpbWOfBN3kEuxRi3A%3d%3d",
       "http_status": 200,
-      "checked_at": "2026-11-02T23:34:11Z",
-      "page_kind": "landing",
-      "pending": true,
-      "notes": "Official vote totals page; the latest election listed is '2026 GENERAL PRIMARY' (no 2026 general yet). ISBE's ElectionResults.aspx states that unofficial local results are not reported to the State Board or posted on its website; unofficial election-night results are on each local election authority's site (contact list at ElectionAuthorities.aspx)."
+      "checked_at": "2026-12-05T09:09:22Z",
+      "page_kind": "2026_general",
+      "pending": false,
+      "notes": "The State Board of Elections published its December 4 certification release and lists 2026 GENERAL ELECTION in its official vote totals.",
+      "visitor_note": "The Illinois State Board of Elections certified the general-election returns on December 4."
     },
     {
       "state": "IN",

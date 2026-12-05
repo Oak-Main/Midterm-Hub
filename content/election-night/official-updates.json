@@ -8575,96 +8575,96 @@
           "contest": "U.S. House, Missouri District 1",
           "coverage": "U.S. House race page",
           "race_path": "/house/mo-1/",
-          "candidates": "See the official contest return",
+          "candidates": "Wesley Bell; Paul Berry III; Tom Schmitz",
           "scope_kind": "full_contest",
           "scope": "Full district contest",
           "before": null,
-          "after": null,
-          "change": "Board of State Canvassers announced official results. A verified before-and-after tally is unavailable.",
+          "after": "Wesley Bell 189,957; Paul Berry III 32,386; Tom Schmitz 10,656 (157,571-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
           "coverage_path": "/house/"
         },
         {
           "contest": "U.S. House, Missouri District 2",
           "coverage": "U.S. House race page",
           "race_path": "/house/mo-2/",
-          "candidates": "See the official contest return",
+          "candidates": "Fred Wellman; Ann Wagner; Brandon Coulter Daugherty",
           "scope_kind": "full_contest",
           "scope": "Full district contest",
           "before": null,
-          "after": null,
-          "change": "Board of State Canvassers announced official results. A verified before-and-after tally is unavailable.",
+          "after": "Fred Wellman 169,791; Ann Wagner 153,285; Brandon Coulter Daugherty 8,796 (16,506-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
           "coverage_path": "/house/"
         },
         {
           "contest": "U.S. House, Missouri District 3",
           "coverage": "U.S. House race page",
           "race_path": "/house/mo-3/",
-          "candidates": "See the official contest return",
+          "candidates": "Bob Onder; Bethany E Mann; Jim Higgins; Theo Brown Sr",
           "scope_kind": "full_contest",
           "scope": "Full district contest",
           "before": null,
-          "after": null,
-          "change": "Board of State Canvassers announced official results. A verified before-and-after tally is unavailable.",
+          "after": "Bob Onder 149,464; Bethany E Mann 125,597; Jim Higgins 7,723; Theo Brown Sr 14 (23,867-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
           "coverage_path": "/house/"
         },
         {
           "contest": "U.S. House, Missouri District 4",
           "coverage": "U.S. House race page",
           "race_path": "/house/mo-4/",
-          "candidates": "See the official contest return",
+          "candidates": "Mark Alford; Jordan Herrera; Thomas Holbrook; KathleenMae Rogers",
           "scope_kind": "full_contest",
           "scope": "Full district contest",
           "before": null,
-          "after": null,
-          "change": "Board of State Canvassers announced official results. A verified before-and-after tally is unavailable.",
+          "after": "Mark Alford 154,419; Jordan Herrera 89,413; Thomas Holbrook 7,303; KathleenMae Rogers 71 (65,006-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
           "coverage_path": "/house/"
         },
         {
           "contest": "U.S. House, Missouri District 5",
           "coverage": "U.S. House race page",
           "race_path": "/house/mo-5/",
-          "candidates": "See the official contest return",
+          "candidates": "Emanuel Cleaver II; Rick Brattin; Randall (Randy) Langkraehr",
           "scope_kind": "full_contest",
           "scope": "Full district contest",
           "before": null,
-          "after": null,
-          "change": "Board of State Canvassers announced official results. A verified before-and-after tally is unavailable.",
+          "after": "Emanuel Cleaver II 180,491; Rick Brattin 72,799; Randall (Randy) Langkraehr 6,166 (107,692-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
           "coverage_path": "/house/"
         },
         {
           "contest": "U.S. House, Missouri District 6",
           "coverage": "U.S. House race page",
           "race_path": "/house/mo-6/",
-          "candidates": "See the official contest return",
+          "candidates": "Chris Stigall; Josh Smead; Andy Maidment; Kimberly Niffen",
           "scope_kind": "full_contest",
           "scope": "Full district contest",
           "before": null,
-          "after": null,
-          "change": "Board of State Canvassers announced official results. A verified before-and-after tally is unavailable.",
+          "after": "Chris Stigall 151,461; Josh Smead 100,731; Andy Maidment 6,057; Kimberly Niffen 13 (50,730-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
           "coverage_path": "/house/"
         },
         {
           "contest": "U.S. House, Missouri District 7",
           "coverage": "U.S. House race page",
           "race_path": "/house/mo-7/",
-          "candidates": "See the official contest return",
+          "candidates": "Eric W. Burlison; Missi Hesketh; Kevin Craig; Kevin VanStory",
           "scope_kind": "full_contest",
           "scope": "Full district contest",
           "before": null,
-          "after": null,
-          "change": "Board of State Canvassers announced official results. A verified before-and-after tally is unavailable.",
+          "after": "Eric W. Burlison 158,539; Missi Hesketh 90,307; Kevin Craig 6,153; Kevin VanStory 24 (68,232-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
           "coverage_path": "/house/"
         },
         {
           "contest": "U.S. House, Missouri District 8",
           "coverage": "U.S. House race page",
           "race_path": "/house/mo-8/",
-          "candidates": "See the official contest return",
+          "candidates": "Jason T. Smith; Chris Reichard; Rebecca Sharpe Lombard",
           "scope_kind": "full_contest",
           "scope": "Full district contest",
           "before": null,
-          "after": null,
-          "change": "Board of State Canvassers announced official results. A verified before-and-after tally is unavailable.",
+          "after": "Jason T. Smith 151,798; Chris Reichard 65,599; Rebecca Sharpe Lombard 6,967 (86,199-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
           "coverage_path": "/house/"
         }
       ],
@@ -8675,7 +8675,7 @@
           "publisher": "Missouri Secretary of State",
           "version": "Official results announced December 4, 2026",
           "sha256": null,
-          "checked_at": "2026-12-05T09:02:47Z"
+          "checked_at": "2026-12-05T09:09:22Z"
         }
       ],
       "dates": {
@@ -8684,11 +8684,11 @@
         "certified": "2026-12-04",
         "printed": null,
         "first_observed": "2026-12-04",
-        "last_checked": "2026-12-05T09:02:47Z"
+        "last_checked": "2026-12-05T09:09:22Z"
       },
       "caveats": [
         "The portal states the board announcement date and does not state a separate web publication date.",
-        "District figures require opening the individual results in the official portal. A comparable pre-certification snapshot was not available."
+        "The listed figures are certified district totals. A comparable pre-certification snapshot was unavailable."
       ]
     },
     {
@@ -8981,6 +8981,456 @@
       "caveats": [
         "The signed canvass gives December 4 as the certification date. The accompanying release is dated December 5.",
         "The signed document says Lucas County’s records remain subject to further reconciliation. This statewide certificate does not establish certification of the Ohio House District 44 recount."
+      ]
+    },
+    {
+      "id": "IL-2026-12-04-state-election-certification",
+      "state": "IL",
+      "kind": "certification",
+      "status": "Certified by the Illinois State Board of Elections",
+      "authority": "Illinois State Board of Elections",
+      "summary": "The Illinois State Board of Elections certified its November 3 general-election results on December 4. Its official vote totals give the results for the covered statewide offices and all 17 U.S. House districts.",
+      "contests": [
+        {
+          "contest": "U.S. Senate",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Juliana Stratton; Don Tracy; Whitfield Harrington Jr",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Juliana Stratton 2,627,752; Don Tracy 1,538,203; Whitfield Harrington Jr 67,622 (1,089,549-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/senate/"
+        },
+        {
+          "contest": "Governor and Lieutenant Governor",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "JB Pritzker ticket; Darren Bailey ticket; Collin Corbett ticket",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "JB Pritzker ticket 2,582,134; Darren Bailey ticket 1,520,909; Collin Corbett ticket 143,014 (1,061,225-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/governors/"
+        },
+        {
+          "contest": "Attorney General",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Kwame Raoul; Robert W. Fioretti",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Kwame Raoul 2,630,889; Robert W. Fioretti 1,589,803 (1,041,086-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Secretary of State",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Alexi Giannoulias; Diane M. Harris",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Alexi Giannoulias 2,762,154; Diane M. Harris 1,456,341 (1,305,813-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-1/",
+          "candidates": "Jonathan L. Jackson; Christian Maxwell",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Jonathan L. Jackson 176,852; Christian Maxwell 66,964 (109,888-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-2/",
+          "candidates": "Donna Miller; Michael Scott Noack",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Donna Miller 164,725; Michael Scott Noack 60,503 (104,222-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-3/",
+          "candidates": "Delia Ramirez; Angel Oakley",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Delia Ramirez 158,936; Angel Oakley 45,981 (112,955-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-4/",
+          "candidates": "Patty Garcia; Lupe Castillo; Chris Getty; Ed Hershey",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Patty Garcia 117,293; Lupe Castillo 25,940; Chris Getty 15,023; Ed Hershey 6,033 (91,353-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-5/",
+          "candidates": "Mike Quigley; Tommy Hanson",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Mike Quigley 216,875; Tommy Hanson 63,675 (153,200-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-6/",
+          "candidates": "Sean Casten; Niki Conforti",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Sean Casten 169,468; Niki Conforti 99,524 (69,944-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-7/",
+          "candidates": "La Shawn K. Ford; Chad Koppie",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "La Shawn K. Ford 187,874; Chad Koppie 22,380 (165,494-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-8/",
+          "candidates": "Melissa L. Bean; Jennifer Davis",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Melissa L. Bean 140,071; Jennifer Davis 77,335 (62,736-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 9",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-9/",
+          "candidates": "Daniel Biss; John Elleson",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Daniel Biss 204,450; John Elleson 61,256 (143,194-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 10",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-10/",
+          "candidates": "Brad Schneider; Carl Lambrecht",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Brad Schneider 171,351; Carl Lambrecht 71,862 (99,489-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 11",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-11/",
+          "candidates": "Bill Foster; Jeff Walter",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Bill Foster 174,344; Jeff Walter 96,060 (78,284-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 12",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-12/",
+          "candidates": "Mike Bost; Julie Fortier",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Mike Bost 196,853; Julie Fortier 86,983 (109,870-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 13",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-13/",
+          "candidates": "Nikki Budzinski; Jeff Wilson",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Nikki Budzinski 160,590; Jeff Wilson 94,515 (66,075-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 14",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-14/",
+          "candidates": "Lauren Underwood; James T. “Jim” Marter",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Lauren Underwood 157,420; James T. “Jim” Marter 92,930 (64,490-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 15",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-15/",
+          "candidates": "Mary E. Miller; Jennifer Todd",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Mary E. Miller 194,761; Jennifer Todd 97,229 (97,532-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 16",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-16/",
+          "candidates": "Darin LaHood; Paul Nolley",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Darin LaHood 174,175; Paul Nolley 122,842 (51,333-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 17",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-17/",
+          "candidates": "Eric Sorensen; Dillan S. Vancil",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Eric Sorensen 143,279; Dillan S. Vancil 94,485 (48,794-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.elections.il.gov/NewDocDisplay.aspx?%2fM0cs48zOKUVo8NHFkkNhVwyxu6isYxmIQBUuKl3cnXZ14OCwk8xSlTDqHmM4r1%2fs4vCJdp%2fBAULh0fhhOvNcSt47rI6tS516aophYfHZssuBq504fjCaH7Qo8AZ6QIwzjQceGe5KYMMX0WuNjg3p0o%2bkr%2bzbtYS",
+          "title": "State Board of Elections certifies results of Nov. 3 election",
+          "publisher": "Illinois State Board of Elections",
+          "version": "December 4, 2026 release",
+          "sha256": null,
+          "checked_at": "2026-12-05T09:09:22Z"
+        },
+        {
+          "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx?ID=sejIrI%2bQmww%3d&OfficeType=LpWf6lpbWOfBN3kEuxRi3A%3d%3d",
+          "title": "Official 2026 general-election federal and statewide vote totals",
+          "publisher": "Illinois State Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-05T09:09:22Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-12-04",
+        "effective": null,
+        "certified": "2026-12-04",
+        "printed": null,
+        "first_observed": "2026-12-04",
+        "last_checked": "2026-12-05T09:09:22Z"
+      },
+      "caveats": [
+        "The release confirms the certification date. The contest-by-contest figures come from the board’s official vote totals. The entries show the listed named candidates."
+      ]
+    },
+    {
+      "id": "DC-2026-12-02-general-election-certification",
+      "state": "DC",
+      "kind": "certification",
+      "status": "Certified results published by the District of Columbia Board of Elections",
+      "authority": "District of Columbia Board of Elections",
+      "summary": "The board posted certified results for the November 3 general election and published final round-by-round reports for ranked-choice contests on December 2. The delegate and mayor contests ended in round one. The at-large council contest ended in round four.",
+      "contests": [
+        {
+          "contest": "Delegate to the U.S. House of Representatives",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Robert White; Denise Rosado; Kymone Freeman",
+          "scope_kind": "full_contest",
+          "scope": "Full District of Columbia contest",
+          "before": null,
+          "after": "Robert White 202,388; Denise Rosado 14,715; Kymone Freeman 13,657 (187,673-vote margin)",
+          "change": "Elected in the first and final round. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "Mayor",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Janeese Lewis George; Rhonda Hamilton; Robert L. Gross",
+          "scope_kind": "full_contest",
+          "scope": "Full District of Columbia contest",
+          "before": null,
+          "after": "Janeese Lewis George 193,919; Rhonda Hamilton 23,187; Robert L. Gross 8,089 (170,732-vote margin)",
+          "change": "Elected in the first and final round. A verified earlier tally is unavailable.",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Attorney General",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Brian L. Schwalb; Manuel Rivera",
+          "scope_kind": "full_contest",
+          "scope": "Full District of Columbia contest",
+          "before": null,
+          "after": "Brian L. Schwalb 211,417; Manuel Rivera 15,823 (195,594-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "District of Columbia Council, Chair",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Phil Mendelson; Abi-Ananiah Prudent",
+          "scope_kind": "full_contest",
+          "scope": "Full District of Columbia contest",
+          "before": null,
+          "after": "Phil Mendelson 207,857; Abi-Ananiah Prudent 13,437 (194,420-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable."
+        },
+        {
+          "contest": "District of Columbia Council, At-Large",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Oye Owolewa; Elissa Silverman",
+          "scope_kind": "full_contest",
+          "scope": "Full District of Columbia contest",
+          "before": null,
+          "after": "Oye Owolewa 167,326; Elissa Silverman 54,791",
+          "change": "Both candidates were elected in the fourth and final ranked-choice round. A verified earlier tally is unavailable."
+        },
+        {
+          "contest": "District of Columbia Council, Ward 1",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Aparna Raj",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Aparna Raj elected in round one.",
+          "change": "Elected in the first and final round. A verified earlier tally is unavailable."
+        },
+        {
+          "contest": "District of Columbia Council, Ward 3",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Matthew Frumin",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Matthew Frumin 27,773",
+          "change": "Certified results published. A verified earlier tally is unavailable."
+        },
+        {
+          "contest": "District of Columbia Council, Ward 5",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Zachary Parker",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Zachary Parker elected in round one.",
+          "change": "Elected in the first and final round. A verified earlier tally is unavailable."
+        },
+        {
+          "contest": "District of Columbia Council, Ward 6",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Charles Allen; Jorge Rice",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Charles Allen 30,972; Jorge Rice 3,473 (27,499-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://electionresults.dcboe.org/election_results/2026-General-Election",
+          "title": "2026 general election certified results",
+          "publisher": "District of Columbia Board of Elections",
+          "version": "Portal updated December 2, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-05T09:09:22Z"
+        },
+        {
+          "url": "https://electionresults.dcboe.org/download/RCV/f2e913f2-ba32-4b50-a466-7ecd54b095f4.csv",
+          "title": "Certified delegate ranked-choice report",
+          "publisher": "District of Columbia Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-05T09:09:22Z"
+        },
+        {
+          "url": "https://electionresults.dcboe.org/download/RCV/d5123ceb-9395-49ba-81f2-17785fc06571.csv",
+          "title": "Certified mayor ranked-choice report",
+          "publisher": "District of Columbia Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-05T09:09:22Z"
+        },
+        {
+          "url": "https://electionresults.dcboe.org/download/RCV/f2b4f219-106a-49be-9793-0eb1f1d5a216.csv",
+          "title": "Certified at-large council ranked-choice report",
+          "publisher": "District of Columbia Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-05T09:09:22Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-12-02",
+        "effective": null,
+        "certified": null,
+        "printed": null,
+        "first_observed": "2026-12-02",
+        "last_checked": "2026-12-05T09:09:22Z"
+      },
+      "certification_date_unstated": true,
+      "caveats": [
+        "The official portal labels the results certified and dates the final ranked-choice reports December 2. The portal does not show a separate signed certification date.",
+        "Ranked-choice figures shown are from the deciding round. The portal provides separate detailed reports for the ranked-choice contests."
       ]
     }
   ]
