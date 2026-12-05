@@ -116,11 +116,12 @@
       "url": "https://electionresults.dcboe.org/election_results/2026-General-Election",
       "requested_url": "https://electionresults.dcboe.org/election_results/2026-General-Election",
       "http_status": 200,
-      "checked_at": "2026-11-10T17:40:52Z",
+      "checked_at": "2026-12-05T09:09:22Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Plain headless-browser check at 2026-11-10T17:40:52Z: the page names 'General Election 2026 - Election Night Unofficial Results (Election Date: Tuesday, November 3rd 2026)' and displays the label 'Election Night Unofficial Results', with 2026 general-election results posted.",
-      "label_seen": "Election Night Unofficial Results"
+      "notes": "DCBOE’s results portal labels the general-election returns Certified Results. The citywide page was last updated December 2.",
+      "label_seen": "Certified Results",
+      "visitor_note": "DCBOE has posted certified returns and final ranked-choice reports."
     },
     {
       "state": "FL",
@@ -178,13 +179,14 @@
       "state": "IL",
       "name": "Illinois",
       "authority": "Illinois State Board of Elections",
-      "url": "https://elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx",
-      "requested_url": "https://elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx",
+      "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx?ID=sejIrI%2bQmww%3d&OfficeType=LpWf6lpbWOfBN3kEuxRi3A%3d%3d",
+      "requested_url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx?ID=sejIrI%2bQmww%3d&OfficeType=LpWf6lpbWOfBN3kEuxRi3A%3d%3d",
       "http_status": 200,
-      "checked_at": "2026-11-02T23:34:11Z",
-      "page_kind": "landing",
-      "pending": true,
-      "notes": "Official vote totals page; the latest election listed is '2026 GENERAL PRIMARY' (no 2026 general yet). ISBE's ElectionResults.aspx states that unofficial local results are not reported to the State Board or posted on its website; unofficial election-night results are on each local election authority's site (contact list at ElectionAuthorities.aspx)."
+      "checked_at": "2026-12-05T09:09:22Z",
+      "page_kind": "2026_general",
+      "pending": false,
+      "notes": "The State Board of Elections published its December 4 certification release and lists 2026 GENERAL ELECTION in its official vote totals.",
+      "visitor_note": "The Illinois State Board of Elections certified the general-election returns on December 4."
     },
     {
       "state": "IN",
@@ -282,13 +284,14 @@
       "state": "MA",
       "name": "Massachusetts",
       "authority": "Massachusetts Secretary of the Commonwealth, Elections Division (PD43+ Election Statistics)",
-      "url": "https://electionstats.state.ma.us/",
-      "requested_url": "https://electionstats.state.ma.us/",
+      "url": "https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/stage:General",
+      "requested_url": "https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/stage:General",
       "http_status": 200,
-      "checked_at": "2026-11-02T23:33:40Z",
-      "page_kind": "landing",
-      "pending": true,
-      "notes": "Official Massachusetts results database, linked from the Elections Division. The election-date list currently tops out at Sep 1, 2026 and has no Nov 3, 2026 entry yet. Earlier parallel curl attempts timed out or reset; this retry returned 200."
+      "checked_at": "2026-12-05T09:02:47Z",
+      "page_kind": "2026_general",
+      "pending": false,
+      "notes": "PD43+ shows November 3 general-election results. The Elections Division publishes these results after certification.",
+      "visitor_note": "The Elections Division has posted certified 2026 general-election results in PD43+."
     },
     {
       "state": "MI",
@@ -333,14 +336,15 @@
       "state": "MO",
       "name": "Missouri",
       "authority": "Missouri Secretary of State",
-      "url": "https://www.sos.mo.gov/elections/results",
-      "requested_url": "https://www.sos.mo.gov/elections/results",
+      "url": "https://enr.sos.mo.gov/PickaRace.aspx",
+      "requested_url": "https://enr.sos.mo.gov/PickaRace.aspx",
       "http_status": 200,
-      "checked_at": "2026-11-14T08:22:39Z",
+      "checked_at": "2026-12-05T09:02:47Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Read the official page on November 14, 2026. Use the November 3, 2026 View Unofficial Results link.",
-      "visitor_note": "Use the November 3, 2026 View Unofficial Results link."
+      "notes": "The Secretary of State’s 2026 portal labels the returns Official Results, as announced by the Board of State Canvassers on December 4.",
+      "visitor_note": "The Board of State Canvassers announced the official returns on December 4.",
+      "label_seen": "Official Results"
     },
     {
       "state": "MT",
@@ -460,14 +464,14 @@
       "state": "OH",
       "name": "Ohio",
       "authority": "Ohio Secretary of State",
-      "url": "https://liveresults.ohiosos.gov/",
-      "requested_url": "https://liveresults.ohiosos.gov/",
+      "url": "https://data.ohiosos.gov/portal/past-election-results?election=2026",
+      "requested_url": "https://data.ohiosos.gov/portal/past-election-results?election=2026",
       "http_status": 200,
-      "checked_at": "2026-11-14T08:22:39Z",
+      "checked_at": "2026-12-05T09:02:47Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Read the official page on November 14, 2026. Results remain unofficial until the Secretary of State certifies them.",
-      "visitor_note": "Results remain unofficial until the Secretary of State certifies them."
+      "notes": "The Secretary of State’s elections page links to the November 3 official results, and the signed statewide canvass is dated December 4.",
+      "visitor_note": "The Secretary of State certified the contests listed in the signed statewide canvass on December 4."
     },
     {
       "state": "OK",
