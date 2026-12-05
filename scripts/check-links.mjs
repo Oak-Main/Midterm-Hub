@@ -328,7 +328,12 @@ function main() {
   // An explicit root is audited as given. The default out/ must be a fresh
   // export of this checkout; the tracked snapshot is a superseded edition.
   if (!positional[0] && !isFreshExport(exportRoot)) {
-    console.log(`Skipped: ${exportRoot} is not a fresh export of this checkout. Run \`npm run build\` first.`);
+    const message = `${exportRoot} is not a fresh export of this checkout. Run \`npm run build\` first.`;
+    if (process.env.CI) {
+      console.error(message);
+      process.exit(1);
+    }
+    console.log(`Skipped: ${message}`);
     return;
   }
   const report = audit(exportRoot);

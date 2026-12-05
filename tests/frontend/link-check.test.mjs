@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
@@ -136,6 +136,30 @@ test('the CI gate exits non-zero on a broken export and names the failing catego
     assert.match(output, /broken internal links: 1/);
     assert.match(output, /sitemap URLs that 404: 1/);
     assert.match(output, /orphan pages: 1/);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('CI fails when its default export cannot be verified as fresh', () => {
+  const root = mkdtempSync(join(tmpdir(), 'midterm-link-check-stale-'));
+  try {
+    writePage(join(root, 'out'), '', {
+      title: 'Old export fixture',
+      description: 'An export without matching Next build assets',
+      canonical: 'https://midtermwatch.com/',
+    });
+    const run = (ci) => spawnSync(process.execPath, [script], {
+      cwd: root,
+      encoding: 'utf8',
+      env: { ...process.env, CI: ci },
+    });
+    const local = run('');
+    assert.equal(local.status, 0);
+    assert.match(local.stdout, /Skipped: .*not a fresh export/);
+    const inCI = run('true');
+    assert.equal(inCI.status, 1);
+    assert.match(inCI.stderr, /not a fresh export/);
   } finally {
     rmSync(root, { recursive: true, force: true });
   }
