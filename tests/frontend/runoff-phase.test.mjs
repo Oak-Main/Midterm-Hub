@@ -114,10 +114,11 @@ test('the calendar link requires current early-voting and absentee-return instru
   assert.equal(icsHasCurrentRunoffEvent(ics, runoff('GA')), false);
 });
 
-test('home page source keeps the subhead slot and drops the stale runoff copy', () => {
+test('home page leads with Louisiana and keeps the post-election fallback', () => {
   const source = readFileSync(new URL('../../app/page.tsx', import.meta.url), 'utf8');
-  assert.match(source, /\{\/\* KEVYN-WRITE: one sentence saying the remaining 2026 contests are the December 1 Georgia and Mississippi runoffs/);
-  assert.ok(source.includes('Runoffs: Georgia and Mississippi on December 1, Louisiana on December 12.'));
+  assert.ok(source.includes('Louisiana votes Saturday, December 12.'));
+  assert.ok(source.includes('after="Track all 435 House races'));
+  assert.ok(!source.includes('Runoffs: Georgia and Mississippi on December 1, Louisiana on December 12.'));
   assert.doesNotMatch(source, /Louisiana House contests may require a December runoff/);
   assert.doesNotMatch(source, /RunoffNotice/);
 });
@@ -133,10 +134,10 @@ const decode = html => html.replaceAll('&#x27;', "'").replaceAll('&quot;', '"').
 test('built home page: runoff title, description budget, Event data and section order', { skip: freshExport ? false : 'no fresh `npm run build` export in out/' }, () => {
   const home = readFileSync(new URL('../../out/index.html', import.meta.url), 'utf8');
   const title = decode(home.match(/<title>(.*?)<\/title>/)[1]);
-  assert.equal(title, '2026 Runoff Dates & Deadlines: GA, MS Dec 1, LA Dec 12 · Midterm Watch');
+  assert.equal(title, 'Louisiana Election on Dec. 12, 2026 · Midterm Watch');
   assert.ok(title.length <= 70, `title is ${title.length} characters`);
   const description = decode(home.match(/<meta name="description" content="(.*?)"/)[1]);
-  assert.equal(description, 'Georgia and Mississippi runoffs Dec 1; Louisiana votes Dec 12 (online registration to Nov 21). Official deadlines, early voting and absentee rules.');
+  assert.equal(description, 'Louisiana’s Dec. 12 election has absentee deadlines of 4:30 p.m. CT on Dec. 8 for requests and Dec. 11 for ballot receipt. Military and overseas rules differ.');
   assert.ok(description.length <= 160, `description is ${description.length} characters`);
 
   const blocks = [...home.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map(match => JSON.parse(match[1]));
@@ -151,7 +152,12 @@ test('built home page: runoff title, description budget, Event data and section 
   }
 
   assert.ok(home.includes('The 2026 midterms · Runoff desk · checked November 30, 2026'));
-  assert.ok(home.includes('Runoffs: Georgia and Mississippi on December 1, Louisiana on December 12.'));
+  const hero = home.slice(home.indexOf('<h1'), home.indexOf('aria-label="Election coverage"'));
+  assert.ok(hero.includes('Louisiana votes Saturday, December 12.'));
+  assert.ok(hero.includes('href="https://voterportal.sos.la.gov/sampleballot"'));
+  assert.match(hero, /absentee requests by 4:30 p\.m\. CT December 8 and voted ballots by 4:30 p\.m\. CT December 11/);
+  assert.match(hero, /Military and overseas voters have different deadlines/);
+  assert.ok(hero.includes('href="https://www.sos.la.gov/elections-voting/election-dates"'));
   const desk = home.indexOf('data-runoff-desk');
   const electionDay = home.indexOf('Election Day results · November 3, 2026');
   assert.ok(desk > 0 && electionDay > desk, 'the Election Day block follows the runoff desk');
