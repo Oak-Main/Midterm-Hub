@@ -179,7 +179,8 @@ function assertLouisianaActions(html) {
   const pollingPlace = html.indexOf('href="' + louisianaLookupUrl + '"', sampleBallot);
   assert.ok(sampleBallot >= 0 && sampleBallot < pollingPlace, 'the ballot lookup comes before Election Day locations');
   assert.match(html.slice(sampleBallot, pollingPlace), /If your ballot lists a contest/);
-  assert.match(html, /Early voting dates/);
+  assert.match(html, /Early voting(?: dates)?<\//);
+  assert.doesNotMatch(html, /Early voting \(ended\)/);
   assert.doesNotMatch(html, /voterportal\.sos\.la\.gov\/earlyvoting/);
   assert.match(html, /November 28–December 5, excluding Sunday November 29, 8:30 a\.m\.–6 p\.m\..{0,6}Central time/s);
 }
@@ -232,7 +233,7 @@ test('built runoff desk and linked guides show the local next actions', { skip: 
     const doraville = guide.indexOf('id="doraville-runoff"');
     assert.notEqual(doraville, -1, path);
     const note = guide.slice(doraville, guide.indexOf('</p>', doraville));
-    assert.match(note, /Election Day is Tuesday, December 1, 2026\. Advance voting ended November 25/);
+    assert.match(note, /Election Day was Tuesday, December 1, 2026\. Advance voting ended November 25/);
     assert.ok(note.includes('href="' + georgiaLookupUrl + '"'), path);
     const chatham = guide.indexOf('id="chatham-school-board-runoff"');
     assert.notEqual(chatham, -1, path);

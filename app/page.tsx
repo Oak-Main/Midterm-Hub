@@ -25,7 +25,7 @@ const lead = leadSentence[electionStatus.edition_state];
 
 // Runoff-first edition (docs/runoff-desk-2026-11-15.md). Facts: conditional_runoffs in
 // content/refresh/content-package.json, checked 2026-11-15 (LA, MS) and 2026-11-02 (GA).
-// Keep the static metadata dated so each deadline is tied to this election.
+// Keep the static metadata dated and review it after the December 12 election.
 const runoffDescription = 'Louisiana’s Dec. 12, 2026 election has ordinary absentee deadlines at 4:30 p.m. CT on Dec. 8 for ballot requests and Dec. 11 for ballot receipt.';
 const descriptionFor: Record<EditionState, string> = { awaiting_polls: beforeCloseLead, election_day: beforeCloseLead, counting: afterCloseDescription, post_election: runoffDescription };
 const description = descriptionFor[electionStatus.edition_state];
