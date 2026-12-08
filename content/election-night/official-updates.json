@@ -8319,7 +8319,7 @@
       "id": "WA-2026-12-04-house-25-position-2-recount",
       "state": "WA",
       "kind": "completed_recount",
-      "status": "Completed hand recount with unofficial results pending certification",
+      "status": "Completed hand recount with unofficial results in the December 4 release",
       "authority": "Pierce County Auditor and Pierce County Elections",
       "summary": "Pierce County completed its mandatory hand recount of 58,355 ballots on December 4. The recount moved one vote for Jenn Marie Strickling to an undervote. Cyndy Jacobsen’s count held, and Strickling remained ahead by 79 votes.",
       "contests": [
@@ -8363,8 +8363,49 @@
         "last_checked": "2026-12-05T09:02:47Z"
       },
       "caveats": [
-        "Pierce County’s release reports the changed vote and the margin but does not publish a complete post-recount tally. The recount result remains unofficial pending action by the Pierce County Canvassing Board."
+        "The December 4 release reports the changed vote and margin. The Pierce County Canvassing Board certified the recount on December 7, recorded in a separate update."
       ]
+    },
+    {
+      "id": "WA-2026-12-07-house-25-position-2-amended-certification",
+      "state": "WA",
+      "kind": "amended_certification",
+      "status": "Recount certified by the Pierce County Canvassing Board",
+      "authority": "Pierce County Canvassing Board",
+      "summary": "On December 7, the board signed the amended abstract of votes for the November 3 Washington House Legislative District 25, Position 2 contest following the December 4 hand recount. The outcome held.",
+      "contests": [
+        {
+          "contest": "Washington House Legislative District 25, Position 2",
+          "coverage": "Washington State Legislature",
+          "race_path": null,
+          "candidates": "Jenn Marie Strickling (D); Cyndy Jacobsen (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": null,
+          "change": "The board certified the December 4 recount on December 7.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.piercecountywa.gov/DocumentCenter/View/163044/Final-Report-for-Web-12_7_2026",
+          "title": "Signed December 7 recount certification and amended abstract of votes",
+          "publisher": "Pierce County Canvassing Board",
+          "version": "December 7, 2026 report",
+          "sha256": null,
+          "checked_at": "2026-12-08T09:11:31Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": "2026-12-07",
+        "certified": "2026-12-07",
+        "printed": null,
+        "first_observed": "2026-12-08",
+        "last_checked": "2026-12-08T09:11:31Z"
+      },
+      "caveats": []
     },
     {
       "id": "MA-2026-12-04-state-election-certification",
