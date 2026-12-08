@@ -50,7 +50,7 @@ function RunoffCard({ card, today }: { card: DeskCard; today: string | null }) {
       <p className={georgia ? "mt-3 rule-label" : "mt-1 rule-label"}>{georgia ? "Georgia general runoff calendar" : card.electionName}{card.conditional ? " · if required" : ""}</p>
       {status && <p className="mt-3 font-bold leading-snug">{status}</p>}
       <dl className="mt-3 grid gap-x-4 gap-y-2 text-sm sm:grid-cols-[9.5rem_1fr]">
-        <dt className="font-bold">{card.windowLabel + (louisiana ? ' (ended)' : '')}</dt><dd>{card.windowText + timeZone}</dd>
+        <dt className="font-bold">{card.windowLabel}</dt><dd>{card.windowText + timeZone}</dd>
         {card.absenteeText && <><dt className="font-bold">{'Absentee ballots' + timeZone}</dt><dd>{card.absenteeText}</dd></>}
         <dt className="font-bold">{louisiana ? "Election Day polls" : "Polls"}</dt><dd>{card.election_day_hours + timeZone}</dd>
         <dt className="font-bold">On the ballot</dt>

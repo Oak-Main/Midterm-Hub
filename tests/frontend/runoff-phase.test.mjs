@@ -179,7 +179,7 @@ function assertLouisianaActions(html) {
   const pollingPlace = html.indexOf('href="' + louisianaLookupUrl + '"', sampleBallot);
   assert.ok(sampleBallot >= 0 && sampleBallot < pollingPlace, 'the ballot lookup comes before Election Day locations');
   assert.match(html.slice(sampleBallot, pollingPlace), /If your ballot lists a contest/);
-  assert.match(html, /Early voting \(ended\)/);
+  assert.match(html, /Early voting dates/);
   assert.doesNotMatch(html, /voterportal\.sos\.la\.gov\/earlyvoting/);
   assert.match(html, /November 28–December 5, excluding Sunday November 29, 8:30 a\.m\.–6 p\.m\..{0,6}Central time/s);
 }
