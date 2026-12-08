@@ -189,6 +189,7 @@ test('Louisiana runoff guidance links to the ballot and Election Day locations a
   const fragment = readFileSync(new URL('../../content/refresh/fragments/runoffs/la.html', import.meta.url), 'utf8');
   assertLouisianaActions(fragment);
   assert.match(fragment, /request deadline is 4:30 p\.m\. Central time on December 8 and the registrar’s receipt deadline is 4:30 p\.m\. Central time on December 11/);
+  assert.match(fragment, /<a href="https:\/\/www\.sos\.la\.gov\/elections-voting\/election-dates">Military and overseas voters have different deadlines\.<\/a>/);
   assert.match(fragment, /7 a\.m\.–8 p\.m\. Central time on Saturday December 12/);
 });
 
