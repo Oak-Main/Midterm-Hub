@@ -26,7 +26,7 @@ const lead = leadSentence[electionStatus.edition_state];
 // Runoff-first edition (docs/runoff-desk-2026-11-15.md). Facts: conditional_runoffs in
 // content/refresh/content-package.json, checked 2026-11-15 (LA, MS) and 2026-11-02 (GA).
 // Keep the static metadata dated so each deadline is tied to this election.
-const runoffDescription = 'Louisiana’s Dec. 12 election has absentee deadlines of 4:30 p.m. CT on Dec. 8 for requests and Dec. 11 for ballot receipt. Military and overseas rules differ.';
+const runoffDescription = 'Louisiana’s Dec. 12, 2026 election has ordinary absentee deadlines at 4:30 p.m. CT on Dec. 8 for ballot requests and Dec. 11 for ballot receipt.';
 const descriptionFor: Record<EditionState, string> = { awaiting_polls: beforeCloseLead, election_day: beforeCloseLead, counting: afterCloseDescription, post_election: runoffDescription };
 const description = descriptionFor[electionStatus.edition_state];
 
@@ -54,8 +54,8 @@ export default function Home() {
       <div className="paper-grid px-5 py-16 md:px-10 md:py-24 xl:pl-[max(2rem,calc((100vw-80rem)/2))]"><div className="flex flex-col gap-7 md:sticky md:top-10">
         <p className="rule-label"><UntilRunoffsEnd lastDate={lastRunoff} during={`The 2026 midterms · Runoff desk · checked ${civilDate(runoffDeskChecked)}`} after="The 2026 midterms · October 20 research edition" /></p><h1 className="text-balance font-serif text-5xl font-bold leading-[1.02] tracking-tight md:text-7xl">Every race.<br />Every deadline.<br />Follow the sources.</h1>
         <p className="max-w-2xl text-lg text-muted-foreground"><UntilRunoffsEnd lastDate={lastRunoff} during={<>
-          Louisiana votes Saturday, December 12. Check your <a className="editorial-link" href="https://voterportal.sos.la.gov/sampleballot">sample ballot by precinct</a>.
-          {' '}For most voters, the registrar must receive absentee requests by 4:30 p.m. CT December 8 and voted ballots by 4:30 p.m. CT December 11.
+          Louisiana’s December 12, 2026 election applies where a contest appears on your <a className="editorial-link" href="https://voterportal.sos.la.gov/sampleballot">precinct sample ballot</a>.
+          {' '}For most absentee voters, the deadlines for this election are December 8 to request a ballot and December 11 for the registrar to receive a voted ballot, both at 4:30 p.m. CT.
           {' '}<a className="editorial-link" href="https://www.sos.la.gov/elections-voting/election-dates">Military and overseas voters have different deadlines.</a>
         </>} after="Track all 435 House races, compare election forecasts, and find the voting rules that apply to your state and method." /></p><div className="max-w-lg"><StateSelector /></div>
         <nav aria-label="Election coverage" className="flex flex-wrap gap-5 font-bold"><Link className="editorial-link" href="/house/">House</Link><Link className="editorial-link" href="/senate/">Senate</Link><Link className="editorial-link" href="/governors/">Governors</Link><Link className="editorial-link" href="/down-ballot/">Down-ballot</Link><Link className="editorial-link" href="/results/">Results</Link></nav>

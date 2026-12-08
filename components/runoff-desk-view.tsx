@@ -43,15 +43,15 @@ function RunoffCard({ card, today }: { card: DeskCard; today: string | null }) {
         <h3 className="font-serif text-xl font-bold sm:text-2xl"><Link className="editorial-link" href={guideHref}>{card.name}</Link> · {dayDate(card.date)}</h3>
         {left && <span className="font-mono text-sm font-bold tabular-nums">{left}</span>}
       </div>
-      {louisiana && <p className="mt-3 text-sm">For December 12, first <a className="editorial-link" href="https://voterportal.sos.la.gov/sampleballot">check your sample ballot</a> for your parish, ward and precinct. If your ballot lists a contest, <a className="editorial-link" href="https://voterportal.sos.la.gov/earlyvoting">find early voting locations in your parish</a>.</p>}
+      {louisiana && <p className="mt-3 text-sm">For December 12, first <a className="editorial-link" href="https://voterportal.sos.la.gov/sampleballot">check your sample ballot</a> for your parish, ward and precinct. If your ballot lists a contest, <a className="editorial-link" href="https://voterportal.sos.la.gov/">look up your Election Day polling place</a>.</p>}
       {georgia && <p className="mt-3 text-sm"><strong>DeKalb County · City of Doraville Special Election Runoff, District 2, Post 2 At Large</strong><br />Advance voting ended November 25. For the December 1 election, <a className="editorial-link" href="https://mvp.sos.ga.gov/s/">check your assigned polling place in Georgia’s My Voter Page</a>. <a className="editorial-link" href="https://dekalbcountyga.gov/departments/voter-registration-and-elections">DeKalb County election information</a>.</p>}
       {georgia && <p className="mt-3 text-sm"><Link className="editorial-link" href="/states/ga/#chatham-school-board-runoff">Chatham County School Board District 2 runoff</Link> · December 1</p>}
       {mississippi && <p className="mt-3 text-sm"><a className="editorial-link" href="https://myelectionday.sos.state.ms.us/">Check My Election Day</a> for a runoff in your precinct and your sample ballot. Only precincts with a runoff contest are participating.</p>}
       <p className={georgia ? "mt-3 rule-label" : "mt-1 rule-label"}>{georgia ? "Georgia general runoff calendar" : card.electionName}{card.conditional ? " · if required" : ""}</p>
       {status && <p className="mt-3 font-bold leading-snug">{status}</p>}
       <dl className="mt-3 grid gap-x-4 gap-y-2 text-sm sm:grid-cols-[9.5rem_1fr]">
-        <dt className="font-bold">{card.windowLabel}</dt><dd>{card.windowText + timeZone}</dd>
-        {card.absenteeText && <><dt className="font-bold">Absentee ballots</dt><dd>{card.absenteeText}</dd></>}
+        <dt className="font-bold">{card.windowLabel + (louisiana ? ' (ended)' : '')}</dt><dd>{card.windowText + timeZone}</dd>
+        {card.absenteeText && <><dt className="font-bold">{'Absentee ballots' + timeZone}</dt><dd>{card.absenteeText}</dd></>}
         <dt className="font-bold">{louisiana ? "Election Day polls" : "Polls"}</dt><dd>{card.election_day_hours + timeZone}</dd>
         <dt className="font-bold">On the ballot</dt>
         <dd>{card.contests?.length
