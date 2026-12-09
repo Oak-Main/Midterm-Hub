@@ -29,7 +29,7 @@ function card(record: RunoffRecord): DeskCard {
   const request = requestDate
     ? record.state === 'GA'
       ? `The application deadline passed on ${requestDate}.`
-      : `Request by ${record.absentee_request_time ? `${record.absentee_request_time} ` : ''}${requestDate}.`
+      : `${record.state === 'LA' ? 'Ballot request deadline' : 'Request by'} ${record.absentee_request_time ? `${record.absentee_request_time} ` : ''}${requestDate}.`
     : '';
   return {
     ...record,
