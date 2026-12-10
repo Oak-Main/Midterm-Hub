@@ -15,11 +15,19 @@ const resolve = path => {
   return hit ? { status: hit.permanent ? 308 : 307, location: hit.destination } : null;
 };
 
-test('every jurisdiction (50 states + DC) has a permanent lowercase redirect', () => {
+const CODES = 'AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split(' ');
+
+test('every jurisdiction (50 states + DC) redirects each non-lowercase variant to its own page', () => {
+  assert.equal(CODES.length, 51);
   assert.equal(redirects.length, 51);
-  for (const r of redirects) {
-    assert.equal(r.permanent, true, r.source);
-    assert.match(r.destination, /^\/states\/[a-z]{2}\/$/, r.source);
+  for (const code of CODES) {
+    const lower = code.toLowerCase();
+    for (const variant of [code, code[0] + code[1].toLowerCase(), code[0].toLowerCase() + code[1]]) {
+      for (const path of [`/states/${variant}`, `/states/${variant}/`]) {
+        assert.deepEqual(resolve(path), { status: 308, location: `/states/${lower}/` }, path);
+      }
+    }
+    assert.equal(resolve(`/states/${lower}/`), null, lower);
   }
 });
 
