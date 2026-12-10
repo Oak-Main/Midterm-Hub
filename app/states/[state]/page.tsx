@@ -24,7 +24,8 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
           <li><a className="editorial-link" href="https://voterportal.sos.la.gov/Home/ParishLogin">Look up your parish</a></li>
           <li><a className="editorial-link" href="https://voterportal.sos.la.gov/sampleballot">Check your sample ballot</a></li>
           <li><a className="editorial-link" href="https://www.sos.la.gov/media/x2jfrc1e/louisiana-election-quick-facts.pdf">Official parish list and deadline exceptions</a></li>
-          <li><a className="editorial-link" href="https://www.sos.la.gov/elections-voting/election-dates">Official election calendar</a></li>
+          <li><a className="editorial-link" href="https://www.sos.la.gov/elections-voting/election-dates">Official election dates and instructions</a></li>
+          <li><a className="editorial-link" href="https://voterportal.sos.la.gov/Graphical">Official December 12 results when posted</a></li>
         </ul>
         <p className="mb-5 text-sm text-muted-foreground">December election information checked December 9, 2026.</p>
         <RefreshContent html={refreshHtml('runoffs/la.html')} />
@@ -40,6 +41,7 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
       <details className="mt-10 border-t pt-6">
         <summary className="cursor-pointer font-bold">November 3, 2026 election archive</summary>
         <EditionNote />
+        <p className="my-5"><a className="editorial-link" href={guide.official_url} target="_blank" rel="noopener noreferrer">Official 2026 election calendar (PDF)</a></p>
         <p className="my-5"><Link className="editorial-link" href={`/results/${state}/`}>November 3 results and poll-closing record →</Link></p>
         <RefreshContent html={refreshHtml('states/la.html')} />
         <ElectionDayFaq state={state} />
