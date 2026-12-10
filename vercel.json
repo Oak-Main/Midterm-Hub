@@ -1,4 +1,261 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "installCommand": "npm ci && python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt"
+  "installCommand": "npm ci && python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt",
+  "redirects": [
+    {
+      "source": "/states/(AL|Al|aL){/}?",
+      "destination": "/states/al/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(AK|Ak|aK){/}?",
+      "destination": "/states/ak/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(AZ|Az|aZ){/}?",
+      "destination": "/states/az/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(AR|Ar|aR){/}?",
+      "destination": "/states/ar/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(CA|Ca|cA){/}?",
+      "destination": "/states/ca/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(CO|Co|cO){/}?",
+      "destination": "/states/co/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(CT|Ct|cT){/}?",
+      "destination": "/states/ct/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(DE|De|dE){/}?",
+      "destination": "/states/de/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(DC|Dc|dC){/}?",
+      "destination": "/states/dc/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(FL|Fl|fL){/}?",
+      "destination": "/states/fl/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(GA|Ga|gA){/}?",
+      "destination": "/states/ga/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(HI|Hi|hI){/}?",
+      "destination": "/states/hi/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(ID|Id|iD){/}?",
+      "destination": "/states/id/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(IL|Il|iL){/}?",
+      "destination": "/states/il/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(IN|In|iN){/}?",
+      "destination": "/states/in/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(IA|Ia|iA){/}?",
+      "destination": "/states/ia/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(KS|Ks|kS){/}?",
+      "destination": "/states/ks/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(KY|Ky|kY){/}?",
+      "destination": "/states/ky/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(LA|La|lA){/}?",
+      "destination": "/states/la/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(ME|Me|mE){/}?",
+      "destination": "/states/me/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(MD|Md|mD){/}?",
+      "destination": "/states/md/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(MA|Ma|mA){/}?",
+      "destination": "/states/ma/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(MI|Mi|mI){/}?",
+      "destination": "/states/mi/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(MN|Mn|mN){/}?",
+      "destination": "/states/mn/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(MS|Ms|mS){/}?",
+      "destination": "/states/ms/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(MO|Mo|mO){/}?",
+      "destination": "/states/mo/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(MT|Mt|mT){/}?",
+      "destination": "/states/mt/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(NE|Ne|nE){/}?",
+      "destination": "/states/ne/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(NV|Nv|nV){/}?",
+      "destination": "/states/nv/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(NH|Nh|nH){/}?",
+      "destination": "/states/nh/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(NJ|Nj|nJ){/}?",
+      "destination": "/states/nj/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(NM|Nm|nM){/}?",
+      "destination": "/states/nm/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(NY|Ny|nY){/}?",
+      "destination": "/states/ny/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(NC|Nc|nC){/}?",
+      "destination": "/states/nc/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(ND|Nd|nD){/}?",
+      "destination": "/states/nd/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(OH|Oh|oH){/}?",
+      "destination": "/states/oh/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(OK|Ok|oK){/}?",
+      "destination": "/states/ok/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(OR|Or|oR){/}?",
+      "destination": "/states/or/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(PA|Pa|pA){/}?",
+      "destination": "/states/pa/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(RI|Ri|rI){/}?",
+      "destination": "/states/ri/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(SC|Sc|sC){/}?",
+      "destination": "/states/sc/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(SD|Sd|sD){/}?",
+      "destination": "/states/sd/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(TN|Tn|tN){/}?",
+      "destination": "/states/tn/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(TX|Tx|tX){/}?",
+      "destination": "/states/tx/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(UT|Ut|uT){/}?",
+      "destination": "/states/ut/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(VT|Vt|vT){/}?",
+      "destination": "/states/vt/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(VA|Va|vA){/}?",
+      "destination": "/states/va/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(WA|Wa|wA){/}?",
+      "destination": "/states/wa/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(WV|Wv|wV){/}?",
+      "destination": "/states/wv/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(WI|Wi|wI){/}?",
+      "destination": "/states/wi/",
+      "permanent": true
+    },
+    {
+      "source": "/states/(WY|Wy|wY){/}?",
+      "destination": "/states/wy/",
+      "permanent": true
+    }
+  ]
 }
