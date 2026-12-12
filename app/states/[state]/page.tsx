@@ -20,6 +20,7 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
         <h2 id="louisiana-december-heading" className="font-serif text-3xl font-bold">Saturday, December 12, 2026 election</h2>
         <p className="mt-4 text-lg"><strong>Absentee ballot receipt deadline: Friday, December 11 at <time dateTime="2026-12-11T16:30:00-06:00">4:30 p.m. CT / 2:30 p.m. PT</time>.</strong> For most absentee voters, the parish registrar must receive the completed ballot by that time. Military, overseas and hospitalized voters have separate receipt deadlines.</p>
         <p className="mt-4">Voting is limited to precincts with a contest. Polls in those precincts are open from 7 a.m. to 8 p.m. CT. Check the ballot for your parish, ward and precinct before heading to the polls.</p>
+        <p className="mt-4">The Secretary of State&rsquo;s <a className="editorial-link" href="https://voterportal.sos.la.gov/candidateinquiry">candidate inquiry</a> lists these contests: U.S. Representative runoffs in the 5th and 6th Congressional Districts; a special primary for State Senator, 14th Senatorial District (East Baton Rouge); district judge races in the 12th, 18th, 22nd, 27th and 30th Judicial District Courts; district attorney races in the 2nd and 31st Judicial District Courts; and City of Shreveport contests for mayor, City Court judge and District F council.</p>
         <ul className="my-5 flex flex-wrap gap-x-5 gap-y-2">
           <li><a className="editorial-link" href="https://voterportal.sos.la.gov/Home/ParishLogin">Look up your parish</a></li>
           <li><a className="editorial-link" href="https://voterportal.sos.la.gov/sampleballot">Check your sample ballot</a></li>
@@ -27,7 +28,7 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
           <li><a className="editorial-link" href="https://www.sos.la.gov/elections-voting/election-dates">Official election dates and instructions</a></li>
           <li><a className="editorial-link" href="https://voterportal.sos.la.gov/Graphical">Official December 12 results when posted</a></li>
         </ul>
-        <p className="mb-5 text-sm text-muted-foreground">December election information checked December 9, 2026.</p>
+        <p className="mb-5 text-sm text-muted-foreground">December election information checked December 12, 2026.</p>
         <RefreshContent html={refreshHtml('runoffs/la.html')} />
         <RunoffRegistration state={guide.state} />
       </section>

@@ -55,6 +55,7 @@ export default function Home() {
         <p className="rule-label"><UntilRunoffsEnd lastDate={lastRunoff} during={`The 2026 midterms · Runoff desk · checked ${civilDate(runoffDeskChecked)}`} after="The 2026 midterms · October 20 research edition" /></p><h1 className="text-balance font-serif text-5xl font-bold leading-[1.02] tracking-tight md:text-7xl">Every race.<br />Every deadline.<br />Follow the sources.</h1>
         <p className="max-w-2xl text-lg text-muted-foreground"><UntilRunoffsEnd lastDate={lastRunoff} during={<>
           Louisiana’s December 12, 2026 election applies where a contest appears on your <a className="editorial-link" href="https://voterportal.sos.la.gov/sampleballot">precinct sample ballot</a>.
+          {' '}The ballot includes U.S. House runoffs in the 5th and 6th Congressional Districts.
           {' '}For most absentee voters, the deadlines for this election are December 8 to request a ballot and December 11 for the registrar to receive a voted ballot, both at 4:30 p.m. CT.
           {' '}<a className="editorial-link" href="https://www.sos.la.gov/elections-voting/election-dates">Military and overseas voters have different deadlines.</a>
         </>} after="Track all 435 House races, compare election forecasts, and find the voting rules that apply to your state and method." /></p><div className="max-w-lg"><StateSelector /></div>
