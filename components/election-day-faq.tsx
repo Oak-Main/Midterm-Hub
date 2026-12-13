@@ -5,7 +5,9 @@ import { officialResults, pollClose } from '@/lib/election-night-data';
 // text first; schema polish is a deliberate cut if the deadline tightens).
 // Facts come from content/election-night/poll-close-2026.json and
 // official-results.json; this site links official results pages and never
-// publishes vote counts or calls races.
+// calls races. Its one count is Louisiana's Dec 12 House runoffs, as the
+// Secretary of State reports them (lib/la-dec12-results.ts); every other
+// answer keeps "does not publish vote counts".
 
 const closeRowFor = (code: string) => pollClose.rows.find(row => row.state === code.toUpperCase());
 const resultsRowFor = (code: string) => officialResults.rows.find(row => row.state === code.toUpperCase());
@@ -29,7 +31,9 @@ export function ElectionDayFaq({ state }: { state?: string }) {
     ? [
       { q: 'When is Election Day 2026?', a: <>Election Day is <strong>Tuesday, November 3, 2026</strong> — the general election in {name} is held that day.</> },
       { q: `What time do polls close in ${name}?`, a: <>{closeAnswer(code)}</> },
-      { q: `Where are ${name} 2026 results?`, a: <>The {authorityShort} publishes official results. <Link className="editorial-link font-bold" href={`/results/${code.toLowerCase()}/`}>{name} poll-closing times and the official results page →</Link> This site does not publish vote counts or call races.</> },
+      { q: `Where are ${name} 2026 results?`, a: <>The {authorityShort} publishes official results. <Link className="editorial-link font-bold" href={`/results/${code.toLowerCase()}/`}>{name} poll-closing times and the official results page →</Link> {code === 'LA'
+        ? <>This site shows only <a className="editorial-link font-bold" href="#louisiana-december-results">the December 12 U.S. House runoff counts</a>, unofficial, as the Louisiana Secretary of State reports them. It calls no races.</>
+        : <>This site does not publish vote counts or call races.</>}</> },
     ]
     : [
       { q: 'When is Election Day 2026?', a: <>Election Day is <strong>Tuesday, November 3, 2026</strong>. Every state holds its general election that day.</> },
