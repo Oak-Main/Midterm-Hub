@@ -114,10 +114,12 @@ test('the calendar link requires current early-voting and absentee-return instru
   assert.equal(icsHasCurrentRunoffEvent(ics, runoff('GA')), false);
 });
 
-test('home page leads with Louisiana and keeps the post-election fallback', () => {
+test('home page leads with the next dated item after the Louisiana runoffs', () => {
   const source = readFileSync(new URL('../../app/page.tsx', import.meta.url), 'utf8');
-  assert.ok(source.includes('Louisiana’s December 12, 2026 election applies where a contest appears'));
-  assert.ok(source.includes('after="Track all 435 House races'));
+  assert.ok(source.includes('the 120th Congress begins at noon on Sunday, January 3, 2027, unless Congress sets a different day by law'));
+  assert.ok(source.includes('href="https://constitution.congress.gov/constitution/amendment-20/"'));
+  assert.ok(source.includes('Track all 435 House races'));
+  assert.doesNotMatch(source, /UntilRunoffsEnd/, 'the hero no longer waits for the visitor date to drop the December 12 text');
   assert.ok(!source.includes('Runoffs: Georgia and Mississippi on December 1, Louisiana on December 12.'));
   assert.doesNotMatch(source, /Louisiana House contests may require a December runoff/);
   assert.doesNotMatch(source, /RunoffNotice/);
@@ -134,10 +136,10 @@ const decode = html => html.replaceAll('&#x27;', "'").replaceAll('&quot;', '"').
 test('built home page: runoff title, description budget, Event data and section order', { skip: freshExport ? false : 'no fresh `npm run build` export in out/' }, () => {
   const home = readFileSync(new URL('../../out/index.html', import.meta.url), 'utf8');
   const title = decode(home.match(/<title>(.*?)<\/title>/)[1]);
-  assert.equal(title, 'Louisiana Election on Dec. 12, 2026 · Midterm Watch');
+  assert.equal(title, 'The 120th Congress Begins Jan. 3, 2027 · Midterm Watch');
   assert.ok(title.length <= 70, `title is ${title.length} characters`);
   const description = decode(home.match(/<meta name="description" content="(.*?)"/)[1]);
-  assert.equal(description, 'Louisiana’s Dec. 12, 2026 election has ordinary absentee deadlines at 4:30 p.m. CT on Dec. 8 for ballot requests and Dec. 11 for ballot receipt.');
+  assert.equal(description, 'Louisiana voted Dec. 12; the Secretary of State posts the official results. Under the 20th Amendment, the 120th Congress begins at noon on Jan. 3, 2027.');
   assert.ok(description.length <= 160, `description is ${description.length} characters`);
 
   const blocks = [...home.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map(match => JSON.parse(match[1]));
@@ -151,28 +153,24 @@ test('built home page: runoff title, description budget, Event data and section 
     assert.equal(event.organizer, undefined);
   }
 
-  assert.ok(home.includes('The 2026 midterms · Runoff desk · checked November 30, 2026'));
+  assert.ok(home.includes('The 2026 midterms · after the Louisiana runoffs · checked December 13, 2026'));
   const hero = home.slice(home.indexOf('<h1'), home.indexOf('aria-label="Election coverage"'));
-  assert.ok(hero.includes('Louisiana’s December 12, 2026 election applies where a contest appears'));
-  assert.ok(hero.includes('href="https://voterportal.sos.la.gov/sampleballot"'));
-  assert.match(hero, /December 8 to request a ballot and December 11 for the registrar to receive a voted ballot, both at 4:30 p\.m\. CT/);
-  assert.match(hero, /Military and overseas voters have different deadlines/);
-  assert.ok(hero.includes('href="https://www.sos.la.gov/elections-voting/election-dates"'));
-  const desk = home.indexOf('data-runoff-desk');
-  const electionDay = home.indexOf('Election Day results · November 3, 2026');
-  assert.ok(desk > 0 && electionDay > desk, 'the Election Day block follows the runoff desk');
-  for (const state of ['LA', 'GA', 'MS']) assert.match(home, new RegExp(`data-state="${state}" data-runoff-phase="unknown"`), state);
+  assert.match(hero, /Next: under the .*20th Amendment.*, the 120th Congress begins at noon on Sunday, January 3, 2027/s);
+  assert.ok(hero.indexOf('120th Congress') < hero.indexOf('December 12'), 'the next dated item leads');
+  assert.ok(hero.includes('href="https://voterportal.sos.la.gov/Graphical"'));
+  // Built after December 12, the static aside is the post-election masthead, not a desk of past runoffs.
+  assert.doesNotMatch(home, /data-runoff-desk/);
+  assert.ok(home.includes('Official results by state'));
+  assert.ok(home.indexOf('Official results by state') < home.indexOf('Election Day results · November 3, 2026'));
   assert.doesNotMatch(home, /days? until/, 'no countdown on the static first paint');
   assert.doesNotMatch(home, /runoff-notice-heading|Separate registration dates for possible runoffs/);
   assert.doesNotMatch(home, /Louisiana House contests may require a December runoff/);
   assert.doesNotMatch(home, /KEVYN-WRITE/);
-  assert.equal((home.match(/download="">Calendar \(\.ics\)/g) ?? []).length, 2, 'LA and MS only');
 });
 
 const sampleBallotUrl = 'https://voterportal.sos.la.gov/sampleballot';
 const louisianaLookupUrl = 'https://voterportal.sos.la.gov/';
 const georgiaLookupUrl = 'https://mvp.sos.ga.gov/s/';
-const countyElectionsUrl = 'https://dekalbcountyga.gov/departments/voter-registration-and-elections';
 
 function assertLouisianaActions(html) {
   const sampleBallot = html.indexOf('href="' + sampleBallotUrl + '"');
@@ -193,7 +191,7 @@ test('Louisiana runoff guidance links to the ballot and Election Day locations a
   assert.match(fragment, /7 a\.m\.–8 p\.m\. Central time on Saturday December 12/);
 });
 
-test('built runoff desk and linked guides show the local next actions', { skip: freshExport ? false : 'no fresh static export' }, () => {
+test('built runoff guides show the local next actions', { skip: freshExport ? false : 'no fresh static export' }, () => {
   const readExport = path => {
     const html = readFileSync(new URL('../../out/' + path + '/index.html', import.meta.url), 'utf8');
     const mainStart = html.indexOf('<main id="main">');
@@ -201,33 +199,13 @@ test('built runoff desk and linked guides show the local next actions', { skip: 
     assert.ok(mainStart >= 0 && mainEnd > mainStart, path);
     return html.slice(mainStart, mainEnd);
   };
-  const home = readFileSync(new URL('../../out/index.html', import.meta.url), 'utf8');
-  const card = state => {
-    const start = home.indexOf('data-state="' + state + '" data-runoff-phase=');
-    assert.notEqual(start, -1, state);
-    return home.slice(start, home.indexOf('</article>', start));
-  };
-
-  const louisiana = card('LA');
-  assertLouisianaActions(louisiana);
-  assert.match(louisiana, /Absentee ballots \(Central time\).*Ballot request deadline 4:30 p\.m\. December 8\. Most voters: received by the registrar by 4:30 p\.m\. December 11/s);
-  assert.ok(louisiana.includes('href="/states/la/#louisiana-runoff"'));
   for (const path of ['states/la', 'results/la']) {
     const fragment = readExport(path).match(/<article[^>]*>\s*<p id="louisiana-runoff">[\s\S]*?<\/article>/)?.[0];
     assert.ok(fragment, path);
     assertLouisianaActions(fragment);
   }
 
-  const georgia = card('GA');
-  assert.ok(georgia.includes('href="/states/ga/#doraville-runoff"'));
-  assert.match(georgia, /District 2, Post 2 At Large.*Advance voting ended November 25\. For the December 1 election/);
-  assert.match(georgia, /Advance voting ended in November/);
-  assert.match(georgia, /The application deadline passed on November 20/);
-  assert.match(georgia, /Early-voting drop boxes could close before that deadline/);
-  assert.ok(georgia.includes('href="/states/ga/#chatham-school-board-runoff"'));
-  const lookup = georgia.indexOf('href="' + georgiaLookupUrl + '"');
-  assert.ok(lookup >= 0 && lookup < georgia.indexOf('Georgia general runoff calendar'));
-  assert.ok(georgia.includes('href="' + countyElectionsUrl + '"'));
+  // The home-page desk cards are gone from exports built after December 12; the guides keep the same facts.
   // The dated election entries render the same fragments through DeadlineList.
   for (const path of ['states/ga', 'results/ga', 'elections/GA/georgia/da691886f7a6ce57']) {
     const guide = readExport(path);
@@ -241,10 +219,6 @@ test('built runoff desk and linked guides show the local next actions', { skip: 
     assert.match(guide.slice(chatham, guide.indexOf('</div>', chatham)), /lists 15 participating precincts/);
     assert.match(guide, /The absentee application deadline passed on November 20/);
   }
-  const mississippi = card('MS');
-  assert.ok(!mississippi.includes(sampleBallotUrl) && !mississippi.includes(georgiaLookupUrl));
-  assert.match(mississippi, /Only precincts with a runoff contest are participating/);
-  assert.match(mississippi, /Circuit clerks&#x27; offices were open/);
   for (const path of ['states/ms', 'results/ms', 'elections/MS/mississippi/b7d3d9575f9d794c']) {
     const guide = readExport(path);
     assert.match(guide, /Poll hours for participating precincts: 7 a\.m\. to 7 p\.m\. Central time/);
