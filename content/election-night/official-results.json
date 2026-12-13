@@ -231,13 +231,15 @@
       "state": "KY",
       "name": "Kentucky",
       "authority": "Kentucky State Board of Elections",
-      "url": "https://elect.ky.gov/results/Pages/default.aspx",
-      "requested_url": "https://elect.ky.gov/results/Pages/default.aspx",
+      "url": "https://elect.ky.gov/results/2020-2029/Pages/2026.aspx",
+      "requested_url": "https://elect.ky.gov/results/2020-2029/Pages/2026.aspx",
       "http_status": 200,
-      "checked_at": "2026-11-02T23:33:33Z",
-      "page_kind": "landing",
-      "pending": true,
-      "notes": "SBE results landing; latest entry is '2026 Primary Recap Sheets'. The SBE home page also shows a '2026 General Election Night Reporting Results' link to https://vrsws.sos.ky.gov/liveresults, which returned 403 (SBE 'Acceptable Use Policy' bot block) to both curl and WebFetch, so it could not be opened and is not recorded as the results URL."
+      "checked_at": "2026-12-11T01:05:00Z",
+      "page_kind": "2026_general",
+      "pending": false,
+      "notes": "The 2026 results page links a report titled 2026 General Results - Official Certification.",
+      "label_seen": "2026 General Results - Official Certification",
+      "visitor_note": "Choose the general election official certification to open the statewide vote totals."
     },
     {
       "state": "LA",
@@ -300,10 +302,11 @@
       "url": "https://www.michigan.gov/sos/elections/election-results-and-data",
       "requested_url": "https://www.michigan.gov/sos/elections/election-results-and-data",
       "http_status": 200,
-      "checked_at": "2026-11-02T23:34:36Z",
-      "page_kind": "landing",
-      "pending": true,
-      "notes": "State results hub. The state's actual results database is MVIC at https://mvic.sos.state.mi.us/votehistory/Index?type=C (curl returned 200 on this form, 403 on the form with &electionDate=11-3-2026). I opened the dated form in the browser pane: its election-date list stops at 8/4/2026 State Primary and says 'No election results for selected election date' for 11/3/2026. The old mielections.us results domain does not connect. County sites carry election-night unofficial results."
+      "checked_at": "2026-12-11T01:05:00Z",
+      "page_kind": "2026_general",
+      "pending": false,
+      "notes": "The Department’s directory includes a direct November 2026 general election link. Its November 23 news release confirms the state certification. The separate returns interface did not provide totals during this check.",
+      "visitor_note": "Select November General in the 2026 section. The Board of State Canvassers certified the election on November 23."
     },
     {
       "state": "MN",
@@ -312,11 +315,11 @@
       "url": "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/",
       "requested_url": "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/",
       "http_status": 200,
-      "checked_at": "2026-12-04T00:54:10Z",
+      "checked_at": "2026-12-11T01:05:00Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "The Secretary of State links the November 19 canvass and the district recount reports. The U.S. House District 1 recount shows 100% complete with unofficial results.",
-      "visitor_note": "The Secretary of State links the certified general-election returns and the completed, unofficial U.S. House District 1 recount."
+      "notes": "The Secretary of State links the November 19 general-election canvass. The separate December 8 recount certificate covers U.S. House District 1 and State Senate District 4.",
+      "visitor_note": "The State Canvassing Board certified the general-election canvass on November 19 and issued a separate December 8 recount certificate for U.S. House District 1 and State Senate District 4."
     },
     {
       "state": "MS",
@@ -429,23 +432,25 @@
       "url": "https://elections.ny.gov/election-results",
       "requested_url": "https://elections.ny.gov/election-results",
       "http_status": 200,
-      "checked_at": "2026-11-02T23:29:56Z",
-      "page_kind": "landing",
-      "pending": true,
-      "notes": "State BOE results landing page; it currently offers the certified 2026 Primary results ('Download the Certified Results from the 2026 Primary Election') and no 2026 general page yet. The linked results.elections.ny.gov (200) is the state's historical Voting & Elections Database ('A searchable database of historical election information'); I could not confirm it carries a 2026 general election-night feed."
+      "checked_at": "2026-12-11T01:05:00Z",
+      "page_kind": "2026_general",
+      "pending": false,
+      "notes": "The Board’s results directory links the certified November 3, 2026 general election workbook.",
+      "label_seen": "Download the Certified Results from the 2026 General Election.",
+      "visitor_note": "Open the 2026 General Election download for the certified workbook."
     },
     {
       "state": "NC",
       "name": "North Carolina",
       "authority": "North Carolina State Board of Elections",
-      "url": "https://er.ncsbe.gov/?election_dt=11/03/2026&county_id=0&office=FED&contest=0",
-      "requested_url": "https://er.ncsbe.gov/?election_dt=11/03/2026&county_id=0&office=FED&contest=0",
+      "url": "https://www.ncsbe.gov/results-data/election-results/historical-election-results-data#certified",
+      "requested_url": "https://www.ncsbe.gov/results-data/election-results/historical-election-results-data#certified",
       "http_status": 200,
-      "checked_at": "2026-11-10T17:34:38Z",
+      "checked_at": "2026-12-11T01:05:00Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Plain headless-browser check at 2026-11-10T17:34:38Z: the page names '11/03/2026 UNOFFICIAL GENERAL ELECTION RESULTS - STATEWIDE' and displays the label 'UNOFFICIAL', with 2026 general-election results posted. Located via https://www.ncsbe.gov/.",
-      "label_seen": "UNOFFICIAL"
+      "notes": "The state archive links the November 24 statewide certified canvass. See the separate District 62 recount record and state supplemental canvass.",
+      "visitor_note": "The State Board certified the initial canvass on November 24 and authenticated the House District 62 count on December 4. The records below explain the scope of each act."
     },
     {
       "state": "ND",
@@ -490,26 +495,28 @@
       "state": "OR",
       "name": "Oregon",
       "authority": "Oregon Secretary of State",
-      "url": "https://results.oregonvotes.gov/",
-      "requested_url": "https://results.oregonvotes.gov/",
+      "url": "https://sos.oregon.gov/elections/Documents/statistics/2026-November-General-Election-Official-Results.pdf",
+      "requested_url": "https://sos.oregon.gov/elections/Documents/statistics/2026-November-General-Election-Official-Results.pdf",
       "http_status": 200,
-      "checked_at": "2026-11-10T17:35:04Z",
+      "checked_at": "2026-12-11T01:05:00Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Plain headless-browser check at 2026-11-10T17:35:04Z: the page names 'GENERAL ELECTION NOVEMBER 3, 2026' and displays the label 'UNOFFICIAL', with 2026 general-election results posted. Located via https://sos.oregon.gov/elections/Pages/default.aspx.",
-      "label_seen": "UNOFFICIAL"
+      "notes": "The Secretary of State’s December 10 certification release links this official abstract.",
+      "label_seen": "General Election Abstract of Votes",
+      "visitor_note": "Secretary of State Tobias Read certified the November 3 general election on December 10."
     },
     {
       "state": "PA",
       "name": "Pennsylvania",
       "authority": "Pennsylvania Department of State",
-      "url": "https://www.electionreturns.pa.gov/",
-      "requested_url": "https://www.electionreturns.pa.gov/",
+      "url": "https://www.pa.gov/agencies/vote/elections/election-results",
+      "requested_url": "https://www.pa.gov/agencies/vote/elections/election-results",
       "http_status": 200,
-      "checked_at": "2026-11-02T23:30:04Z",
+      "checked_at": "2026-12-11T01:05:00Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Page header reads 'Tuesday, November 3, 2026, 2026 General Election (Unofficial Returns)'. It is currently in TESTING MODE: 'Data displayed is for testing purposes only. Live data from counties will appear after polls close at 8 p.m. Nov. 3, 2026.' The DOS release 'Important Information Ahead of Tomorrow's General Election' names it as 'the Department of State's election night returns site'."
+      "notes": "The Department of State announced Secretary Al Schmidt’s certification on December 8 and links its official general election returns site.",
+      "visitor_note": "The Department of State confirmed the November 3 general election certification on December 8."
     },
     {
       "state": "RI",
@@ -566,14 +573,15 @@
     {
       "state": "TX",
       "name": "Texas",
-      "authority": "Texas Secretary of State (Election Night Returns, Civix ENR)",
+      "authority": "Texas Secretary of State",
       "url": "https://goelect.txelections.civixapps.com/ivis-enr-ui/races",
-      "requested_url": "https://goelect.txelections.civixapps.com/ivis-enr-ui/races",
+      "requested_url": "https://www.sos.texas.gov/elections/research-election-data",
       "http_status": 200,
-      "checked_at": "2026-11-02T23:42:59Z",
-      "page_kind": "landing",
-      "pending": true,
-      "notes": "Linked as 'Election Night Returns' in the Nov 3, 2026 Election Notice banner on sos.state.tx.us. It is a JS single-page app, so curl cannot confirm which election it shows; treated as landing until polls close."
+      "checked_at": "2026-12-11T01:05:00Z",
+      "page_kind": "2026_general",
+      "pending": false,
+      "notes": "The Secretary of State's election data directory directs visitors here for live returns and official canvassed results. The state also hosts an early November 4 snapshot. A state certification date was not verified.",
+      "visitor_note": "Select the November 3, 2026 general election on the Secretary of State’s results portal."
     },
     {
       "state": "UT",
@@ -608,11 +616,11 @@
       "url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General",
       "requested_url": "https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General",
       "http_status": 200,
-      "checked_at": "2026-11-10T17:36:02Z",
+      "checked_at": "2026-12-11T01:05:00Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Plain headless-browser check at 2026-11-10T17:36:02Z: the page names '2026 November General November 3, 2026' and displays the label 'UNOFFICIAL RESULTS', with 2026 general-election results posted. Located via https://www.elections.virginia.gov/results/.",
-      "label_seen": "UNOFFICIAL RESULTS"
+      "notes": "The Department of Elections lists this election as official. Its public API published the official results version on December 7, 2026.",
+      "visitor_note": "The Virginia Department of Elections published the November 3 general election results as official on December 7."
     },
     {
       "state": "WA",
