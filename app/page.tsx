@@ -51,7 +51,7 @@ export default function Home() {
     <section className="border-b"><div className="mx-auto grid max-w-[100rem] md:grid-cols-[1.08fr_.92fr]">
       {/* The runoff desk beside it is taller than this column, so the text stays in view on wide screens. */}
       <div className="paper-grid px-5 py-16 md:px-10 md:py-24 xl:pl-[max(2rem,calc((100vw-80rem)/2))]"><div className="flex flex-col gap-7 md:sticky md:top-10">
-        <p className="rule-label">The 2026 midterms · after the Louisiana runoffs · checked December 13, 2026</p><h1 className="text-balance font-serif text-5xl font-bold leading-[1.02] tracking-tight md:text-7xl">Every race.<br />Every deadline.<br />Follow the sources.</h1>
+        <p className="rule-label">The 2026 midterms · after the Louisiana runoffs</p><h1 className="text-balance font-serif text-5xl font-bold leading-[1.02] tracking-tight md:text-7xl">Every race.<br />Every deadline.<br />Follow the sources.</h1>
         <p className="max-w-2xl text-lg text-muted-foreground">
           <strong>Next: under the <a className="editorial-link" href="https://constitution.congress.gov/constitution/amendment-20/">20th Amendment</a>, the 120th Congress begins at noon on Sunday, January 3, 2027, unless Congress sets a different day by law.</strong>
           {' '}Louisiana’s December 12 election included U.S. House runoffs in the 5th and 6th Congressional Districts; <a className="editorial-link" href="https://voterportal.sos.la.gov/Graphical">the Secretary of State posts the official results</a>.

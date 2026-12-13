@@ -153,7 +153,7 @@ test('built home page: runoff title, description budget, Event data and section 
     assert.equal(event.organizer, undefined);
   }
 
-  assert.ok(home.includes('The 2026 midterms · after the Louisiana runoffs · checked December 13, 2026'));
+  assert.ok(home.includes('The 2026 midterms · after the Louisiana runoffs'));
   const hero = home.slice(home.indexOf('<h1'), home.indexOf('aria-label="Election coverage"'));
   assert.match(hero, /Next: under the .*20th Amendment.*, the 120th Congress begins at noon on Sunday, January 3, 2027/s);
   assert.ok(hero.indexOf('120th Congress') < hero.indexOf('December 12'), 'the next dated item leads');
