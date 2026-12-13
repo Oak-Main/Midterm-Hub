@@ -29,7 +29,7 @@ function card(record: RunoffRecord): DeskCard {
   const request = requestDate
     ? record.state === 'GA'
       ? `The application deadline passed on ${requestDate}.`
-      : `Request by ${record.absentee_request_time ? `${record.absentee_request_time} ` : ''}${requestDate}.`
+      : `${record.state === 'LA' ? 'Ballot request deadline' : 'Request by'} ${record.absentee_request_time ? `${record.absentee_request_time} ` : ''}${requestDate}.`
     : '';
   return {
     ...record,
@@ -51,6 +51,10 @@ export const runoffDeskCards = records.map(card);
 /** The most recent source check behind the desk, for the hero label. */
 export const runoffDeskChecked = runoffDeskCards.map(item => item.checked).sort().at(-1) ?? refresh.as_of_date;
 
+// The static first paint has no visitor date, so it drops runoffs already past on the build date
+// (UTC): after December 12 the exported page shows the masthead, not a desk of past runoffs.
+const buildDay = new Date().toISOString().slice(0, 10);
+
 export function RunoffDesk({ editionState, mastheadCaption }: { editionState: EditionState; mastheadCaption: string }) {
-  return <RunoffDeskView cards={runoffDeskCards} editionState={editionState} mastheadCaption={mastheadCaption} />;
+  return <RunoffDeskView cards={runoffDeskCards.filter(card => card.date >= buildDay)} editionState={editionState} mastheadCaption={mastheadCaption} />;
 }

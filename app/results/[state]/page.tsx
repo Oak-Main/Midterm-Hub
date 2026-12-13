@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { BreadcrumbData } from '@/components/structured-data';
 import { electionStatus, officialResults, officialUpdates, pollClose } from '@/lib/election-night-data';
 import { clockLabel, dayLabel, pollSourceKey, resultsDescription, editionLabels, tagLabels, timestampLabel, zoneLabel, type EditionState } from '@/lib/election-night';
-import { electionHref, forState, states } from '@/lib/data';
+import { electionHref, findElection, forState, states } from '@/lib/data';
 import { pageMetadata, refresh, refreshHtml } from '@/lib/refresh';
 import { RunoffRegistration } from '@/components/runoff-registration';
 import { RefreshContent } from '@/components/refresh-content';
@@ -48,6 +48,10 @@ export default async function StateResultsPage({ params }: { params: Promise<{ s
   // record the voting guide renders, so the /results/ post_election banner's
   // "its page lists the date and registration rules" holds on this page too.
   const runoff = refresh.conditional_runoffs.find(item => item.state === code);
+  // The content package names the calendar record behind each conditional
+  // runoff. That election brief is published and indexed, but no page linked
+  // to it, so it was reachable only through the sitemap.
+  const runoffBrief = runoff ? findElection(runoff.existing_calendar_id) : undefined;
   const updates = officialUpdates.filter(event => event.state === code);
   return <article className="mx-auto max-w-5xl px-5 py-14 lg:px-8">
     <BreadcrumbData name={`${row.name} 2026 results`} path={`/results/${state}/`} parent={{ name: 'Result status', path: '/results/' }} />
@@ -112,6 +116,7 @@ export default async function StateResultsPage({ params }: { params: Promise<{ s
       {/* Date and registration rules come from the conditional_runoffs record and its sourced fragment, as on the voting guide. */}
       <p><strong>Runoff date, if required.</strong> {runoffDateLabel(runoff.date)}. Applies to: {runoff.offices}.</p>
       <RunoffRegistration state={code} />
+      {runoffBrief && <p className="mt-3"><Link className="editorial-link" href={electionHref(runoffBrief)}>Election brief</Link></p>}
       <RefreshContent html={refreshHtml(`runoffs/${state}.html`)} />
     </section>}
 

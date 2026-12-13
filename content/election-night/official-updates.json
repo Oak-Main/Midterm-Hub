@@ -7587,6 +7587,3867 @@
         "The linked records do not state prior unofficial tallies for these contests. Margins are calculated from the certified first- and second-place totals.",
         "December 1 is the publication date of the certification announcement. The vote-totals report does not state a separate publication date."
       ]
+    },
+    {
+      "id": "AZ-2026-12-02-house-27-recount-certification",
+      "state": "AZ",
+      "kind": "certification",
+      "status": "Recount results certified by the court",
+      "group_title": "Arizona House Legislative District 27 recount",
+      "authority": "Maricopa County Superior Court",
+      "summary": "Judge Gregory S. Como signed the order certifying the full Legislative District 27 recount on December 2. Deborah Howard and Lisa Fink remained the two highest vote-getters. Fink’s margin over Tony Rivero for the second seat narrowed from 313 to 312 votes.",
+      "contests": [
+        {
+          "contest": "Arizona House, Legislative District 27",
+          "coverage": "State legislative chamber coverage",
+          "race_path": null,
+          "candidates": "Deborah Howard (D); Lisa Fink (R); Tony Rivero (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest for two seats",
+          "before": "Deborah Howard 40,167; Lisa Fink 33,731; Tony Rivero 33,418 (Fink ahead of Rivero by 313 votes)",
+          "after": "Deborah Howard 40,169; Lisa Fink 33,732; Tony Rivero 33,420 (Fink ahead of Rivero by 312 votes)",
+          "change": "Original general-election count → court-certified recount. Howard and Fink remained first and second. Fink’s second-seat margin narrowed by one vote.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.azsos.gov/election/2026/canvass/Order-Certifiying-Recount-Results-LD27.pdf",
+          "title": "Superior Court order certifying Legislative District 27 recount results",
+          "publisher": "Arizona Secretary of State",
+          "version": "CV2026-057494, filed December 2, 2026",
+          "sha256": "737910180ea365524fdb87f46c701b4b4a866635ccb76937fd6448cc49befb5b",
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://apps.azsos.gov/election/2026/canvass/Report-Recount-Results-LD27.pdf",
+          "title": "Secretary of State’s Legislative District 27 recount report and original-count comparison",
+          "publisher": "Arizona Secretary of State",
+          "version": "December 2, 2026 recount report",
+          "sha256": "2abce04a053a49d358bbe2bffdd90c4e9746a9f923d38860d6223bcdfa842e21",
+          "checked_at": "2026-12-04T00:54:10Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": "2026-12-02",
+        "certified": "2026-12-02",
+        "printed": "Court filing stamped December 2, 2026, 1:40 p.m. (time zone not stated)",
+        "first_observed": "2026-12-02",
+        "last_checked": "2026-12-04T00:54:10Z"
+      },
+      "caveats": [
+        "The order gives the filing and certification date. The election office does not state a separate web publication date."
+      ]
+    },
+    {
+      "id": "AK-2026-12-03-house-6-recount",
+      "state": "AK",
+      "kind": "completed_recount",
+      "status": "Completed district recount with unofficial totals pending amended certification",
+      "authority": "Alaska Division of Elections",
+      "summary": "The Division’s December 2 recount report covers all nine precincts in House District 6. Brent Johnson’s lead over Sarah L. Vance narrowed from 59 to 53 votes.",
+      "contests": [
+        {
+          "contest": "Alaska House District 6",
+          "coverage": "State legislative chamber coverage",
+          "race_path": null,
+          "candidates": "Brent Johnson (nonpartisan); Sarah L. Vance (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Brent Johnson 5,088; Sarah L. Vance 5,029; write-ins 11 (Johnson ahead by 59 votes)",
+          "after": "Brent Johnson 5,087; Sarah L. Vance 5,034; write-ins 11 (Johnson ahead by 53 votes)",
+          "change": "Original official returns → completed recount with unofficial results. Johnson’s lead narrowed by six votes.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT%20HD6%20Recount.pdf",
+          "title": "House District 6 recount election summary",
+          "publisher": "Alaska Division of Elections",
+          "version": "December 2, 2026 report",
+          "sha256": "e49c4e3ac0c6910f6eaad1be8f5106b894bd1278d8b95cfbae37fa00d91f62ee",
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://www.elections.alaska.gov/enr/26GENR/results/StatementOfVotesCastRPT%20HD6%20Recount.pdf",
+          "title": "House District 6 recount statement of votes cast",
+          "publisher": "Alaska Division of Elections",
+          "version": "December 2, 2026 report",
+          "sha256": "16f7773b3bb1a21ccc9765ff3e6d997630dbf4e507fd1c26fed72dae674c1e6d",
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://www.elections.alaska.gov/enr/26GENR/results/HD6.pdf",
+          "title": "House District 6 statement of votes cast before the recount",
+          "publisher": "Alaska Division of Elections",
+          "version": "November 23, 2026 report",
+          "sha256": "a6781ad111d021eabefaec51cefa54f5cb98761f8e18b6c29ac81a55ae5d15f1",
+          "checked_at": "2026-12-04T00:54:10Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": null,
+        "printed": "December 2, 2026, 2:24:04 p.m. on the recount summary (time zone not stated)",
+        "first_observed": "2026-12-03",
+        "last_checked": "2026-12-04T00:54:10Z"
+      },
+      "caveats": [
+        "A separate publication date and exact recount completion date are not stated. The results index was last updated December 2 and the report was first observed December 3.",
+        "The report is headed “Official Recount Results.” The cited records do not document an amended certification for this contest."
+      ]
+    },
+    {
+      "id": "MD-2026-12-03-general-election-certification",
+      "state": "MD",
+      "kind": "certification",
+      "status": "Certified by the Maryland State Board of Canvassers",
+      "group_title": "Maryland governor and lieutenant governor, attorney general and eight U.S. House contests",
+      "authority": "Maryland State Board of Canvassers",
+      "summary": "On December 3 the board approved the tabulation, signed the statewide statement and announced certification. For the ten Midterm Watch contests below, the two leading tickets or candidates retained their December 1 vote totals and margins.",
+      "contests": [
+        {
+          "contest": "Maryland Governor and Lieutenant Governor",
+          "coverage": "Governor race coverage",
+          "race_path": null,
+          "candidates": "Wes Moore and Aruna Miller; Dan Cox and Rob Krop",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": "Wes Moore and Aruna Miller 1,477,881; Dan Cox and Rob Krop 684,056 (793,825-vote margin)",
+          "after": "Wes Moore and Aruna Miller 1,477,881; Dan Cox and Rob Krop 684,056 (793,825-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/governors/"
+        },
+        {
+          "contest": "Maryland Attorney General",
+          "coverage": "State executive race coverage",
+          "race_path": null,
+          "candidates": "Anthony G. Brown; James B. Rutledge, III",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": "Anthony G. Brown 1,568,006; James B. Rutledge, III 675,152 (892,854-vote margin)",
+          "after": "Anthony G. Brown 1,568,006; James B. Rutledge, III 675,152 (892,854-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "U.S. House, Maryland District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/md-1/",
+          "candidates": "Andy Harris; Dan Schwartz",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Andy Harris 165,256; Dan Schwartz 151,285 (13,971-vote margin)",
+          "after": "Andy Harris 165,256; Dan Schwartz 151,285 (13,971-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Maryland District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/md-2/",
+          "candidates": "John “Johnny O” Olszewski, Jr.; Dave Wallace",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "John “Johnny O” Olszewski, Jr. 189,855; Dave Wallace 101,464 (88,391-vote margin)",
+          "after": "John “Johnny O” Olszewski, Jr. 189,855; Dave Wallace 101,464 (88,391-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Maryland District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/md-3/",
+          "candidates": "Sarah Elfreth; Berney Flowers",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Sarah Elfreth 212,087; Berney Flowers 100,088 (111,999-vote margin)",
+          "after": "Sarah Elfreth 212,087; Berney Flowers 100,088 (111,999-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Maryland District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/md-4/",
+          "candidates": "Glenn F. Ivey; George E. McDermott",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Glenn F. Ivey 186,318; George E. McDermott 12,382 (173,936-vote margin)",
+          "after": "Glenn F. Ivey 186,318; George E. McDermott 12,382 (173,936-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Maryland District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/md-5/",
+          "candidates": "Adrian Boafo; Chris Chaffee",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Adrian Boafo 229,408; Chris Chaffee 92,643 (136,765-vote margin)",
+          "after": "Adrian Boafo 229,408; Chris Chaffee 92,643 (136,765-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Maryland District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/md-6/",
+          "candidates": "April McClain Delaney; Robin Ficker",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "April McClain Delaney 165,031; Robin Ficker 104,682 (60,349-vote margin)",
+          "after": "April McClain Delaney 165,031; Robin Ficker 104,682 (60,349-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Maryland District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/md-7/",
+          "candidates": "Kweisi Mfume; Scott M. Collier",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Kweisi Mfume 186,984; Scott M. Collier 31,818 (155,166-vote margin)",
+          "after": "Kweisi Mfume 186,984; Scott M. Collier 31,818 (155,166-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Maryland District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/md-8/",
+          "candidates": "Jamie Raskin; Cheryl Riley",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Jamie Raskin 245,950; Cheryl Riley 42,947 (203,003-vote margin)",
+          "after": "Jamie Raskin 245,950; Cheryl Riley 42,947 (203,003-vote margin)",
+          "change": "December 1 returns → certified December 3. The margin held.",
+          "coverage_path": "/house/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=ttXGu5wc158",
+          "title": "December 3 State Board of Canvassers certification recording",
+          "publisher": "Maryland State Board of Elections",
+          "version": "Official meeting recording, published December 3, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://elections.maryland.gov/elections/2026/general_results/index.html",
+          "title": "Official 2026 Gubernatorial General Election Results",
+          "publisher": "Maryland State Board of Elections",
+          "version": "Official results edition",
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_1.html",
+          "title": "Official totals for Governor and Lieutenant Governor",
+          "publisher": "Maryland State Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_3.html",
+          "title": "Official totals for Attorney General",
+          "publisher": "Maryland State Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_4.html",
+          "title": "Official totals for U.S. House Districts 1–8",
+          "publisher": "Maryland State Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-12-03",
+        "effective": "2026-12-03",
+        "certified": "2026-12-03",
+        "printed": null,
+        "first_observed": "2026-12-03",
+        "last_checked": "2026-12-04T00:54:10Z"
+      },
+      "caveats": [
+        "December 3 is the publication date of the board’s official meeting recording. The results tables do not state a separate publication date.",
+        "The before-and-after comparison covers the two leading tickets or candidates. The linked official tables list the remaining candidates and write-ins."
+      ]
+    },
+    {
+      "id": "WA-2026-12-03-state-canvass-certification",
+      "state": "WA",
+      "kind": "certification",
+      "status": "Certified in the signed statewide canvass",
+      "group_title": "Washington’s ten U.S. House and five Supreme Court contests",
+      "authority": "Washington Secretary of State Steve Hobbs",
+      "summary": "Secretary of State Steve Hobbs signed the statewide canvass of the November 3 general election on December 3. The same named-candidate totals and margins carry forward from the previously checked VoteWA returns for the ten U.S. House districts and five Supreme Court seats tracked here.",
+      "contests": [
+        {
+          "contest": "U.S. House, Washington District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-1/",
+          "candidates": "Suzan DelBene; Mary Silva",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Suzan DelBene 199,779; Mary Silva 95,216 (104,563-vote margin)",
+          "after": "Suzan DelBene 199,779; Mary Silva 95,216 (104,563-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-2/",
+          "candidates": "Rick Larsen; Edwin H. Feller",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Rick Larsen 232,344; Edwin H. Feller 115,537 (116,807-vote margin)",
+          "after": "Rick Larsen 232,344; Edwin H. Feller 115,537 (116,807-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-3/",
+          "candidates": "Marie Gluesenkamp Perez; John Braun",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Marie Gluesenkamp Perez 190,680; John Braun 161,207 (29,473-vote margin)",
+          "after": "Marie Gluesenkamp Perez 190,680; John Braun 161,207 (29,473-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-4/",
+          "candidates": "Amanda McKinney; John Duresky",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Amanda McKinney 131,334; John Duresky 113,521 (17,813-vote margin)",
+          "after": "Amanda McKinney 131,334; John Duresky 113,521 (17,813-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-5/",
+          "candidates": "Michael Baumgartner; Carmela Conroy",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Michael Baumgartner 173,037; Carmela Conroy 157,742 (15,295-vote margin)",
+          "after": "Michael Baumgartner 173,037; Carmela Conroy 157,742 (15,295-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-6/",
+          "candidates": "Emily Randall; Teresa Fox",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Emily Randall 225,213; Teresa Fox 134,575 (90,638-vote margin)",
+          "after": "Emily Randall 225,213; Teresa Fox 134,575 (90,638-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-7/",
+          "candidates": "Pramila Jayapal; Nirav Sheth",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Pramila Jayapal 328,359; Nirav Sheth 45,013 (283,346-vote margin)",
+          "after": "Pramila Jayapal 328,359; Nirav Sheth 45,013 (283,346-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-8/",
+          "candidates": "Kim Schrier; Spencer Meline",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Kim Schrier 195,458; Spencer Meline 145,683 (49,775-vote margin)",
+          "after": "Kim Schrier 195,458; Spencer Meline 145,683 (49,775-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 9",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-9/",
+          "candidates": "Adam Smith; Doug Basler",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Adam Smith 192,103; Doug Basler 59,705 (132,398-vote margin)",
+          "after": "Adam Smith 192,103; Doug Basler 59,705 (132,398-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Washington District 10",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/wa-10/",
+          "candidates": "Marilyn Strickland; Chris D. Chung",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Marilyn Strickland 178,607; Chris D. Chung 98,656 (79,951-vote margin)",
+          "after": "Marilyn Strickland 178,607; Chris D. Chung 98,656 (79,951-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "Washington Supreme Court Position 1",
+          "coverage": "Selected judicial race coverage",
+          "race_path": null,
+          "candidates": "Colleen Melody; Scott Edwards",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": "Colleen Melody 1,771,757; Scott Edwards 1,174,919 (596,838-vote margin)",
+          "after": "Colleen Melody 1,771,757; Scott Edwards 1,174,919 (596,838-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/down-ballot/courts/"
+        },
+        {
+          "contest": "Washington Supreme Court Position 3",
+          "coverage": "Selected judicial race coverage",
+          "race_path": null,
+          "candidates": "Jaime Michelle Hawk; David Stevens",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": "Jaime Michelle Hawk 1,699,444; David Stevens 1,232,992 (466,452-vote margin)",
+          "after": "Jaime Michelle Hawk 1,699,444; David Stevens 1,232,992 (466,452-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/down-ballot/courts/"
+        },
+        {
+          "contest": "Washington Supreme Court Position 4",
+          "coverage": "Selected judicial race coverage",
+          "race_path": null,
+          "candidates": "Sean O’Donnell; Ian Birk",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": "Sean O’Donnell 1,468,120; Ian Birk 1,431,306 (36,814-vote margin)",
+          "after": "Sean O’Donnell 1,468,120; Ian Birk 1,431,306 (36,814-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/down-ballot/courts/"
+        },
+        {
+          "contest": "Washington Supreme Court Position 5",
+          "coverage": "Selected judicial race coverage",
+          "race_path": null,
+          "candidates": "Theo Angelis; Dave Larson",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": "Theo Angelis 1,630,194; Dave Larson 1,286,639 (343,555-vote margin)",
+          "after": "Theo Angelis 1,630,194; Dave Larson 1,286,639 (343,555-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/down-ballot/courts/"
+        },
+        {
+          "contest": "Washington Supreme Court Position 7",
+          "coverage": "Selected judicial race coverage",
+          "race_path": null,
+          "candidates": "Debra L. Stephens; Todd A. Bloom",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": "Debra L. Stephens 1,854,147; Todd A. Bloom 1,060,801 (793,346-vote margin)",
+          "after": "Debra L. Stephens 1,854,147; Todd A. Bloom 1,060,801 (793,346-vote margin)",
+          "change": "Unofficial VoteWA tally → certified canvass December 3. The margin held.",
+          "coverage_path": "/down-ballot/courts/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf",
+          "title": "Signed December 3 Official Canvass of the Returns",
+          "publisher": "Washington Secretary of State",
+          "version": "Signed December 3, 2026",
+          "sha256": "71882b10f79b4b3c0caad72519d8a960c4dfd7a799254b659e7f01e287b7c730",
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://results.votewa.gov/results/public/washington/elections/20261103",
+          "title": "VoteWA November 3 general-election results",
+          "publisher": "Washington Secretary of State",
+          "version": "December 3 final results display",
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://results.votewa.gov/results/public/washington/elections/20261103/ballot-items/01000000-c099-693d-7874-08df1b28d7d2",
+          "title": "VoteWA Supreme Court Position 4 results",
+          "publisher": "Washington Secretary of State",
+          "version": "December 3 final results display",
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://www.sos.wa.gov/elections/data-research/election-data-and-maps/election-results-and-voters-pamphlets/2026-general-election-voters-guide/2026-general-election-voters-pamphlet-audio-guide",
+          "title": "Official voters’ pamphlet, Supreme Court seat labels",
+          "publisher": "Washington Secretary of State",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": "2026-12-03",
+        "certified": "2026-12-03",
+        "printed": null,
+        "first_observed": "2026-12-03",
+        "last_checked": "2026-12-04T00:54:10Z"
+      },
+      "caveats": [
+        "The signed canvass gives the certification date. The election office does not state a separate web publication date.",
+        "Page 8 of the signed canvass repeats “Position 3” above the Ian Birk and Sean O’Donnell row. The state’s voters’ pamphlet and VoteWA identify them as Position 4, and the Position 4 results show the same vote totals."
+      ]
+    },
+    {
+      "id": "MN-2026-12-03-us-house-1-recount",
+      "state": "MN",
+      "kind": "completed_recount",
+      "status": "Completed district recount with unofficial totals pending State Canvassing Board action",
+      "authority": "Minnesota Secretary of State",
+      "summary": "The Secretary of State’s December 3 update records 750 of 750 precincts and 100% of ballots recounted in U.S. House District 1. Jake Johnson’s lead narrowed from 324 votes in the November 19 certified canvass to 317 in the unofficial recount.",
+      "contests": [
+        {
+          "contest": "U.S. House, Minnesota District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mn-1/",
+          "candidates": "Jake Johnson (DFL); Brad Finstad (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Jake Johnson 163,065; Brad Finstad 162,741 (324-vote margin in the November 19 certified canvass)",
+          "after": "Jake Johnson 163,154; Brad Finstad 162,837 (317-vote unofficial recount margin)",
+          "change": "November 19 certified returns → completed recount with unofficial totals. Johnson’s margin narrowed by seven votes.",
+          "coverage_path": "/house/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://electionresults.sos.mn.gov/Results/Recount/Index?ersElectionId=201&recountId=63&scenario=RecountStatewide",
+          "title": "U.S. House District 1 statewide recount totals",
+          "publisher": "Minnesota Secretary of State",
+          "version": "December 3, 2026, 5:21 p.m. portal update",
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://electionresults.sos.mn.gov/Results/Recount/Index?ersElectionId=201&recountId=63&scenario=RecountCounty",
+          "title": "U.S. House District 1 recount results by county",
+          "publisher": "Minnesota Secretary of State",
+          "version": "December 3, 2026, 5:21 p.m. portal update",
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        },
+        {
+          "url": "https://www.sos.mn.gov/about-the-office/news-room/state-canvassing-board-certifies-results-of-the-2026-general-election/",
+          "title": "November 19 State Canvassing Board certification release",
+          "publisher": "Minnesota Secretary of State",
+          "version": "November 19 certification and pre-recount margin",
+          "sha256": null,
+          "checked_at": "2026-12-04T00:54:10Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": null,
+        "printed": "Results portal last updated December 3, 2026, 5:21 p.m. (time zone not stated)",
+        "first_observed": "2026-12-03",
+        "last_checked": "2026-12-04T00:54:10Z"
+      },
+      "caveats": [
+        "A separate publication date and exact recount completion time are not stated. The December 3 portal update shows all precincts recounted.",
+        "The totals include challenged ballots as initially counted. The board may adjust the result when it rules on the challenges. The recount totals remain unofficial."
+      ]
+    },
+    {
+      "id": "MS-2026-11-30-federal-election-certification",
+      "state": "MS",
+      "kind": "certification",
+      "status": "Certified by the Mississippi Secretary of State",
+      "group_title": "Mississippi U.S. Senate and U.S. House general-election results",
+      "authority": "Mississippi Secretary of State",
+      "summary": "Secretary of State Michael Watson signed five certificates on November 30 for the November 3 U.S. Senate and U.S. House elections. Each certificate identifies the candidate elected and includes the full contest totals.",
+      "contests": [
+        {
+          "contest": "U.S. Senate, Mississippi",
+          "coverage": "U.S. Senate coverage",
+          "race_path": null,
+          "candidates": "Scott Colom (D); Cindy Hyde-Smith (R); Ty Pinkins (I)",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Scott Colom 480,153; Cindy Hyde-Smith 472,122; Ty Pinkins 20,469 (8,031-vote margin)",
+          "change": "County returns available → full contest certified November 30.",
+          "coverage_path": "/senate/"
+        },
+        {
+          "contest": "U.S. House, Mississippi District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ms-1/",
+          "candidates": "Trent Kelly (R); Cliff Johnson (D); Johnny Baucom (L)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Trent Kelly 141,401; Cliff Johnson 99,147; Johnny Baucom 3,390 (42,254-vote margin)",
+          "change": "County returns available → full contest certified November 30.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Mississippi District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ms-2/",
+          "candidates": "Bennie G. Thompson (D); Ron Eller (R); Bennie Foster (I)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Bennie G. Thompson 169,048; Ron Eller 73,941; Bennie Foster 6,004 (95,107-vote margin)",
+          "change": "County returns available → full contest certified November 30.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Mississippi District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ms-3/",
+          "candidates": "Michael Guest (R); Michael A. Chiaradio (D); Erik Kiehle (L)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Michael Guest 147,295; Michael A. Chiaradio 106,650; Erik Kiehle 3,225 (40,645-vote margin)",
+          "change": "County returns available → full contest certified November 30.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Mississippi District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ms-4/",
+          "candidates": "Mike Ezell (R); Jeffrey Hulum III (D); Carl Boyanton",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Mike Ezell 133,614; Jeffrey Hulum III 79,367; Carl Boyanton 6,726 (54,247-vote margin)",
+          "change": "County returns available → full contest certified November 30.",
+          "coverage_path": "/house/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sos.ms.gov/elections/electionresults/2026GeneralCertified/Certification%20of%20Vote%20for%20United%20States%20Senate.pdf",
+          "title": "Certification of Vote for United States Senate",
+          "publisher": "Mississippi Secretary of State",
+          "version": "Signed November 30, 2026, with November 25 tabulation",
+          "sha256": "81986f277d75e5ca48bdb1290c05afa8d589e43d87124ca109b2de33f7386970",
+          "checked_at": "2026-12-04T22:43:39Z"
+        },
+        {
+          "url": "https://www.sos.ms.gov/elections/electionresults/2026GeneralCertified/Certification%20of%20Vote%20for%20United%20States%20House%20of%20Representatives,%20District%20One.pdf",
+          "title": "Certification of Vote for United States House of Representatives, District One",
+          "publisher": "Mississippi Secretary of State",
+          "version": "Signed November 30, 2026, with November 25 tabulation",
+          "sha256": "c493321f2a070390239189ee354712459f52912f38579f0f157920b975c1751e",
+          "checked_at": "2026-12-04T22:43:39Z"
+        },
+        {
+          "url": "https://www.sos.ms.gov/elections/electionresults/2026GeneralCertified/Certification%20of%20Vote%20for%20United%20States%20House%20of%20Representatives,%20District%20Two.pdf",
+          "title": "Certification of Vote for United States House of Representatives, District Two",
+          "publisher": "Mississippi Secretary of State",
+          "version": "Signed November 30, 2026, with November 25 tabulation",
+          "sha256": "ea79c62ff2643aa50523e2d2c37309130e384a8ed3b1f420e869c185583a5b26",
+          "checked_at": "2026-12-04T22:43:39Z"
+        },
+        {
+          "url": "https://www.sos.ms.gov/elections/electionresults/2026GeneralCertified/Certification%20of%20Vote%20for%20United%20States%20House%20of%20Representatives%2C%20District%20Three.pdf",
+          "title": "Certification of Vote for United States House of Representatives, District Three",
+          "publisher": "Mississippi Secretary of State",
+          "version": "Signed November 30, 2026, with November 25 tabulation",
+          "sha256": "b03606b7d8c45a6f553cb95b86cf38c318bec6d5c67a69d3f2aba9d9a73482dc",
+          "checked_at": "2026-12-04T22:43:39Z"
+        },
+        {
+          "url": "https://www.sos.ms.gov/elections/electionresults/2026GeneralCertified/Certification%20of%20Vote%20for%20United%20States%20House%20of%20Representatives,%20District%20Four.pdf",
+          "title": "Certification of Vote for United States House of Representatives, District Four",
+          "publisher": "Mississippi Secretary of State",
+          "version": "Signed November 30, 2026, with November 25 tabulation",
+          "sha256": "cd748bea52ffe65806a81b93d1f151ffab5805ebcf8028dc39b944c1de51e61f",
+          "checked_at": "2026-12-04T22:43:39Z"
+        },
+        {
+          "url": "https://www.sos.ms.gov/elections/electionresults_aspx/elections_results_2026_certified.aspx",
+          "title": "Official 2026 general election certified results index",
+          "publisher": "Mississippi Secretary of State",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-04T22:43:39Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": "2026-11-30",
+        "certified": "2026-11-30",
+        "printed": "Attached tabulation reports dated November 25, 2026",
+        "first_observed": "2026-12-03",
+        "last_checked": "2026-12-04T22:43:39Z"
+      },
+      "caveats": [
+        "The Secretary of State gives November 30 as the signature date on all five certificates. The certification index and certificates do not state a separate web publication date.",
+        "The certificates do not show a prior tally. Margins are calculated from the certified first- and second-place totals."
+      ]
+    },
+    {
+      "id": "WA-2026-12-04-house-25-position-2-recount",
+      "state": "WA",
+      "kind": "completed_recount",
+      "status": "Completed hand recount with unofficial results in the December 4 release",
+      "authority": "Pierce County Auditor and Pierce County Elections",
+      "summary": "Pierce County completed its mandatory hand recount of 58,355 ballots on December 4. The recount moved one vote for Jenn Marie Strickling to an undervote. Cyndy Jacobsen’s count held, and Strickling remained ahead by 79 votes.",
+      "contests": [
+        {
+          "contest": "Washington House Legislative District 25, Position 2",
+          "coverage": "Washington State Legislature",
+          "race_path": null,
+          "candidates": "Jenn Marie Strickling (D); Cyndy Jacobsen (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Strickling 28,544; Jacobsen 28,464; write-ins 36 (80-vote margin)",
+          "after": "Strickling leads by 79 votes. The release reports one fewer vote for Strickling and no change for Jacobsen.",
+          "change": "November 24 certified returns → completed hand recount with unofficial results. The lead narrowed from 80 votes to 79.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.piercecountywa.gov/CivicAlerts.aspx?AID=7304",
+          "title": "December 4 completed hand recount release",
+          "publisher": "Pierce County Auditor",
+          "version": "December 4, 2026 release",
+          "sha256": null,
+          "checked_at": "2026-12-05T09:02:47Z"
+        },
+        {
+          "url": "https://www.piercecountywa.gov/DocumentCenter/View/162789/Final-Report-for-General2026-7#page=3",
+          "title": "Pre-recount final report, page 3",
+          "publisher": "Pierce County Elections",
+          "version": "Report dated November 23, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-05T09:02:47Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-12-04",
+        "effective": "2026-12-04",
+        "certified": null,
+        "printed": null,
+        "first_observed": "2026-12-05",
+        "last_checked": "2026-12-05T09:02:47Z"
+      },
+      "caveats": [
+        "The December 4 release reported the changed vote and margin without a complete post-recount tally. The Pierce County Canvassing Board certified the recount on December 7, recorded in a separate update."
+      ]
+    },
+    {
+      "id": "WA-2026-12-07-house-25-position-2-amended-certification",
+      "state": "WA",
+      "kind": "amended_certification",
+      "status": "Recount certified by the Pierce County Canvassing Board",
+      "authority": "Pierce County Canvassing Board",
+      "summary": "On December 7, the board signed the amended abstract of votes for the November 3 Washington House Legislative District 25, Position 2 contest following the December 4 hand recount. The outcome held.",
+      "contests": [
+        {
+          "contest": "Washington House Legislative District 25, Position 2",
+          "coverage": "Washington State Legislature",
+          "race_path": null,
+          "candidates": "Jenn Marie Strickling (D); Cyndy Jacobsen (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": null,
+          "change": "The board certified the December 4 recount on December 7.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.piercecountywa.gov/DocumentCenter/View/163044/Final-Report-for-Web-12_7_2026",
+          "title": "Signed December 7 recount certification and amended abstract of votes",
+          "publisher": "Pierce County Canvassing Board",
+          "version": "December 7, 2026 report",
+          "sha256": null,
+          "checked_at": "2026-12-08T09:11:31Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": "2026-12-07",
+        "certified": "2026-12-07",
+        "printed": null,
+        "first_observed": "2026-12-08",
+        "last_checked": "2026-12-08T09:11:31Z"
+      },
+      "caveats": []
+    },
+    {
+      "id": "MA-2026-12-04-state-election-certification",
+      "state": "MA",
+      "kind": "certification",
+      "status": "Certified results published by the Elections Division",
+      "certification_date_unstated": true,
+      "authority": "Massachusetts Secretary of the Commonwealth, Elections Division",
+      "summary": "The Elections Division posted certified November 3 results in PD43+ for the U.S. Senate, governor and lieutenant governor, attorney general, secretary of the Commonwealth, and all nine U.S. House districts.",
+      "contests": [
+        {
+          "contest": "U.S. Senate",
+          "coverage": "Covered statewide contest",
+          "race_path": null,
+          "candidates": "Edward J. Markey; John Deaton; Shiva Ayyadurai; Joe Tache",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Edward J. Markey 1,718,276; John Deaton 855,969; Shiva Ayyadurai 61,085; Joe Tache 59,097",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/senate/"
+        },
+        {
+          "contest": "Governor and Lieutenant Governor",
+          "coverage": "Covered statewide contest",
+          "race_path": null,
+          "candidates": "Healey and Driscoll; Minogue and Oliver; James and Kittredge",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Healey and Driscoll 1,691,156; Minogue and Oliver 930,508; James and Kittredge 89,951",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/governors/"
+        },
+        {
+          "contest": "Attorney General",
+          "coverage": "Covered statewide contest",
+          "race_path": null,
+          "candidates": "Andrea Joy Campbell; Michael C. Walsh",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Andrea Joy Campbell 1,758,655; Michael C. Walsh 907,846 (850,809-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Secretary of the Commonwealth",
+          "coverage": "Covered statewide contest",
+          "race_path": null,
+          "candidates": "William Francis Galvin; Anne R. Brensley",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "William Francis Galvin 1,906,591; Anne R. Brensley 751,736 (1,154,855-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "U.S. House, Massachusetts District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ma-1/",
+          "candidates": "Richard E. Neal; Nadia Donya Milleron",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Richard E. Neal 180,528; Nadia Donya Milleron 94,868 (85,660-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Massachusetts District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ma-2/",
+          "candidates": "James P. McGovern",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "James P. McGovern 234,345",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Massachusetts District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ma-3/",
+          "candidates": "Lori Loureiro Trahan; Gary J. Grossi; Dennis R. Conlon",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Lori Loureiro Trahan 180,235; Gary J. Grossi 80,639; Dennis R. Conlon 6,727",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Massachusetts District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ma-4/",
+          "candidates": "Jake Auchincloss; Thomas Stalcup",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Jake Auchincloss 201,643; Thomas Stalcup 100,330 (101,313-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Massachusetts District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ma-5/",
+          "candidates": "Katherine M. Clark",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Katherine M. Clark 233,768",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Massachusetts District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ma-6/",
+          "candidates": "Dan Koh; Micah Quinney Jones",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Dan Koh 211,483; Micah Quinney Jones 121,683 (89,800-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Massachusetts District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ma-7/",
+          "candidates": "Ayanna S. Pressley",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Ayanna S. Pressley 185,849",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Massachusetts District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ma-8/",
+          "candidates": "Stephen F. Lynch; Robert Gerald Burke; Rasheed Nicholas Walters",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Stephen F. Lynch 204,532; Robert Gerald Burke 77,158; Rasheed Nicholas Walters 11,030",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Massachusetts District 9",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ma-9/",
+          "candidates": "Bill Keating; R. Tyler Macallister",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Bill Keating 218,204; R. Tyler Macallister 139,667 (78,537-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/stage:General",
+          "title": "PD43+ November 3, 2026 general election results",
+          "publisher": "Massachusetts Elections Division",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-05T09:02:47Z"
+        },
+        {
+          "url": "https://www.sec.state.ma.us/divisions/elections/elections-and-voting.htm",
+          "title": "Elections Division links to certified returns",
+          "publisher": "Massachusetts Secretary of the Commonwealth",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-05T09:02:47Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": null,
+        "printed": null,
+        "first_observed": "2026-12-04",
+        "last_checked": "2026-12-05T09:02:47Z"
+      },
+      "caveats": [
+        "The Elections Division says it publishes results after certification. The database does not state a publication date or a separate certification date. December 4 is the first observation date.",
+        "Published figures show named candidates. The official database also lists aggregate other votes and blanks."
+      ]
+    },
+    {
+      "id": "MO-2026-12-04-state-canvass-certification",
+      "state": "MO",
+      "kind": "certification",
+      "status": "Certified results announced by the Board of State Canvassers",
+      "authority": "Missouri Board of State Canvassers, published by the Missouri Secretary of State",
+      "summary": "Missouri’s official November 3 general-election portal identifies the results announced by the Board of State Canvassers on December 4. This entry covers Missouri’s eight U.S. House districts.",
+      "contests": [
+        {
+          "contest": "U.S. House, Missouri District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mo-1/",
+          "candidates": "Wesley Bell; Paul Berry III; Tom Schmitz",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Wesley Bell 189,957; Paul Berry III 32,386; Tom Schmitz 10,656 (157,571-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Missouri District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mo-2/",
+          "candidates": "Fred Wellman; Ann Wagner; Brandon Coulter Daugherty",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Fred Wellman 169,791; Ann Wagner 153,285; Brandon Coulter Daugherty 8,796 (16,506-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Missouri District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mo-3/",
+          "candidates": "Bob Onder; Bethany E Mann; Jim Higgins; Theo Brown Sr",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Bob Onder 149,464; Bethany E Mann 125,597; Jim Higgins 7,723; Theo Brown Sr 14 (23,867-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Missouri District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mo-4/",
+          "candidates": "Mark Alford; Jordan Herrera; Thomas Holbrook; KathleenMae Rogers",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Mark Alford 154,419; Jordan Herrera 89,413; Thomas Holbrook 7,303; KathleenMae Rogers 71 (65,006-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Missouri District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mo-5/",
+          "candidates": "Emanuel Cleaver II; Rick Brattin; Randall (Randy) Langkraehr",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Emanuel Cleaver II 180,491; Rick Brattin 72,799; Randall (Randy) Langkraehr 6,166 (107,692-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Missouri District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mo-6/",
+          "candidates": "Chris Stigall; Josh Smead; Andy Maidment; Kimberly Niffen",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Chris Stigall 151,461; Josh Smead 100,731; Andy Maidment 6,057; Kimberly Niffen 13 (50,730-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Missouri District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mo-7/",
+          "candidates": "Eric W. Burlison; Missi Hesketh; Kevin Craig; Kevin VanStory",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Eric W. Burlison 158,539; Missi Hesketh 90,307; Kevin Craig 6,153; Kevin VanStory 24 (68,232-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Missouri District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mo-8/",
+          "candidates": "Jason T. Smith; Chris Reichard; Rebecca Sharpe Lombard",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Jason T. Smith 151,798; Chris Reichard 65,599; Rebecca Sharpe Lombard 6,967 (86,199-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://enr.sos.mo.gov/Default.aspx",
+          "title": "November 3, 2026 general election official results",
+          "publisher": "Missouri Secretary of State",
+          "version": "Official results announced December 4, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-05T09:09:22Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": "2026-12-04",
+        "printed": null,
+        "first_observed": "2026-12-04",
+        "last_checked": "2026-12-05T09:09:22Z"
+      },
+      "caveats": [
+        "The portal states the board announcement date and does not state a separate web publication date.",
+        "The listed figures are certified district totals. A comparable pre-certification snapshot was unavailable."
+      ]
+    },
+    {
+      "id": "OH-2026-12-04-state-canvass-certification",
+      "state": "OH",
+      "kind": "certification",
+      "status": "Certified in the signed December 4 statewide canvass",
+      "authority": "Ohio Secretary of State Frank LaRose",
+      "summary": "Ohio’s signed December 4 canvass certifies the statewide executive, judicial, U.S. Senate and congressional races listed below. The Secretary of State published the accompanying release on December 5.",
+      "contests": [
+        {
+          "contest": "Governor and Lieutenant Governor",
+          "coverage": "Covered statewide contest",
+          "race_path": null,
+          "candidates": "Amy Acton and David Pepper; Vivek Ramaswamy and Robert A. McColley; Don Kissick and James L. Mills",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Amy Acton and David Pepper 2,458,349; Vivek Ramaswamy and Robert A. McColley 2,064,633; Don Kissick and James L. Mills 154,523",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/governors/"
+        },
+        {
+          "contest": "U.S. Senate",
+          "coverage": "Covered statewide contest",
+          "race_path": null,
+          "candidates": "Sherrod Brown; Jon Husted; William B. Redpath; Greg Levy",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Sherrod Brown 2,352,197; Jon Husted 2,103,611; William B. Redpath 130,870; Greg Levy 96,491",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/senate/"
+        },
+        {
+          "contest": "Attorney General",
+          "coverage": "Covered statewide contest",
+          "race_path": null,
+          "candidates": "John J. Kulewicz; Keith Faber",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "John J. Kulewicz 2,337,550; Keith Faber 2,285,567 (51,983-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Secretary of State",
+          "coverage": "Covered statewide contest",
+          "race_path": null,
+          "candidates": "Allison Russo; Robert Sprague; Tom Pruss",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Allison Russo 2,338,890; Robert Sprague 2,155,549; Tom Pruss 137,175",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Ohio Supreme Court, term beginning January 1, 2027",
+          "coverage": "Covered statewide contest",
+          "race_path": null,
+          "candidates": "Marilyn Zayas; Daniel R. Hawkins",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Marilyn Zayas 2,359,955; Daniel R. Hawkins 2,243,822 (116,133-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/down-ballot/courts/"
+        },
+        {
+          "contest": "Ohio Supreme Court, term beginning January 2, 2027",
+          "coverage": "Covered statewide contest",
+          "race_path": null,
+          "candidates": "Jennifer Brunner; Colleen O’Donnell",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Jennifer Brunner 2,376,944; Colleen O’Donnell 2,227,852 (149,092-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/down-ballot/courts/"
+        },
+        {
+          "contest": "U.S. House, Ohio District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/oh-1/",
+          "candidates": "Greg Landsman; Eric Conroy; Nathan Weise",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Greg Landsman 181,306; Eric Conroy 141,155; Nathan Weise 8,925",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Ohio District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/oh-2/",
+          "candidates": "David J. Taylor; Jen Mazzuckelli",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "David J. Taylor 177,867; Jen Mazzuckelli 99,696 (78,171-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Ohio District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/oh-3/",
+          "candidates": "Joyce Beatty; Cleophus Dulaney",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Joyce Beatty 240,996; Cleophus Dulaney 70,035 (170,961-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Ohio District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/oh-4/",
+          "candidates": "Jim Jordan; Joshua D. Kolasinski; Tracey L. Tackett",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Jim Jordan 199,574; Joshua D. Kolasinski 97,075; Tracey L. Tackett 13,190",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Ohio District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/oh-5/",
+          "candidates": "Bob Latta; Brian A. Shaver; Michael J. Veloff",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Bob Latta 165,174; Brian A. Shaver 130,241; Michael J. Veloff 8,885",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Ohio District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/oh-6/",
+          "candidates": "Michael A. Rulli; Elizabeth Kirtley",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Michael A. Rulli 165,400; Elizabeth Kirtley 108,769 (56,631-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Ohio District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/oh-7/",
+          "candidates": "Brian Poindexter; Max Miller",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Brian Poindexter 183,279; Max Miller 149,965 (33,314-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Ohio District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/oh-8/",
+          "candidates": "Warren Davidson; Vanessa Enoch",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Warren Davidson 170,883; Vanessa Enoch 158,531 (12,352-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Ohio District 9",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/oh-9/",
+          "candidates": "Marcy Kaptur; Derek Merrin",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Marcy Kaptur 163,253; Derek Merrin 143,238 (20,015-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Ohio District 10",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/oh-10/",
+          "candidates": "Kristina Knickerbocker; Mike Turner; Thomas F. McMasters",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Kristina Knickerbocker 153,660; Mike Turner 146,906; Thomas F. McMasters 9,147",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Ohio District 11",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/oh-11/",
+          "candidates": "Shontel Brown; Mike Kirchner",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Shontel Brown 225,788; Mike Kirchner 44,172 (181,616-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Ohio District 12",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/oh-12/",
+          "candidates": "Troy Balderson; Jerrad Christian",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Troy Balderson 194,548; Jerrad Christian 133,768 (60,780-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Ohio District 13",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/oh-13/",
+          "candidates": "Emilia Sykes; Carey Coleman; Sandeep Dixit",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Emilia Sykes 194,874; Carey Coleman 123,702; Sandeep Dixit 5,231",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Ohio District 14",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/oh-14/",
+          "candidates": "David P. Joyce; Maria Jukic",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "David P. Joyce 181,429; Maria Jukic 148,749 (32,680-vote margin between the named candidates)",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Ohio District 15",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/oh-15/",
+          "candidates": "Don Leonard; Mike Carey; Brennan Barrington",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Don Leonard 153,303; Mike Carey 131,908; Brennan Barrington 8,382",
+          "change": "Certified results published. No verified earlier tally is available for comparison.",
+          "coverage_path": "/house/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ohiosos.gov/assets/2026-11-03-certified-election-results.pdf",
+          "title": "Signed November 3, 2026 Official Canvass of Votes",
+          "publisher": "Ohio Secretary of State",
+          "version": "Certified December 4, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-05T09:02:47Z"
+        },
+        {
+          "url": "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04",
+          "title": "Secretary LaRose certifies official general-election results",
+          "publisher": "Ohio Secretary of State",
+          "version": "Page dated December 5, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-05T09:02:47Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-12-05",
+        "effective": null,
+        "certified": "2026-12-04",
+        "printed": null,
+        "first_observed": "2026-12-05",
+        "last_checked": "2026-12-05T09:02:47Z"
+      },
+      "caveats": [
+        "The signed canvass gives December 4 as the certification date. The accompanying release is dated December 5.",
+        "The signed document says Lucas County’s records remain subject to further reconciliation. This statewide certificate does not establish certification of the Ohio House District 44 recount."
+      ]
+    },
+    {
+      "id": "IL-2026-12-04-state-election-certification",
+      "state": "IL",
+      "kind": "certification",
+      "status": "Certified by the Illinois State Board of Elections",
+      "authority": "Illinois State Board of Elections",
+      "summary": "The Illinois State Board of Elections certified its November 3 general-election results on December 4. Its official vote totals give the results for the covered statewide offices and all 17 U.S. House districts.",
+      "contests": [
+        {
+          "contest": "U.S. Senate",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Juliana Stratton; Don Tracy; Whitfield Harrington Jr",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Juliana Stratton 2,627,752; Don Tracy 1,538,203; Whitfield Harrington Jr 67,622 (1,089,549-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/senate/"
+        },
+        {
+          "contest": "Governor and Lieutenant Governor",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "JB Pritzker ticket; Darren Bailey ticket; Collin Corbett ticket",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "JB Pritzker ticket 2,582,134; Darren Bailey ticket 1,520,909; Collin Corbett ticket 143,014 (1,061,225-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/governors/"
+        },
+        {
+          "contest": "Attorney General",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Kwame Raoul; Robert W. Fioretti",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Kwame Raoul 2,630,889; Robert W. Fioretti 1,589,803 (1,041,086-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Secretary of State",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Alexi Giannoulias; Diane M. Harris",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Alexi Giannoulias 2,762,154; Diane M. Harris 1,456,341 (1,305,813-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-1/",
+          "candidates": "Jonathan L. Jackson; Christian Maxwell",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Jonathan L. Jackson 176,852; Christian Maxwell 66,964 (109,888-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-2/",
+          "candidates": "Donna Miller; Michael Scott Noack",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Donna Miller 164,725; Michael Scott Noack 60,503 (104,222-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-3/",
+          "candidates": "Delia Ramirez; Angel Oakley",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Delia Ramirez 158,936; Angel Oakley 45,981 (112,955-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-4/",
+          "candidates": "Patty Garcia; Lupe Castillo; Chris Getty; Ed Hershey",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Patty Garcia 117,293; Lupe Castillo 25,940; Chris Getty 15,023; Ed Hershey 6,033 (91,353-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-5/",
+          "candidates": "Mike Quigley; Tommy Hanson",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Mike Quigley 216,875; Tommy Hanson 63,675 (153,200-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-6/",
+          "candidates": "Sean Casten; Niki Conforti",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Sean Casten 169,468; Niki Conforti 99,524 (69,944-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-7/",
+          "candidates": "La Shawn K. Ford; Chad Koppie",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "La Shawn K. Ford 187,874; Chad Koppie 22,380 (165,494-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-8/",
+          "candidates": "Melissa L. Bean; Jennifer Davis",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Melissa L. Bean 140,071; Jennifer Davis 77,335 (62,736-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 9",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-9/",
+          "candidates": "Daniel Biss; John Elleson",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Daniel Biss 204,450; John Elleson 61,256 (143,194-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 10",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-10/",
+          "candidates": "Brad Schneider; Carl Lambrecht",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Brad Schneider 171,351; Carl Lambrecht 71,862 (99,489-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 11",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-11/",
+          "candidates": "Bill Foster; Jeff Walter",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Bill Foster 174,344; Jeff Walter 96,060 (78,284-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 12",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-12/",
+          "candidates": "Mike Bost; Julie Fortier",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Mike Bost 196,853; Julie Fortier 86,983 (109,870-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 13",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-13/",
+          "candidates": "Nikki Budzinski; Jeff Wilson",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Nikki Budzinski 160,590; Jeff Wilson 94,515 (66,075-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 14",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-14/",
+          "candidates": "Lauren Underwood; James T. “Jim” Marter",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Lauren Underwood 157,420; James T. “Jim” Marter 92,930 (64,490-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 15",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-15/",
+          "candidates": "Mary E. Miller; Jennifer Todd",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Mary E. Miller 194,761; Jennifer Todd 97,229 (97,532-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 16",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-16/",
+          "candidates": "Darin LaHood; Paul Nolley",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Darin LaHood 174,175; Paul Nolley 122,842 (51,333-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Illinois District 17",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/il-17/",
+          "candidates": "Eric Sorensen; Dillan S. Vancil",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "Eric Sorensen 143,279; Dillan S. Vancil 94,485 (48,794-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.elections.il.gov/NewDocDisplay.aspx?%2fM0cs48zOKUVo8NHFkkNhVwyxu6isYxmIQBUuKl3cnXZ14OCwk8xSlTDqHmM4r1%2fs4vCJdp%2fBAULh0fhhOvNcSt47rI6tS516aophYfHZssuBq504fjCaH7Qo8AZ6QIwzjQceGe5KYMMX0WuNjg3p0o%2bkr%2bzbtYS",
+          "title": "State Board of Elections certifies results of Nov. 3 election",
+          "publisher": "Illinois State Board of Elections",
+          "version": "December 4, 2026 release",
+          "sha256": null,
+          "checked_at": "2026-12-05T09:09:22Z"
+        },
+        {
+          "url": "https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx?ID=sejIrI%2bQmww%3d&OfficeType=LpWf6lpbWOfBN3kEuxRi3A%3d%3d",
+          "title": "Official 2026 general-election federal and statewide vote totals",
+          "publisher": "Illinois State Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-05T09:09:22Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-12-04",
+        "effective": null,
+        "certified": "2026-12-04",
+        "printed": null,
+        "first_observed": "2026-12-04",
+        "last_checked": "2026-12-05T09:09:22Z"
+      },
+      "caveats": [
+        "The release confirms the certification date. The contest-by-contest figures come from the board’s official vote totals. The entries show the listed named candidates."
+      ]
+    },
+    {
+      "id": "DC-2026-12-02-general-election-certification",
+      "state": "DC",
+      "kind": "certification",
+      "status": "Certified results published by the District of Columbia Board of Elections",
+      "authority": "District of Columbia Board of Elections",
+      "summary": "The board posted certified results for the November 3 general election and published final round-by-round reports for ranked-choice contests on December 2. The delegate and mayor contests ended in round one. The at-large council contest ended in round four.",
+      "contests": [
+        {
+          "contest": "Delegate to the U.S. House of Representatives",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Robert White; Denise Rosado; Kymone Freeman",
+          "scope_kind": "full_contest",
+          "scope": "Full District of Columbia contest",
+          "before": null,
+          "after": "Robert White 202,388; Denise Rosado 14,715; Kymone Freeman 13,657 (187,673-vote margin)",
+          "change": "Elected in the first and final round. A verified earlier tally is unavailable.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "Mayor",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Janeese Lewis George; Rhonda Hamilton; Robert L. Gross",
+          "scope_kind": "full_contest",
+          "scope": "Full District of Columbia contest",
+          "before": null,
+          "after": "Janeese Lewis George 193,919; Rhonda Hamilton 23,187; Robert L. Gross 8,089 (170,732-vote margin)",
+          "change": "Elected in the first and final round. A verified earlier tally is unavailable.",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Attorney General",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Brian L. Schwalb; Manuel Rivera",
+          "scope_kind": "full_contest",
+          "scope": "Full District of Columbia contest",
+          "before": null,
+          "after": "Brian L. Schwalb 211,417; Manuel Rivera 15,823 (195,594-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable.",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "District of Columbia Council, Chair",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Phil Mendelson; Abi-Ananiah Prudent",
+          "scope_kind": "full_contest",
+          "scope": "Full District of Columbia contest",
+          "before": null,
+          "after": "Phil Mendelson 207,857; Abi-Ananiah Prudent 13,437 (194,420-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable."
+        },
+        {
+          "contest": "District of Columbia Council, At-Large",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Oye Owolewa; Elissa Silverman",
+          "scope_kind": "full_contest",
+          "scope": "Full District of Columbia contest",
+          "before": null,
+          "after": "Oye Owolewa 167,326; Elissa Silverman 54,791",
+          "change": "Both candidates were elected in the fourth and final ranked-choice round. A verified earlier tally is unavailable."
+        },
+        {
+          "contest": "District of Columbia Council, Ward 1",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Aparna Raj",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Aparna Raj elected in round one.",
+          "change": "Elected in the first and final round. A verified earlier tally is unavailable."
+        },
+        {
+          "contest": "District of Columbia Council, Ward 3",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Matthew Frumin",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Matthew Frumin 27,773",
+          "change": "Certified results published. A verified earlier tally is unavailable."
+        },
+        {
+          "contest": "District of Columbia Council, Ward 5",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Zachary Parker",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Zachary Parker elected in round one.",
+          "change": "Elected in the first and final round. A verified earlier tally is unavailable."
+        },
+        {
+          "contest": "District of Columbia Council, Ward 6",
+          "coverage": "Covered general-election contest",
+          "race_path": null,
+          "candidates": "Charles Allen; Jorge Rice",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Charles Allen 30,972; Jorge Rice 3,473 (27,499-vote margin)",
+          "change": "Certified results published. A verified earlier tally is unavailable."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://electionresults.dcboe.org/election_results/2026-General-Election",
+          "title": "2026 general election certified results",
+          "publisher": "District of Columbia Board of Elections",
+          "version": "Portal updated December 2, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-05T09:09:22Z"
+        },
+        {
+          "url": "https://electionresults.dcboe.org/download/RCV/f2e913f2-ba32-4b50-a466-7ecd54b095f4.csv",
+          "title": "Certified delegate ranked-choice report",
+          "publisher": "District of Columbia Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-05T09:09:22Z"
+        },
+        {
+          "url": "https://electionresults.dcboe.org/download/RCV/d5123ceb-9395-49ba-81f2-17785fc06571.csv",
+          "title": "Certified mayor ranked-choice report",
+          "publisher": "District of Columbia Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-05T09:09:22Z"
+        },
+        {
+          "url": "https://electionresults.dcboe.org/download/RCV/f2b4f219-106a-49be-9793-0eb1f1d5a216.csv",
+          "title": "Certified at-large council ranked-choice report",
+          "publisher": "District of Columbia Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-05T09:09:22Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-12-02",
+        "effective": null,
+        "certified": null,
+        "printed": null,
+        "first_observed": "2026-12-02",
+        "last_checked": "2026-12-05T09:09:22Z"
+      },
+      "certification_date_unstated": true,
+      "caveats": [
+        "The official portal labels the results certified and dates the final ranked-choice reports December 2. The portal does not show a separate signed certification date.",
+        "Ranked-choice figures shown are from the deciding round. The portal provides separate detailed reports for the ranked-choice contests."
+      ]
+    },
+    {
+      "id": "NC-2026-11-24-state-canvass-certification",
+      "state": "NC",
+      "kind": "certification",
+      "status": "Certified for the listed contests on November 24",
+      "authority": "North Carolina State Board of Elections",
+      "group_title": "North Carolina · November 24 state canvass",
+      "summary": "The State Board unanimously canvassed and authenticated the November 3 election results for contests within its jurisdiction, except North Carolina House District 62 and District Attorney District 21, which were under recount.",
+      "contests": [
+        {
+          "contest": "U.S. Senate",
+          "coverage": "U.S. Senate race coverage",
+          "race_path": null,
+          "candidates": "Roy Cooper (D) and Michael Whatley (R) and Shannon W. Bray (Libertarian) and Michael Dublin (Green)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Roy Cooper (D) 2,480,649 · Michael Whatley (R) 1,648,867 · Shannon W. Bray (Libertarian) 56,085 · Michael Dublin (Green) 36,713",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/senate/"
+        },
+        {
+          "contest": "U.S. House, North Carolina District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nc-1/",
+          "candidates": "Don Davis (D) and Laurie Buckhout (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Don Davis (D) 157,485 · Laurie Buckhout (R) 146,685",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, North Carolina District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nc-2/",
+          "candidates": "Deborah K. Ross (D) and Eugene F. Douglass (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Deborah K. Ross (D) 246,446 · Eugene F. Douglass (R) 76,976",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, North Carolina District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nc-3/",
+          "candidates": "Raymond Smith (D) and Greg Murphy (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Raymond Smith (D) 118,434 · Greg Murphy (R) 118,176",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, North Carolina District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nc-4/",
+          "candidates": "Valerie P. Foushee (D) and Mahesh (Max) Ganorkar (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Valerie P. Foushee (D) 284,548 · Mahesh (Max) Ganorkar (R) 68,019",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, North Carolina District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nc-5/",
+          "candidates": "Chuck Hubbard (D) and Virginia Foxx (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Chuck Hubbard (D) 139,769 · Virginia Foxx (R) 139,439",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, North Carolina District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nc-6/",
+          "candidates": "Cyril Jefferson (D) and Addison McDowell (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Cyril Jefferson (D) 140,707 · Addison McDowell (R) 134,103",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, North Carolina District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nc-7/",
+          "candidates": "David Rouzer (R) and Kimberly Hardy (D)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "David Rouzer (R) 160,701 · Kimberly Hardy (D) 158,391",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, North Carolina District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nc-8/",
+          "candidates": "Mark Harris (R) and Colby Watson (D)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Mark Harris (R) 147,687 · Colby Watson (D) 142,671",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, North Carolina District 9",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nc-9/",
+          "candidates": "Richard N. Ojeda II (D) and Richard Hudson (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Richard N. Ojeda II (D) 139,457 · Richard Hudson (R) 133,199",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, North Carolina District 10",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nc-10/",
+          "candidates": "Pat Harrigan (R) and Ashley Bell (D)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Pat Harrigan (R) 146,589 · Ashley Bell (D) 144,073",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, North Carolina District 11",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nc-11/",
+          "candidates": "Jamie Ager (D) and Jennifer Capps Balkcom (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Jamie Ager (D) 196,252 · Jennifer Capps Balkcom (R) 141,886",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, North Carolina District 12",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nc-12/",
+          "candidates": "Alma S. Adams (D) and Jack Codiga (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Alma S. Adams (D) 220,770 · Jack Codiga (R) 51,022",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, North Carolina District 13",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nc-13/",
+          "candidates": "Paul Barringer (D) and Brad Knott (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Paul Barringer (D) 160,860 · Brad Knott (R) 152,865",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, North Carolina District 14",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nc-14/",
+          "candidates": "Lakesha Womack (D) and Tim Moore (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Lakesha Womack (D) 147,920 · Tim Moore (R) 141,353",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "North Carolina Supreme Court, Seat 1",
+          "coverage": "Selected judicial contest",
+          "race_path": null,
+          "candidates": "Anita Earls (D) and Sarah Stevens (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Anita Earls (D) 2,469,449 · Sarah Stevens (R) 1,723,272",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/down-ballot/courts/"
+        },
+        {
+          "contest": "North Carolina Court of Appeals, Seat 1",
+          "coverage": "Selected judicial contest",
+          "race_path": null,
+          "candidates": "John S. Arrowood (D) and Michael C. Byrne (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "John S. Arrowood (D) 2,374,499 · Michael C. Byrne (R) 1,805,250",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/down-ballot/courts/"
+        },
+        {
+          "contest": "North Carolina Court of Appeals, Seat 2",
+          "coverage": "Selected judicial contest",
+          "race_path": null,
+          "candidates": "Tobias (Toby) Hampson (D) and George Cooper Bell (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Tobias (Toby) Hampson (D) 2,372,772 · George Cooper Bell (R) 1,802,862",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/down-ballot/courts/"
+        },
+        {
+          "contest": "North Carolina Court of Appeals, Seat 3",
+          "coverage": "Selected judicial contest",
+          "race_path": null,
+          "candidates": "Christine Marie Walczyk (D) and Craig Collins (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Christine Marie Walczyk (D) 2,384,774 · Craig Collins (R) 1,787,251",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/down-ballot/courts/"
+        },
+        {
+          "contest": "North Carolina Senate",
+          "coverage": "Covered at chamber level",
+          "race_path": null,
+          "candidates": "See the election authority’s district-by-district results",
+          "scope_kind": "full_contest",
+          "scope": "Covered chamber, certified contests listed in the authority’s general-election record",
+          "before": null,
+          "after": null,
+          "change": "The authority lists the certified district results in the linked record.",
+          "coverage_path": "/down-ballot/legislatures/"
+        },
+        {
+          "contest": "North Carolina House",
+          "coverage": "Covered at chamber level",
+          "race_path": null,
+          "candidates": "See the election authority’s district-by-district results",
+          "scope_kind": "full_contest",
+          "scope": "Covered chamber, certified contests listed in the authority’s general-election record",
+          "before": null,
+          "after": null,
+          "change": "The board certified the chamber’s other contests within its jurisdiction. House District 62 was excluded and has a separate record below.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ncsbe.gov/news/press-releases/2026/11/24/state-board-unanimously-certifies-midterm-elections",
+          "title": "State Board’s November 24 certification release",
+          "publisher": "North Carolina State Board of Elections",
+          "version": "November 24, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-11T01:01:00Z"
+        },
+        {
+          "url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf",
+          "title": "November 24 certified canvass by contest",
+          "publisher": "North Carolina State Board of Elections",
+          "version": "November 24 abstract",
+          "sha256": "f90c39a1f0f966403baaa7382373946cc95c8d088bac102ea65a6c386c77c939",
+          "checked_at": "2026-12-11T01:01:00Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-11-24",
+        "effective": null,
+        "certified": "2026-11-24",
+        "printed": null,
+        "first_observed": "2026-12-10",
+        "last_checked": "2026-12-11T01:01:00Z"
+      },
+      "caveats": [
+        "Where only the leading candidates are shown, the linked abstract has the full official returns. The release does not give earlier totals for comparison.",
+        "The November 24 result for U.S. House District 5 shows 139,769 for Hubbard and 139,439 for Foxx, a 330-vote difference."
+      ]
+    },
+    {
+      "id": "NC-2026-12-10-house-62-recount",
+      "state": "NC",
+      "kind": "completed_recount",
+      "status": "Completed recount reported by Guilford County. Unofficial at state level before the supplemental canvass",
+      "authority": "Guilford County Board of Elections",
+      "summary": "The State Board excluded District 62 from its November 24 certification while the recount was pending. Guilford County later updated its November 13 county-certified report with the recount totals. The state’s December 4 authentication is recorded separately.",
+      "contests": [
+        {
+          "contest": "North Carolina House District 62",
+          "coverage": "Covered at chamber level",
+          "race_path": null,
+          "candidates": "Shelly Headen (D) and John M. Blust (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full district tally from the Guilford report and state supplemental abstract",
+          "before": null,
+          "after": "Shelly Headen (D) 21,426 · John M. Blust (R) 21,157",
+          "change": "The post-recount totals differ by 269 votes. The authorities’ cited recount records omit the prior tally.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.guilfordcountync.gov/government/board-elections/elections-and-results",
+          "title": "Guilford County’s notice identifying the recount update",
+          "publisher": "Guilford County Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-11T01:01:00Z"
+        },
+        {
+          "url": "https://www.guilfordcountync.gov/november-2026-general-results/open",
+          "title": "Guilford County general election report, District 62 on page 13",
+          "publisher": "Guilford County Board of Elections",
+          "version": "Header dated November 13. The county says it was later updated with recount results.",
+          "sha256": "63fc3d35508639cedd6238275d6d1bf31a3a07efac7cab8cf69da3f20fd925fc",
+          "checked_at": "2026-12-11T01:01:00Z"
+        },
+        {
+          "url": "https://www.ncsbe.gov/news/press-releases/2026/11/24/state-board-unanimously-certifies-midterm-elections",
+          "title": "State Board’s November 24 certification and District 62 exception",
+          "publisher": "North Carolina State Board of Elections",
+          "version": "November 24, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-11T01:01:00Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": null,
+        "printed": "County report header: November 13, 2026, 12:07:56",
+        "first_observed": "2026-12-11T00:28:00Z",
+        "last_checked": "2026-12-11T01:01:00Z"
+      },
+      "caveats": [
+        "Publication and completion dates are not stated for the county recount update.",
+        "The November 13 certification date applies to the original county canvass. The county’s update does not give a separate certification date for the recount totals."
+      ]
+    },
+    {
+      "id": "OR-2026-12-10-state-general-election-certification",
+      "state": "OR",
+      "kind": "certification",
+      "status": "Certified by Secretary of State Tobias Read on December 10",
+      "authority": "Oregon Secretary of State",
+      "group_title": "Oregon · December 10 state certification",
+      "summary": "The secretary certified Oregon’s November 3 general election. The official abstract gives certified totals for the U.S. Senate, governor, all six U.S. House districts and the state legislative contests listed in the document.",
+      "contests": [
+        {
+          "contest": "U.S. Senate",
+          "coverage": "U.S. Senate race coverage",
+          "race_path": null,
+          "candidates": "Jeff Merkley (D) and David Brock Smith (R) and Chris Henry (P) and Gary Lyndon Dye (L)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Jeff Merkley (D) 1,151,954 · David Brock Smith (R) 762,718 · Chris Henry (P) 44,946 · Gary Lyndon Dye (L) 20,351",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/senate/"
+        },
+        {
+          "contest": "Governor",
+          "coverage": "Governor race coverage",
+          "race_path": null,
+          "candidates": "Tina Kotek (D) and Christine Drazan (R) and Brett Smith (Pacific Green)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Tina Kotek (D) 1,062,797 · Christine Drazan (R) 869,594 · Brett Smith (Pacific Green) 58,308",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/governors/"
+        },
+        {
+          "contest": "U.S. House, Oregon District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/or-1/",
+          "candidates": "Suzanne Bonamici (D) and Barbara J Kahl (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Suzanne Bonamici (D) 233,995 · Barbara J Kahl (R) 93,501",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Oregon District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/or-2/",
+          "candidates": "Cliff Bentz (R) and Chris Beck (D)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Cliff Bentz (R) 190,772 · Chris Beck (D) 119,649",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Oregon District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/or-3/",
+          "candidates": "Maxine E Dexter (D) and Loran Ayles (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Maxine E Dexter (D) 239,103 · Loran Ayles (R) 68,955",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Oregon District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/or-4/",
+          "candidates": "Val Hoyle (D) and Monique DeSpain (R) and Justin Filip (PG)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Val Hoyle (D) 184,489 · Monique DeSpain (R) 147,069 · Justin Filip (PG) 12,086",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Oregon District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/or-5/",
+          "candidates": "Janelle S Bynum (D) and Patti Adair (R) and Andrea Townsend (PG)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Janelle S Bynum (D) 197,053 · Patti Adair (R) 159,953 · Andrea Townsend (PG) 8,174",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Oregon District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/or-6/",
+          "candidates": "Andrea Salinas (D) and David Russ (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Andrea Salinas (D) 180,376 · David Russ (R) 127,884",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "Oregon State Senate",
+          "coverage": "State results page ballot coverage",
+          "race_path": null,
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "General-election districts reported in the state abstract",
+          "before": null,
+          "after": null,
+          "change": "The certified district-by-district figures appear in the State Senator section of the abstract."
+        },
+        {
+          "contest": "Oregon House of Representatives",
+          "coverage": "State results page ballot coverage",
+          "race_path": null,
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "General-election districts reported in the state abstract",
+          "before": null,
+          "after": null,
+          "change": "The certified district-by-district figures appear in the State Representative section of the abstract."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://apps.oregon.gov/oregon-newsroom/OR/SOS/Posts/Post/secretary-read-certifies-2026-general-election-verifying-record-turnout",
+          "title": "Oregon Secretary of State’s December 10 certification release",
+          "publisher": "Oregon Secretary of State",
+          "version": "December 10, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-11T01:01:00Z"
+        },
+        {
+          "url": "https://sos.oregon.gov/elections/Documents/statistics/2026-November-General-Election-Official-Results.pdf",
+          "title": "Certified November 3 general election abstract of votes",
+          "publisher": "Oregon Secretary of State",
+          "version": "Linked in the December 10 release",
+          "sha256": "8655d3a753080b0d9ca9816321191136153116f1a4157ad49d31107f92a7cf3e",
+          "checked_at": "2026-12-11T01:01:00Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-12-10",
+        "effective": null,
+        "certified": "2026-12-10",
+        "printed": null,
+        "first_observed": "2026-12-10T20:25:00Z",
+        "last_checked": "2026-12-11T01:01:00Z"
+      },
+      "caveats": [
+        "The linked certified abstract is the source for the figures here. An earlier comparable tally is unavailable."
+      ]
+    },
+    {
+      "id": "NY-2026-12-09-state-general-election-certification",
+      "state": "NY",
+      "kind": "certification",
+      "status": "Certified in the State Board’s December 9 general election workbook",
+      "authority": "New York State Board of Elections",
+      "group_title": "New York · December 9 state certification",
+      "summary": "The New York State Board of Elections links its certified November 3 results workbook. The figures here use the workbook’s candidate totals across ballot lines for the tracked races.",
+      "contests": [
+        {
+          "contest": "Governor and Lieutenant Governor",
+          "coverage": "Governor race coverage",
+          "race_path": null,
+          "candidates": "Kathy C. Hochul and Adrienne E. Adams and Bruce A. Blakeman and Todd Hood",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Kathy C. Hochul and Adrienne E. Adams 3,795,641 · Bruce A. Blakeman and Todd Hood 2,499,721",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/governors/"
+        },
+        {
+          "contest": "Attorney General",
+          "coverage": "Selected statewide executive race",
+          "race_path": null,
+          "candidates": "Letitia A. James and Saritha Komatireddy",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Letitia A. James 3,774,469 · Saritha Komatireddy 2,451,589",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "U.S. House, New York District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-1/",
+          "candidates": "Nicholas J. Lalota (REP) and Christopher J. Gallant (DEM)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Nicholas J. Lalota (REP) 155,973 · Christopher J. Gallant (DEM) 151,945",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-2/",
+          "candidates": "Andrew R. Garbarino (REP) and Patrick Halpin (DEM)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Andrew R. Garbarino (REP) 130,371 · Patrick Halpin (DEM) 124,382",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-3/",
+          "candidates": "Thomas R. Suozzi (DEM) and Michael J. LiPetri Jr (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Thomas R. Suozzi (DEM) 153,868 · Michael J. LiPetri Jr (REP) 124,539",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-4/",
+          "candidates": "Laura A. Gillen (DEM) and Jeanine C. Driscoll (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Laura A. Gillen (DEM) 165,388 · Jeanine C. Driscoll (REP) 126,776",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-5/",
+          "candidates": "Gregory W. Meeks (DEM) and George Marsh (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Gregory W. Meeks (DEM) 135,446 · George Marsh (REP) 32,117",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-6/",
+          "candidates": "Grace Meng (DEM) and Joseph Chou (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Grace Meng (DEM) 98,200 · Joseph Chou (REP) 43,219",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-7/",
+          "candidates": "Claire Valdez (DEM) and Melvin Rivera (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Claire Valdez (DEM) 151,437 · Melvin Rivera (REP) 26,452",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-8/",
+          "candidates": "Hakeem S. Jeffries (DEM) and Lewis Mizrahi (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Hakeem S. Jeffries (DEM) 135,688 · Lewis Mizrahi (REP) 34,034",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 9",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-9/",
+          "candidates": "Yvette D. Clarke (DEM) and Joel Azumah (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Yvette D. Clarke (DEM) 154,498 · Joel Azumah (REP) 31,935",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 10",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-10/",
+          "candidates": "Brad Lander (DEM) and Jennifer E. Moore (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Brad Lander (DEM) 180,857 · Jennifer E. Moore (REP) 33,969",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 11",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-11/",
+          "candidates": "Nicole Malliotakis (REP) and Mike DeCillis (DEM)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Nicole Malliotakis (REP) 104,400 · Mike DeCillis (DEM) 83,201",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 12",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-12/",
+          "candidates": "Micah C. Lasher (DEM) and Caroline Shinkle (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Micah C. Lasher (DEM) 209,715 · Caroline Shinkle (REP) 54,495",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 13",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-13/",
+          "candidates": "Darializa Avila Chevalier (DEM) and Jomo M. Williams (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Darializa Avila Chevalier (DEM) 148,428 · Jomo M. Williams (REP) 19,181",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 14",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-14/",
+          "candidates": "Alexandria Ocasio-Cortez (DEM) and Diamant Hysenaj (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Alexandria Ocasio-Cortez (DEM) 112,318 · Diamant Hysenaj (REP) 30,582",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 15",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-15/",
+          "candidates": "Ritchie Torres (DEM) and Stylo Sapaskis (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Ritchie Torres (DEM) 98,462 · Stylo Sapaskis (REP) 13,580",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 16",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-16/",
+          "candidates": "George S. Latimer (DEM) and Joseph J. Cinquemani (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "George S. Latimer (DEM) 176,568 · Joseph J. Cinquemani (REP) 55,591",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 17",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-17/",
+          "candidates": "Cait Conley (DEM) and Mike Lawler (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Cait Conley (DEM) 168,457 · Mike Lawler (REP) 148,867",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 18",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-18/",
+          "candidates": "Pat Ryan (DEM) and Jackie Mary Auringer (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Pat Ryan (DEM) 174,407 · Jackie Mary Auringer (REP) 101,151",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 19",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-19/",
+          "candidates": "Josh Riley (DEM) and Peter K. Oberacker (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Josh Riley (DEM) 174,668 · Peter K. Oberacker (REP) 126,868",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 20",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-20/",
+          "candidates": "Paul D. Tonko (DEM) and Ralph F. Ambrosio (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Paul D. Tonko (DEM) 187,093 · Ralph F. Ambrosio (REP) 105,667",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 21",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-21/",
+          "candidates": "Anthony Constantino (REP) and Blake Gendebien (DEM)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Anthony Constantino (REP) 142,858 · Blake Gendebien (DEM) 139,002",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 22",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-22/",
+          "candidates": "John W. Mannion (DEM) and Kailee Buller (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "John W. Mannion (DEM) 164,860 · Kailee Buller (REP) 115,884",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 23",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-23/",
+          "candidates": "Nicholas A. Langworthy (REP) and Aaron Gies (DEM)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Nicholas A. Langworthy (REP) 184,841 · Aaron Gies (DEM) 122,796",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 24",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-24/",
+          "candidates": "Claudia Tenney (REP) and Alissa J. Ellman (DEM)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Claudia Tenney (REP) 175,467 · Alissa J. Ellman (DEM) 116,220",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 25",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-25/",
+          "candidates": "Joseph D. Morelle (DEM) and Virginia E. McIntyre (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Joseph D. Morelle (DEM) 182,673 · Virginia E. McIntyre (REP) 105,508",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New York District 26",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ny-26/",
+          "candidates": "Timothy M. Kennedy (DEM) and Dennis E. Hannon (REP)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Timothy M. Kennedy (DEM) 168,398 · Dennis E. Hannon (REP) 85,766",
+          "change": "Certified returns published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://elections.ny.gov/system/files/documents/2026/12/2026%20GE%20Accessible%20Results%20CERTIFIED%2012092026.xlsx",
+          "title": "Certified November 3 general election results workbook",
+          "publisher": "New York State Board of Elections",
+          "version": "Certified December 9 version",
+          "sha256": "b8a1dbed1fd9f60e3bc346fdee4963a0bf65f51417e4486a2143268e725b9963",
+          "checked_at": "2026-12-11T01:01:00Z"
+        },
+        {
+          "url": "https://elections.ny.gov/election-results",
+          "title": "State Board election results directory",
+          "publisher": "New York State Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-11T01:01:00Z"
+        },
+        {
+          "url": "https://elections.ny.gov/event/december-9-2026-commissioners-meeting",
+          "title": "December 9 State Board meeting record and webcast",
+          "publisher": "New York State Board of Elections",
+          "version": "December 9 meeting",
+          "sha256": null,
+          "checked_at": "2026-12-11T01:01:00Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": "2026-12-09",
+        "printed": null,
+        "first_observed": "2026-12-10",
+        "last_checked": "2026-12-11T01:01:00Z"
+      },
+      "caveats": [
+        "The results directory does not state a separate publication date. The workbook version identifies the December 9 certification.",
+        "House entries show the leading candidates’ totals. The workbook contains the full breakdown and does not provide prior tallies for comparison."
+      ]
+    },
+    {
+      "id": "PA-2026-12-08-state-general-election-certification",
+      "state": "PA",
+      "kind": "certification",
+      "status": "Certified by Secretary of the Commonwealth Al Schmidt on December 8",
+      "authority": "Pennsylvania Secretary of the Commonwealth Al Schmidt",
+      "group_title": "Pennsylvania · December 8 state certification",
+      "summary": "The Department of State announced that Secretary Al Schmidt signed the statewide certification for the November 3 general election after reviewing returns from all 67 counties and completing the required audits.",
+      "contests": [
+        {
+          "contest": "Governor and Lieutenant Governor",
+          "coverage": "Governor race coverage",
+          "race_path": null,
+          "candidates": "See the Department of State’s official contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The Department confirms certification of the governor and lieutenant governor race.",
+          "coverage_path": "/governors/"
+        },
+        {
+          "contest": "U.S. House, Pennsylvania District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/pa-1/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Pennsylvania District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/pa-2/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Pennsylvania District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/pa-3/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Pennsylvania District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/pa-4/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Pennsylvania District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/pa-5/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Pennsylvania District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/pa-6/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Pennsylvania District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/pa-7/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Pennsylvania District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/pa-8/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Pennsylvania District 9",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/pa-9/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Pennsylvania District 10",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/pa-10/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Pennsylvania District 11",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/pa-11/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Pennsylvania District 12",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/pa-12/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Pennsylvania District 13",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/pa-13/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Pennsylvania District 14",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/pa-14/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Pennsylvania District 15",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/pa-15/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Pennsylvania District 16",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/pa-16/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Pennsylvania District 17",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/pa-17/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "Pennsylvania Senate",
+          "coverage": "Covered at chamber level",
+          "race_path": null,
+          "candidates": "See the election authority’s district-by-district results",
+          "scope_kind": "full_contest",
+          "scope": "Covered chamber, certified contests listed in the authority’s general-election record",
+          "before": null,
+          "after": null,
+          "change": "The Department announced certification of the general-election returns.",
+          "coverage_path": "/down-ballot/legislatures/"
+        },
+        {
+          "contest": "Pennsylvania House",
+          "coverage": "Covered at chamber level",
+          "race_path": null,
+          "candidates": "See the election authority’s district-by-district results",
+          "scope_kind": "full_contest",
+          "scope": "Covered chamber, certified contests listed in the authority’s general-election record",
+          "before": null,
+          "after": null,
+          "change": "The Department announced certification of the general-election returns.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.pa.gov/agencies/dos/newsroom/secretary-certifies-2026-general-election-results-",
+          "title": "Department of State release confirming December 8 certification",
+          "publisher": "Pennsylvania Department of State",
+          "version": "December 8, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-11T01:01:00Z"
+        },
+        {
+          "url": "https://www.pa.gov/agencies/vote/elections/election-results",
+          "title": "Department of State election results directory",
+          "publisher": "Pennsylvania Department of State",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-11T01:01:00Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-12-08",
+        "effective": null,
+        "certified": "2026-12-08",
+        "printed": null,
+        "first_observed": "2026-12-10",
+        "last_checked": "2026-12-11T01:01:00Z"
+      },
+      "caveats": [
+        "The certification release does not show individual contest totals or prior tallies. See the Pennsylvania results portal for the official returns."
+      ]
+    },
+    {
+      "id": "MI-2026-11-23-state-general-election-certification",
+      "state": "MI",
+      "kind": "certification",
+      "status": "Certified by the Michigan Board of State Canvassers on November 23",
+      "authority": "Michigan Board of State Canvassers",
+      "group_title": "Michigan · November 23 state certification",
+      "summary": "The Michigan Department of State announced that the bipartisan board voted to certify the November 3 general election and signed the certificates on November 23.",
+      "contests": [
+        {
+          "contest": "U.S. Senate",
+          "coverage": "U.S. Senate race coverage",
+          "race_path": null,
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": null,
+          "coverage_path": "/senate/"
+        },
+        {
+          "contest": "Governor and Lieutenant Governor",
+          "coverage": "Governor race coverage",
+          "race_path": null,
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": null,
+          "coverage_path": "/governors/"
+        },
+        {
+          "contest": "Attorney General",
+          "coverage": "Selected statewide executive race",
+          "race_path": null,
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": null,
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "Secretary of State",
+          "coverage": "Selected statewide executive race",
+          "race_path": null,
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": null,
+          "coverage_path": "/down-ballot/executives/"
+        },
+        {
+          "contest": "U.S. House, Michigan District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mi-1/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Michigan District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mi-2/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Michigan District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mi-3/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Michigan District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mi-4/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Michigan District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mi-5/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Michigan District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mi-6/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Michigan District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mi-7/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Michigan District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mi-8/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Michigan District 9",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mi-9/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Michigan District 10",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mi-10/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Michigan District 11",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mi-11/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Michigan District 12",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mi-12/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Michigan District 13",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mi-13/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The authority confirms certification. Contest totals are available through its official results link.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "Michigan Senate",
+          "coverage": "Covered at chamber level",
+          "race_path": null,
+          "candidates": "See the election authority’s district-by-district results",
+          "scope_kind": "full_contest",
+          "scope": "Covered chamber, certified contests listed in the authority’s general-election record",
+          "before": null,
+          "after": null,
+          "change": "The Board certified the general-election returns.",
+          "coverage_path": "/down-ballot/legislatures/"
+        },
+        {
+          "contest": "Michigan House",
+          "coverage": "Covered at chamber level",
+          "race_path": null,
+          "candidates": "See the election authority’s district-by-district results",
+          "scope_kind": "full_contest",
+          "scope": "Covered chamber, certified contests listed in the authority’s general-election record",
+          "before": null,
+          "after": null,
+          "change": "The Board certified the general-election returns.",
+          "coverage_path": "/down-ballot/legislatures/"
+        },
+        {
+          "contest": "Michigan Supreme Court, two seats",
+          "coverage": "Selected judicial contest",
+          "race_path": null,
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The Board certified the general-election returns.",
+          "coverage_path": "/down-ballot/courts/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election",
+          "title": "Michigan Department of State release confirming the certification vote",
+          "publisher": "Michigan Department of State",
+          "version": "November 23, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-11T01:01:00Z"
+        },
+        {
+          "url": "https://www.michigan.gov/sos/elections/election-results-and-data",
+          "title": "Michigan election results and data directory",
+          "publisher": "Michigan Department of State",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-11T01:01:00Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-11-23",
+        "effective": null,
+        "certified": "2026-11-23",
+        "printed": null,
+        "first_observed": "2026-12-10",
+        "last_checked": "2026-12-11T01:01:00Z"
+      },
+      "caveats": [
+        "The certification release does not include contest totals or prior tallies. Open the Department’s results directory for detailed returns."
+      ]
+    },
+    {
+      "id": "VA-2026-12-07-state-general-election-certification",
+      "state": "VA",
+      "kind": "certification",
+      "status": "Certified by the Virginia State Board of Elections and published as official on December 7",
+      "authority": "Virginia State Board of Elections",
+      "group_title": "Virginia · December 7 state certification",
+      "summary": "Virginia’s Department of Elections lists the November 3 general election as official and its results portal published the official edition on December 7. The Board’s December 7 certification packet identifies the U.S. Senate, all 11 U.S. House districts and the statewide constitutional amendment on reproductive freedom.",
+      "contests": [
+        {
+          "contest": "U.S. Senate",
+          "coverage": "U.S. Senate race coverage",
+          "race_path": null,
+          "candidates": "Mark R. Warner is listed in the Board’s certification packet",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The Department published official results on December 7.",
+          "coverage_path": "/senate/"
+        },
+        {
+          "contest": "U.S. House, Virginia District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/va-1/",
+          "candidates": "Certified winner: Shannon L. Taylor",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The Department published official results on December 7.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Virginia District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/va-2/",
+          "candidates": "Certified winner: Elaine G. Luria",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The Department published official results on December 7.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Virginia District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/va-3/",
+          "candidates": "Certified winner: Robert C. “Bobby” Scott",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The Department published official results on December 7.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Virginia District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/va-4/",
+          "candidates": "Certified winner: Jennifer L. McClellan",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The Department published official results on December 7.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Virginia District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/va-5/",
+          "candidates": "Certified winner: John J. McGuire III",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The Department published official results on December 7.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Virginia District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/va-6/",
+          "candidates": "Certified winner: Ben L. Cline",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The Department published official results on December 7.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Virginia District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/va-7/",
+          "candidates": "Certified winner: Eugene S. Vindman",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The Department published official results on December 7.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Virginia District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/va-8/",
+          "candidates": "Certified winner: Donald S. Beyer, Jr.",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The Department published official results on December 7.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Virginia District 9",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/va-9/",
+          "candidates": "Certified winner: H. Morgan Griffith",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The Department published official results on December 7.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Virginia District 10",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/va-10/",
+          "candidates": "Certified winner: Suhas Subramanyam",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The Department published official results on December 7.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Virginia District 11",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/va-11/",
+          "candidates": "Certified winner: James R. Walkinshaw",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The Department published official results on December 7.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "Virginia Question 1, constitutional amendment on reproductive freedom",
+          "coverage": "Selected ballot measure",
+          "race_path": null,
+          "candidates": "Yes and No",
+          "scope_kind": "full_contest",
+          "scope": "Full statewide contest",
+          "before": null,
+          "after": "Passed, as listed in the State Board’s December 7 packet",
+          "change": "The Department published the November 3 results as official on December 7.",
+          "coverage_path": "/down-ballot/measures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.elections.virginia.gov/resultsreports/election-results/",
+          "title": "Virginia Department of Elections directory listing the election as official",
+          "publisher": "Virginia Department of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-11T01:01:00Z"
+        },
+        {
+          "url": "https://enr.elections.virginia.gov/results/public/api/elections/virginia/2026-November-General",
+          "title": "Official November 3 results portal publication record (JSON)",
+          "publisher": "Virginia Department of Elections",
+          "version": "December 7 official publication",
+          "sha256": null,
+          "checked_at": "2026-12-11T01:01:00Z"
+        },
+        {
+          "url": "https://townhall.virginia.gov/l/GetFile.cfm?File=meeting%5C151%5C44023%5CAgenda_ELECT_44023_v4.pdf#page=27",
+          "title": "December 7 State Board certification memorandum and contest list",
+          "publisher": "Virginia State Board of Elections",
+          "version": "December 7 meeting packet",
+          "sha256": null,
+          "checked_at": "2026-12-11T01:01:00Z"
+        },
+        {
+          "url": "https://townhall.virginia.gov/l/GetFile.cfm?File=meeting%5C151%5C44023%5CAgenda_ELECT_44023_v4.pdf#page=29",
+          "title": "State Board certification packet, statewide constitutional amendment results",
+          "publisher": "Virginia State Board of Elections",
+          "version": "December 7 meeting packet, page 29",
+          "sha256": null,
+          "checked_at": "2026-12-11T01:07:00Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-12-07T18:16:05Z",
+        "effective": null,
+        "certified": "2026-12-07",
+        "printed": null,
+        "first_observed": "2026-12-10",
+        "last_checked": "2026-12-11T01:07:00Z"
+      },
+      "caveats": [
+        "The linked Department portal is the source for complete results. Prior figures are unavailable for comparison in these records."
+      ]
+    },
+    {
+      "id": "NC-2026-12-04-house-62-supplemental-canvass",
+      "state": "NC",
+      "kind": "official_canvass",
+      "status": "District totals authenticated by the State Board in the December 4 supplemental canvass",
+      "authority": "North Carolina State Board of Elections",
+      "summary": "At its December 4 meeting, the State Board adopted a motion to authenticate the count for North Carolina House District 62. Board staff identified Guilford County as the contest’s canvassing jurisdiction. The supplemental abstract confirms the same totals as the county’s recount update.",
+      "contests": [
+        {
+          "contest": "North Carolina House District 62",
+          "coverage": "North Carolina House, covered at chamber level",
+          "race_path": null,
+          "candidates": "Shelly Headen (D) and John M. Blust (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full district tally",
+          "before": "Guilford recount: Shelly Headen 21,426 · John M. Blust 21,157",
+          "after": "Authenticated count: Shelly Headen 21,426 · John M. Blust 21,157",
+          "change": "The totals match. The difference is 269 votes.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-12-04/Supplemental%20Canvass/Suppl_State_Composite_Abstract_Report-Contest-NCH62_DA21.pdf",
+          "title": "December 4 supplemental canvass abstract for House District 62",
+          "publisher": "North Carolina State Board of Elections",
+          "version": "December 4, 2026",
+          "sha256": "f985cfeb06f5c3c41b65f3bd8e924f46f4816ebd25edb0d4602c93c14c407da6",
+          "checked_at": "2026-12-11T01:05:00Z"
+        },
+        {
+          "url": "https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-12-04/State%20Board%20of%20Elections%20Meeting%20December%204,%202026.mp4#t=127",
+          "title": "December 4 State Board meeting recording. Supplemental canvass begins at 2:07",
+          "publisher": "North Carolina State Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-11T01:05:00Z"
+        },
+        {
+          "url": "https://www.ncsbe.gov/news/press-releases/2026/12/01/state-board-meeting-dec-4-2026",
+          "title": "State Board notice linking the December 4 meeting records",
+          "publisher": "North Carolina State Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-11T01:05:00Z"
+        },
+        {
+          "url": "https://www.guilfordcountync.gov/government/board-elections/elections-and-results",
+          "title": "Guilford County notice identifying the recount result",
+          "publisher": "Guilford County Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-11T01:05:00Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": "2026-12-04",
+        "certified": null,
+        "printed": "State abstract dated December 4, 2026",
+        "first_observed": "2026-12-10",
+        "last_checked": "2026-12-11T01:05:00Z"
+      },
+      "caveats": [
+        "The recording shows the Board authenticating the full District 62 tally. The cited records do not establish a separate certification date for the post-recount result.",
+        "The Board’s action also covered District Attorney District 21, a contest outside this site’s selected coverage."
+      ]
+    },
+    {
+      "id": "MN-2026-12-08-district-1-and-senate-4-recount-certification",
+      "state": "MN",
+      "kind": "certification",
+      "status": "Post-recount results certified by the State Canvassing Board on December 8",
+      "authority": "Minnesota State Canvassing Board",
+      "summary": "The Secretary of State’s official document register lists one December 8 certificate covering the Congressional District 1 and State Senate District 4 recounts. The Secretary’s regular general election tables show the same candidate totals as the completed recount reports.",
+      "contests": [
+        {
+          "contest": "U.S. House, Minnesota District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/mn-1/",
+          "candidates": "Jake Johnson (DFL) and Brad Finstad (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": "Completed unofficial recount: Jake Johnson 163,154 · Brad Finstad 162,837",
+          "after": "Jake Johnson 163,154 · Brad Finstad 162,837",
+          "change": "The board certified the post-recount result. The candidate totals match the earlier recount display, a 317-vote difference.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "Minnesota Senate District 4",
+          "coverage": "Minnesota Senate, covered at chamber level",
+          "race_path": null,
+          "candidates": "Austin Peterson (R) and Rob Kupec (DFL)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": "Completed unofficial recount: Austin Peterson 18,143 · Rob Kupec 18,138",
+          "after": "Austin Peterson 18,143 · Rob Kupec 18,138",
+          "change": "The board certified the post-recount result. The candidate totals match the earlier recount display, a five-vote difference.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://officialdocuments.sos.mn.gov/Document/Details/161176",
+          "title": "December 8 State Canvassing Board recount certificate, document 20263930",
+          "publisher": "Minnesota Secretary of State",
+          "version": "The register lists a December 10 status change",
+          "sha256": null,
+          "checked_at": "2026-12-11T01:05:00Z"
+        },
+        {
+          "url": "https://electionresults.sos.mn.gov/Results/Index?ersElectionId=201&scenario=USRepresentative",
+          "title": "Official general election results: U.S. House District 1",
+          "publisher": "Minnesota Secretary of State",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-11T01:05:00Z"
+        },
+        {
+          "url": "https://electionresults.sos.mn.gov/Results/Index?ersElectionId=201&scenario=StateSenate",
+          "title": "Official general election results: State Senate District 4",
+          "publisher": "Minnesota Secretary of State",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-11T01:05:00Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": "2026-12-08",
+        "printed": null,
+        "first_observed": "2026-12-10",
+        "last_checked": "2026-12-11T01:05:00Z"
+      },
+      "caveats": [
+        "The register gives a December 8 document date and a December 10 status change. It does not state a separate publication date. It provides the certificate listing and identifies the signer. The figures here come from the Secretary of State’s public tables."
+      ]
+    },
+    {
+      "id": "KY-2026-12-10-state-general-election-certification-record",
+      "state": "KY",
+      "kind": "certification",
+      "certification_date_unstated": true,
+      "group_title": "Kentucky · certified general election returns",
+      "status": "Kentucky’s State Board of Elections publishes the official certification of vote totals",
+      "authority": "Kentucky State Board of Elections",
+      "summary": "Kentucky’s 2026 results page links the official certification of vote totals, including the U.S. Senate and all six U.S. House districts.",
+      "contests": [
+        {
+          "contest": "U.S. Senate",
+          "coverage": "U.S. Senate race coverage",
+          "race_path": null,
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": null,
+          "coverage_path": "/senate/"
+        },
+        {
+          "contest": "U.S. House, Kentucky District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ky-1/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": null,
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Kentucky District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ky-2/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": null,
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Kentucky District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ky-3/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": null,
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Kentucky District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ky-4/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": null,
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Kentucky District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ky-5/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": null,
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Kentucky District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ky-6/",
+          "candidates": "See the election authority’s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": null,
+          "coverage_path": "/house/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://elect.ky.gov/results/2020-2029/Pages/2026.aspx",
+          "title": "Kentucky 2026 election results and official certification listing",
+          "publisher": "Kentucky State Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-11T01:05:00Z"
+        },
+        {
+          "url": "https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf",
+          "title": "Official certification of 2026 general election vote totals",
+          "publisher": "Kentucky Secretary of State",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-11T01:05:00Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": null,
+        "printed": null,
+        "first_observed": "2026-12-10",
+        "last_checked": "2026-12-11T01:05:00Z"
+      },
+      "caveats": [
+        "The Board’s results page does not state a separate publication or certification date. The report gives November 3 as the election date and links the official contest totals."
+      ]
+    },
+    {
+      "id": "OH-2026-12-02-ottawa-house-44-recount",
+      "state": "OH",
+      "kind": "completed_recount",
+      "status": "Completed Ottawa County recount with unofficial post-recount totals",
+      "authority": "Ottawa County Board of Elections",
+      "summary": "The Ottawa County Board of Elections published its recount report for the Ottawa portion of Ohio House District 44. The report prints December 2 and includes the machine’s completed ballot record.",
+      "contests": [
+        {
+          "contest": "Ohio House District 44",
+          "coverage": "Ohio House, covered at chamber level",
+          "race_path": null,
+          "candidates": "David J. Fournier (D), Edward L. Schimmel (R), and Lyndsey A. Stough",
+          "scope_kind": "local_unit",
+          "scope": "Ottawa County portion only. This is not a district total.",
+          "before": null,
+          "after": "Edward L. Schimmel 2,112 · David J. Fournier 1,479 · Lyndsey A. Stough 109",
+          "change": "The report does not give a pre-recount tally for the Ottawa portion.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://boe.ottawa.oh.gov/wp-content/uploads/2026/12/44th-District-Recount-results-for-Nov.-3-2026-election.pdf",
+          "title": "Ottawa County’s Ohio House District 44 recount report",
+          "publisher": "Ottawa County Board of Elections",
+          "version": "December 2 election summary and machine report",
+          "sha256": "4af08f4cc2b0ad566a5c4a0b8a7eb063a455414072d12f718e21e05cdca8a29f",
+          "checked_at": "2026-12-11T01:07:00Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": "2026-12-02",
+        "certified": null,
+        "printed": "December 2, 2026, 12:25 p.m. (election summary); 1:51:15 p.m. (machine report). Time zone is not stated.",
+        "first_observed": "2026-12-10",
+        "last_checked": "2026-12-11T01:07:00Z"
+      },
+      "caveats": [
+        "The county report does not state a separate posting date or certify the full district contest. It gives Ottawa County figures only."
+      ]
     }
   ]
 }

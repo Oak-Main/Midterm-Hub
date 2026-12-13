@@ -58,6 +58,9 @@ jobs:
           python -m pip install -r requirements.txt
           npm run build
 
+      - name: Check internal links and the sitemap
+        run: node scripts/check-links.mjs
+
       - name: Run frontend tests including export regressions
         env:
           REQUIRE_STATIC_EXPORT: "1"
