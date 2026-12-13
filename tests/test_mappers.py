@@ -160,7 +160,11 @@ class TestFetchElections:
         a = upsert(conn, make_record(jurisdiction_name="Alpha"), actor="t")
         b = upsert(conn, make_record(jurisdiction_name="Beta", state="NJ"), actor="t")
         c2 = upsert(
-            conn, make_record(jurisdiction_name="Gamma", state="AK", election_date="2026-11-03"),
+            conn,
+            make_record(
+                jurisdiction_name="Gamma", state="AK", election_date="2026-11-03",
+                notes="Historical election included to exercise export sorting.",
+            ),
             actor="t",
         )
         for r in (a, b, c2):
