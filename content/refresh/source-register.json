@@ -2340,5 +2340,14 @@
     "retrieved_on": "2026-11-15",
     "source_updated": null,
     "note": "Checked November 15. Lists December 1 as the 2026 General Runoff Election; it does not list registration, absentee or office details, which come from MS-CALENDAR-20261115."
+  },
+  {
+    "id": "MS-GENERAL-RUNOFF-NOTICE-20261130",
+    "url": "https://www.sos.ms.gov/news/election-day-reminders-2026-general-runoff-election",
+    "title": "Election Day Reminders for the 2026 General Runoff Election",
+    "publisher": "Mississippi Secretary of State",
+    "retrieved_on": "2026-11-30",
+    "source_updated": "2026-11-24",
+    "note": "Confirms participating December 1 runoffs, the My Election Day portal, poll hours, the last in-person absentee date, and mail postmark and receipt dates. The official election calendar gives the noon November 28 and 5 p.m. December 8 cutoffs in Central time."
   }
 ]
