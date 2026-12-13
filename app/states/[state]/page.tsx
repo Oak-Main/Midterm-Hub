@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { LA_DEC12_RESULTS } from '@/lib/la-dec12-results';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ElectionCard } from '@/components/election-card';
@@ -18,6 +19,15 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
   return <article className="mx-auto max-w-7xl px-5 py-14 lg:px-8"><BreadcrumbData name={guide.name} path={`/states/${state}/`} parent={{ name: 'States', path: '/states/' }} /><nav className="rule-label" aria-label="Breadcrumb"><Link href="/states/">States</Link> / {guide.state}</nav><h1 className="mt-5 font-serif text-5xl font-bold">{guide.name} voting guide</h1>{guide.state === 'LA' ? (
       <section className="mt-5 max-w-3xl" aria-labelledby="louisiana-december-heading">
         <h2 id="louisiana-december-heading" className="font-serif text-3xl font-bold">Saturday, December 12, 2026 election</h2>
+        <div className="mt-5 border-l-4 border-secondary bg-card p-5" id="louisiana-december-results">
+          <h3 className="font-serif text-2xl font-bold">U.S. House runoffs: unofficial results</h3>
+          <p className="mt-2 text-sm text-muted-foreground">As the <a className="editorial-link" href={LA_DEC12_RESULTS.source_url}>Louisiana Secretary of State</a> reports them: unofficial, not certified, with every precinct and every early and absentee report counted. Read <time dateTime={LA_DEC12_RESULTS.read_at}>{LA_DEC12_RESULTS.read_label}</time>. This site calls no races.</p>
+          {LA_DEC12_RESULTS.races.map(race => <table key={race.contest} className="mt-4 w-full max-w-xl text-left text-sm">
+            <caption className="text-left font-bold">{race.contest} · {race.precincts_reporting} of {race.precincts_expected} precincts</caption>
+            <thead><tr><th scope="col">Candidate</th><th scope="col" className="text-right">Votes</th><th scope="col" className="text-right">Share</th></tr></thead>
+            <tbody>{race.choices.map(choice => <tr key={choice.name}><td>{choice.name}</td><td className="text-right tabular-nums">{choice.votes.toLocaleString('en-US')}</td><td className="text-right tabular-nums">{Math.round(choice.votes / race.choices.reduce((sum, item) => sum + item.votes, 0) * 100)}%</td></tr>)}</tbody>
+          </table>)}
+        </div>
         <p className="mt-4 text-lg"><strong>Absentee ballot receipt deadline: Friday, December 11 at <time dateTime="2026-12-11T16:30:00-06:00">4:30 p.m. CT / 2:30 p.m. PT</time>.</strong> For most absentee voters, the parish registrar must receive the completed ballot by that time. Military, overseas and hospitalized voters have separate receipt deadlines.</p>
         <p className="mt-4">Voting is limited to precincts with a contest. Polls in those precincts are open from 7 a.m. to 8 p.m. CT. Check the ballot for your parish, ward and precinct before heading to the polls.</p>
         <p className="mt-4">The Secretary of State&rsquo;s <a className="editorial-link" href="https://voterportal.sos.la.gov/candidateinquiry">candidate inquiry</a> lists these contests: U.S. Representative runoffs in the 5th and 6th Congressional Districts; a special primary for State Senator, 14th Senatorial District (East Baton Rouge); district judge races in the 12th, 18th, 22nd, 27th and 30th Judicial District Courts; district attorney races in the 2nd and 31st Judicial District Courts; and City of Shreveport contests for mayor, City Court judge and District F council.</p>
@@ -26,7 +36,7 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
           <li><a className="editorial-link" href="https://voterportal.sos.la.gov/sampleballot">Check your sample ballot</a></li>
           <li><a className="editorial-link" href="https://www.sos.la.gov/media/x2jfrc1e/louisiana-election-quick-facts.pdf">Official parish list and deadline exceptions</a></li>
           <li><a className="editorial-link" href="https://www.sos.la.gov/elections-voting/election-dates">Official election dates and instructions</a></li>
-          <li><a className="editorial-link" href="https://voterportal.sos.la.gov/Graphical">Official December 12 results when posted</a></li>
+          <li><a className="editorial-link" href="https://voterportal.sos.la.gov/Graphical">Official December 12 results</a></li>
         </ul>
         <p className="mb-5 text-sm text-muted-foreground">December election information checked December 12, 2026.</p>
         <RefreshContent html={refreshHtml('runoffs/la.html')} />
