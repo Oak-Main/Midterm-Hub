@@ -21,6 +21,21 @@ const closeAnswer = (code: string): string => {
     : `${row.name} polls close ${row.closes.map(close => `${close.et} (${close.area.toLowerCase()})`).join('; ')}.`;
 };
 
+export const homeFaqSchemaItems = [
+  {
+    q: 'When is Election Day 2026?',
+    a: 'Election Day is Tuesday, November 3, 2026. Every state holds its general election that day.',
+  },
+  {
+    q: 'What time do polls close?',
+    a: 'Polls close in waves from 6 PM ET (Indiana and Kentucky) to midnight ET (Alaska and Hawaii), with county-level variation inside several states.',
+  },
+  {
+    q: 'Where are 2026 results?',
+    a: 'Each state’s election authority posts official results. Midterm Watch links every state’s results page and closing time; it does not publish vote counts or call races.',
+  },
+] as const;
+
 export function ElectionDayFaq({ state }: { state?: string }) {
   const code = state?.toUpperCase();
   const row = code ? closeRowFor(code) : undefined;
@@ -40,5 +55,5 @@ export function ElectionDayFaq({ state }: { state?: string }) {
       { q: 'What time do polls close?', a: <>Polls close in waves from <strong>6 PM ET</strong> (Indiana and Kentucky) to midnight ET (Alaska and Hawaii), with county-level variation inside several states. The full <Link className="editorial-link font-bold" href="/results/">poll-closing schedule →</Link></> },
       { q: 'Where are 2026 results?', a: <>Each state’s election authority posts official results. Midterm Watch links every state’s results page and closing time; it does not publish vote counts or call races. <Link className="editorial-link font-bold" href="/results/">Results status for all 50 states and DC →</Link></> },
     ];
-  return <section className="mx-auto max-w-7xl px-5 py-14 lg:px-8"><p className="rule-label">Election Day questions</p><h2 className="mt-3 font-serif text-4xl font-bold">Common questions, answered first</h2><div className="mt-8 grid gap-5 md:grid-cols-3">{items.map(item => <section key={item.q} className="border bg-card p-6"><h3 className="font-serif text-2xl">{item.q}</h3><p className="mt-3 text-muted-foreground">{item.a}</p></section>)}</div></section>;
+  return <section id="election-day-faq" className="mx-auto max-w-7xl px-5 py-14 lg:px-8"><div className="rule-label">Election Day questions</div><h2 className="mt-3 font-serif text-4xl font-bold">Common questions, answered first</h2><p className="mt-3 max-w-3xl text-muted-foreground">{code ? `Midterm Watch summarizes the statutory November 3, 2026 general election date, verified poll-closing schedule, and official ${authorityShort} results link for ${name} so voters and researchers can verify certified election records directly without relying on projections or live vote-count feeds.` : 'Midterm Watch summarizes the statutory November 3, 2026 general election date, verified nationwide poll-closing waves from 6 PM ET to midnight ET, and official state election-authority results portals across all 50 states and DC without publishing live vote counts or race calls.'}</p><div className="mt-8 grid gap-5 md:grid-cols-3">{items.map(item => <div key={item.q} className="border bg-card p-6"><h3 className="font-serif text-2xl">{item.q}</h3><p className="mt-3 text-muted-foreground">{item.a}</p></div>)}</div></section>;
 }

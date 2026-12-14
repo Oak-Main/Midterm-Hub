@@ -1,0 +1,12 @@
+# Midterm Watch
+
+> Independent, non-partisan U.S. 2026 midterm election reference covering all 435 House districts, 35 Senate contests, 36 governor races, 51 state and DC voting guides, official state election-authority results links, and the statutory transition to the 120th U.S. Congress on January 3, 2027.
+
+## Canonical Markdown Mirrors
+
+- [Every race. Every deadline. Follow the sources.](https://midtermwatch.com/index.md) — Louisiana voted Dec. 12; the Secretary of State posts the official results. Under the 20th Amendment, the 120th Congress begins at noon on Jan. 3, 2027.
+- [Forecasts and results stay separate.](https://midtermwatch.com/results.md) — State-by-state poll-closing information for the November 3, 2026 election: times where verified, election-office fallbacks elsewhere, and official results links for all 50 states and DC. No live counts or calls here.
+- [Evidence before certainty.](https://midtermwatch.com/methodology.md) — How Midterm Watch separates voting facts, polling, attributed forecasts, editorial comparisons and election results.
+- [An election reference you can inspect.](https://midtermwatch.com/about.md) — A source-linked reference for US election races, voting rules and dated forecasts.
+- [Follow every source.](https://midtermwatch.com/sources.md) — Source URLs, actual publication vintages, research check dates and limitations for the October 20 election edition.
+- [Your state. Your voting routes.](https://midtermwatch.com/states.md) — Find registration routes, early voting, ballot application and return deadlines, poll hours and sources for all 50 states and DC.

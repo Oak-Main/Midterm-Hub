@@ -1,0 +1,100 @@
+name: AEO Gate
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: aeo-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  aeo-gate:
+    name: AEO Markdown Mirrors & Build Linter
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install Python build and AEO dependencies
+        run: python -m pip install --upgrade pip -r requirements.txt beautifulsoup4 httpx
+
+      - name: Install Node dependencies and build root-path static export
+        env:
+          SITE_ORIGIN: https://midtermwatch.com
+          SITE_CNAME: midtermwatch.com
+        run: |
+          npm ci
+          npm run build
+
+      - name: Compile CITABLE Markdown mirrors, llms.txt, and kv_upload.json
+        run: |
+          python scripts/compile_md_mirrors.py \
+            --config aeo.config.json \
+            --dist-dir out
+
+      - name: Run Deterministic AEO Build Linter (Master Mode)
+        run: |
+          python scripts/aeo_build_linter.py \
+            --config aeo.config.json \
+            --dist-dir out \
+            --mode master
+
+      - name: Verify llms.txt budget, zero UTM, and committed public/ static mirrors
+        run: |
+          python - <<'PY'
+          import json
+          import pathlib
+          import re
+
+          out_kv = pathlib.Path("out/_aeo_kv")
+          llms_bytes = (out_kv / "llms.txt").read_bytes()
+          assert 0 < len(llms_bytes) < 4096, f"llms.txt size out of bounds: {len(llms_bytes)} bytes"
+          assert not re.search(r"[?&]utm_[a-z0-9_]+=", llms_bytes.decode("utf-8"), re.I), "UTM param found in llms.txt"
+
+          kv_entries = json.loads((out_kv / "kv_upload.json").read_text(encoding="utf-8"))
+          assert isinstance(kv_entries, list) and len(kv_entries) > 0, "kv_upload.json must be non-empty"
+
+          for name in ("llms.txt", "index.md", "results.md", "methodology.md", "about.md", "sources.md", "states.md"):
+              compiled = (out_kv / name).read_text(encoding="utf-8")
+              committed = (pathlib.Path("public") / name).read_text(encoding="utf-8")
+              assert compiled == committed, f"public/{name} is out of sync with compiled out/_aeo_kv/{name}"
+
+          print(f"OK: llms.txt={len(llms_bytes)} bytes, kv_upload.json entries={len(kv_entries)}, 7 public/ mirrors synchronized")
+          PY
+
+      - name: Run Gemini Cosine Similarity Gate (if GEMINI_API_KEY configured)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python scripts/aeo_cosine_gate.py \
+            --config aeo.config.json \
+            --dist-dir out
+
+      - name: Upload kv_upload.json artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: aeo-kv-upload
+          path: out/_aeo_kv/kv_upload.json
+          if-no-files-found: error

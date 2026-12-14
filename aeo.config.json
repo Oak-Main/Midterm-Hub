@@ -1,0 +1,116 @@
+{
+  "version": 2,
+  "master_checks": true,
+  "domain": "midtermwatch.com",
+  "origin": "https://midtermwatch.com",
+  "site_url": "https://midtermwatch.com",
+  "dist_dir": "out",
+  "name": "Midterm Watch",
+  "description": "Independent, non-partisan U.S. 2026 midterm election reference covering all 435 House districts, 35 Senate contests, 36 governor races, 51 state and DC voting guides, official state election-authority results links, and the statutory transition to the 120th U.S. Congress on January 3, 2027.",
+  "stale_blacklist": [
+    "Midterm Watch projects",
+    "Midterm Watch calls the race",
+    "live vote count feed",
+    "unofficial results are certified",
+    "sponsored by",
+    "120th Congress begins January 3, 2026",
+    "Election Day is November 5, 2026"
+  ],
+  "canonical_facts": [
+    {
+      "id": "congress-120th-convening-20th-amendment",
+      "value": "January 3, 2027",
+      "jurisdiction": "US",
+      "applies_to": "Convening of the 120th U.S. Congress at noon EST on Sunday, January 3, 2027 unless Congress appoints a different day by law",
+      "effective_on": "2027-01-03",
+      "source_title": "U.S. Constitution, 20th Amendment, Section 2",
+      "source_url": "https://constitution.congress.gov/constitution/amendment-20/",
+      "verified_on": "2026-12-14"
+    },
+    {
+      "id": "federal-general-election-day-2-usc-7",
+      "value": "November 3, 2026",
+      "jurisdiction": "US",
+      "applies_to": "Federal statutory general election date for U.S. Representatives and Senators (Tuesday next after the first Monday in November)",
+      "effective_on": "2026-11-03",
+      "source_title": "2 U.S.C. § 7 — Time of election",
+      "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title2/html/USCODE-2023-title2-chap1-sec7.htm",
+      "verified_on": "2026-12-14"
+    },
+    {
+      "id": "certificates-of-election-2-usc-1a-26",
+      "value": "Certificates of Election",
+      "jurisdiction": "US",
+      "applies_to": "Transmission of state-certified congressional credentials to the Clerk of the U.S. House and Secretary of the U.S. Senate",
+      "effective_on": "2026-11-03",
+      "source_title": "2 U.S.C. § 26 — Roll of Representatives-elect",
+      "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title2/html/USCODE-2023-title2-chap2-sec26.htm",
+      "verified_on": "2026-12-14"
+    }
+  ],
+  "pages": [
+    {
+      "id": "index",
+      "path": "/",
+      "file": "index.html",
+      "title": "The 120th Congress Begins Jan. 3, 2027 · Midterm Watch",
+      "description": "Louisiana voted Dec. 12; the Secretary of State posts the official results. Under the 20th Amendment, the 120th Congress begins at noon on Jan. 3, 2027."
+    },
+    {
+      "id": "results",
+      "path": "/results/",
+      "file": "results/index.html",
+      "title": "2026 election results status: poll closing times and official results",
+      "description": "State-by-state poll-closing information for November 3, 2026, official election-authority results links for all 50 states and DC, and result publication standards."
+    },
+    {
+      "id": "methodology",
+      "path": "/methodology/",
+      "file": "methodology/index.html",
+      "title": "Election research and forecast methodology",
+      "description": "How Midterm Watch separates voting facts, polling, attributed forecasts, editorial comparisons, and certified election results."
+    },
+    {
+      "id": "about",
+      "path": "/about/",
+      "file": "about/index.html",
+      "title": "About Midterm Watch",
+      "description": "Independent, non-partisan U.S. election reference published by Oak and Main Developers LLC with zero sponsorships, PAC funding, or PII collection."
+    },
+    {
+      "id": "sources",
+      "path": "/sources/",
+      "file": "sources/index.html",
+      "title": "Election source register",
+      "description": "Source URLs, publication vintages, research check dates, and scope limits for the 2026 U.S. midterm election edition."
+    },
+    {
+      "id": "states",
+      "path": "/states/",
+      "file": "states/index.html",
+      "title": "State voting guides for November 3, 2026",
+      "description": "Method-specific voter registration, early voting, absentee ballot, poll hours, and runoff guides for all 50 states and DC."
+    }
+  ],
+  "fanout_queries": [
+    {
+      "query": "When does the 120th U.S. Congress convene after the November 3, 2026 midterm elections and what are the statutory certification milestones?",
+      "page_id": "index"
+    },
+    {
+      "query": "Where can voters verify official 2026 U.S. midterm election results and November 3 poll-closing times by state?",
+      "page_id": "results"
+    }
+  ],
+  "vector_targets": [
+    {
+      "file": "index.html",
+      "path": "/",
+      "section_id": "us-midterm-certification-and-120th-congress-timeline",
+      "queries": [
+        "When does the 120th U.S. Congress convene after the November 3, 2026 midterm elections?",
+        "What are the statutory milestones from Election Day November 3 2026 through state certification and Certificates of Election to January 3 2027?"
+      ]
+    }
+  ]
+}
