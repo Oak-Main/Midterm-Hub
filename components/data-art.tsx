@@ -135,7 +135,7 @@ export function RegistrationCartogram({ initialDate }: { initialDate: string }) 
  * results-board band, but every panel is derived from the data. */
 export function DeadlineBoard({ initialDate }: { initialDate: string }) {
   return (
-    <section className="border-y bg-primary text-primary-foreground" aria-labelledby="deadline-board-heading">
+    <section id="registration-deadline-board" data-aeo-interactive="true" className="border-y bg-primary text-primary-foreground" aria-labelledby="deadline-board-heading">
       <div className="mx-auto max-w-7xl px-5 py-20 lg:px-8">
         <div className="grid gap-8 md:grid-cols-[.72fr_1.28fr] md:items-end">
           <div>
