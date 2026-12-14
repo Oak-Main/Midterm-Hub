@@ -16,7 +16,10 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
 export default async function StatePage({ params }: { params: Promise<{ state: string }> }) {
   const { state } = await params; const guide = guideFor(state); if (!guide) notFound();
   const archive = forState(guide.state).filter(row => row.election_date < '2026-11-03');
-  return <article className="mx-auto max-w-7xl px-5 py-14 lg:px-8"><BreadcrumbData name={guide.name} path={`/states/${state}/`} parent={{ name: 'States', path: '/states/' }} /><nav className="rule-label" aria-label="Breadcrumb"><Link href="/states/">States</Link> / {guide.state}</nav><h1 className="mt-5 font-serif text-5xl font-bold">{guide.name} voting guide</h1>{guide.state === 'LA' ? (
+  return <article className="mx-auto max-w-7xl px-5 py-14 lg:px-8"><BreadcrumbData name={guide.name} path={`/states/${state}/`} parent={{ name: 'States', path: '/states/' }} /><nav className="rule-label" aria-label="Breadcrumb"><Link href="/states/">States</Link> / {guide.state}</nav><h1 className="mt-5 font-serif text-5xl font-bold">{guide.name} voting guide</h1>
+    {guide.state === 'AR' && <RefreshContent html={refreshHtml('local/arkansas-senate-district-18.html')} />}
+    {guide.state === 'IA' && <RefreshContent html={refreshHtml('local/iowa-senate-district-11.html')} />}
+    {guide.state === 'LA' ? (
       <section className="mt-5 max-w-3xl" aria-labelledby="louisiana-december-heading">
         <h2 id="louisiana-december-heading" className="font-serif text-3xl font-bold">Saturday, December 12, 2026 election</h2>
         <div className="mt-5 border-l-4 border-secondary bg-card p-5" id="louisiana-december-results">
