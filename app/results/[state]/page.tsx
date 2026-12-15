@@ -57,6 +57,11 @@ export default async function StateResultsPage({ params }: { params: Promise<{ s
     <BreadcrumbData name={`${row.name} 2026 results`} path={`/results/${state}/`} parent={{ name: 'Result status', path: '/results/' }} />
     <nav className="rule-label" aria-label="Breadcrumb"><Link href="/results/">Result status</Link> / {row.name}</nav>
     <h1 className="mt-5 font-serif text-5xl font-bold">{row.name} 2026 election results</h1>
+    {code === 'CA' && <section className="mt-7 border-l-4 border-secondary bg-card p-6" aria-labelledby="california-certification-heading">
+      <h2 id="california-certification-heading" className="font-serif text-2xl font-bold">California certified the November 3 statewide results</h2>
+      <p className="mt-2">The California Secretary of State certified the statewide results of the November 3, 2026 general election on <time dateTime="2026-12-11">December 11, 2026</time>. The county records below show what each election office reported at the time.</p>
+      <p className="mt-3"><a className="editorial-link" href="https://www.sos.ca.gov/elections/prior-elections/statewide-election-results/general-election-november-3-2026/statement-vote">Official Statement of Vote</a> · <a className="editorial-link" href="https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election">Secretary of State certification announcement</a></p>
+    </section>}
     {/* KEVYN-WRITE: status banner — this site publishes no live counts or calls for this state; the sentence follows the edition state | facts: status.json edition_state; poll-close-2026.json row; official-results.json row */}
     <div className="mt-7 border-l-4 border-secondary bg-card p-6" data-edition-state={electionStatus.edition_state}>
       <p className="rule-label text-secondary">{`Status: ${editionLabels[electionStatus.edition_state]}`}</p>
