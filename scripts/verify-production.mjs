@@ -20,6 +20,30 @@ export function vercelDeployment(status) {
   return `dpl_${id}`;
 }
 
+// Which host answered a public request. The Cloudflare Worker
+// midtermwatch-vercel-proxy marks its responses with x-mw-cache (and
+// Cloudflare answers as `server: cloudflare`); Vercel serving the domain
+// directly answers as `server: Vercel` with no Worker headers.
+export const SERVING_MODES = ['any', 'worker', 'vercel'];
+export function servingPath(response) {
+  const server = response.headers.get('server') ?? '';
+  if (response.headers.has('x-mw-cache') || /cloudflare/i.test(server)) return 'worker';
+  if (/^vercel$/i.test(server.trim())) return 'vercel';
+  return 'unknown';
+}
+
+// Every public response in one attempt must come from the same serving path:
+// a mix means a DNS or Custom Domain change is still propagating, so the
+// attempt is retried rather than accepted. With an explicit expectation
+// (MW_EXPECT_SERVING=worker|vercel) the path must also match it.
+export function assertServing(paths, expected = 'any') {
+  assert.ok(SERVING_MODES.includes(expected), `MW_EXPECT_SERVING must be one of ${SERVING_MODES.join(', ')}`);
+  const seen = [...new Set(paths.map(({ serving }) => serving))];
+  assert.equal(seen.length, 1, `mixed serving paths (${paths.map(({ path, serving }) => `${path}=${serving}`).join(', ')}): a domain change is still propagating`);
+  if (expected !== 'any') assert.equal(seen[0], expected, `expected ${expected} to serve midtermwatch.com, saw ${seen[0]}`);
+  return seen[0];
+}
+
 export function validatePage(response, html, state, deployment, path) {
   assert.equal(response.status, 200, `${path}: HTTP 200 required`);
   assert.match(response.headers.get('content-type') ?? '', /text\/html/i, `${path}: HTML required`);
@@ -44,6 +68,7 @@ export async function verifyProduction({
   attempts = 30,
   pause = () => delay(10_000),
   log = console.log,
+  expectServing = process.env.MW_EXPECT_SERVING || 'any',
 } = {}) {
   assert.match(sha ?? '', /^[a-f0-9]{40}$/, 'GITHUB_SHA must be the exact main revision');
   const api = async path => {
@@ -71,10 +96,14 @@ export async function verifyProduction({
       const deployment = vercelDeployment({ statuses: await api(`/commits/${sha}/statuses?per_page=100`) });
       assert.ok(deployment, 'Vercel has not reported this commit ready yet');
       let status;
+      const served = [];
       // Bypass proves origin identity; ordinary requests also exercise the
       // visitor cache/stale-fallback path. Both must serve this exact release.
+      // Once Vercel serves the domain directly the bypass query is ignored and
+      // both passes simply read Vercel twice.
       for (const bypass of [true, false]) {
         const statusResponse = await publicResponse('/status.json', bypass);
+        served.push({ path: '/status.json', serving: servingPath(statusResponse) });
         assert.equal(statusResponse.status, 200, '/status.json: HTTP 200 required');
         assert.match(statusResponse.headers.get('content-type') ?? '', /application\/json/i, '/status.json: JSON content type required');
         assert.equal(statusResponse.headers.get('x-mw-stale'), null, '/status.json: stale fallback is not release acceptance');
@@ -86,6 +115,7 @@ export async function verifyProduction({
         }, '/status.json must match the committed edition exactly');
         for (const path of ['/', '/results/', '/results/ga/', '/results/ms/', '/results/la/']) {
           const response = await publicResponse(path, bypass);
+          served.push({ path, serving: servingPath(response) });
           validatePage(response, await response.text(), status.edition_state, deployment, path);
         }
       }
@@ -94,12 +124,14 @@ export async function verifyProduction({
       });
       assert.equal(redirect.status, 308, 'www must permanently redirect to the canonical origin');
       assert.equal(redirect.headers.get('location'), `${origin}/results/`);
+      served.push({ path: 'www', serving: servingPath(redirect) });
+      const serving = assertServing(served, expectServing);
       // Guard against main advancing while the public checks were in flight.
       const finalBranch = await api('/branches/main');
       if (finalBranch.commit.sha !== sha) {
         return { outcome: 'superseded', sha, current_main: finalBranch.commit.sha };
       }
-      return { outcome: 'verified', sha, deployment, origin, status, checked_at: new Date().toISOString() };
+      return { outcome: 'verified', sha, deployment, origin, serving, status, checked_at: new Date().toISOString() };
     } catch (error) {
       lastError = error;
       log(`Production verification attempt ${attempt}/${attempts}: ${error.message}`);

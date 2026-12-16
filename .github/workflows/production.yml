@@ -1,11 +1,20 @@
 name: Vercel production verification
 
 # Vercel deploys main independently. This read-only check waits for its exact
-# commit status, then checks the canonical domain through the Cloudflare proxy.
+# commit status, then checks the canonical domain. Vercel has served
+# midtermwatch.com directly since the 2026-12-10 DNS cutover, so the gate
+# requires it (docs/proxy-retirement-2026-12-13.md). Dispatch with `worker`
+# only if the Cloudflare proxy is ever put back as a rollback.
 on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      expect_serving:
+        description: Which host must serve midtermwatch.com (any, worker or vercel)
+        type: choice
+        options: [vercel, any, worker]
+        default: vercel
 
 permissions:
   contents: read
@@ -30,4 +39,5 @@ jobs:
       - name: Verify exact Vercel release and public edition
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          MW_EXPECT_SERVING: ${{ inputs.expect_serving || 'vercel' }}
         run: node scripts/verify-production.mjs

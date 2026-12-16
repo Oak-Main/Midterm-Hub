@@ -1,5 +1,22 @@
 # The Cloudflare proxy retirement: what it is and why it waits
 
+> **Update 2026-12-16: the proxy is already retired.** Read from the
+> Cloudflare and Vercel APIs: on 2026-12-10 at 04:16 UTC the apex `A` record
+> was set to `76.76.21.21` and `www` to a `CNAME` for `cname.vercel-dns.com`,
+> both DNS-only, with the comment "Vercel midterm-hub direct (cutover
+> 2026-12-09)". The Worker `midtermwatch-vercel-proxy` has no Custom Domains,
+> no routes and `workers.dev` off; the script itself is still deployed (last
+> changed 2026-11-20) as the rollback. Vercel reports both domains verified
+> and not misconfigured, with `www` redirecting to the apex with a 308. Every
+> production verification run since has passed against Vercel directly. The
+> note below was written on 2026-12-13 from the repo's `cloudflare/` config,
+> which still lists the Custom Domains, and missed that the cutover had
+> happened.
+>
+> **Do not run `wrangler deploy` in `cloudflare/`**: its `routes` would
+> re-attach both Custom Domains and put the proxy back in front of Vercel.
+> What is left is deleting the Worker script (owner) and then `cloudflare/`.
+
 Checked 2026-12-13 for workflow row SU-3. Nothing here was changed. This note
 explains the item and does not retire anything.
 
@@ -42,11 +59,15 @@ Vercel can do that job itself.
 ## Order of work, when Kevyn decides to retire it
 
 1. A PR that makes `verify-production.mjs` accept direct Vercel serving: no
-   Worker headers, with the `www` 308 coming from Vercel.
+   Worker headers, with the `www` 308 coming from Vercel. Done 2026-12-16: the
+   gate now records `serving` (`worker` or `vercel`) in its receipt, retries
+   while the two are mixed, and a manual run can demand one host with the
+   `expect_serving` input (`MW_EXPECT_SERVING`). Push runs require `vercel`.
 2. Owner: add `midtermwatch.com` and `www.midtermwatch.com` to the Vercel
    project `midterm-hub`. Then remove the Worker's two Custom Domains and set
    the DNS records Vercel shows.
-3. Run production verification by hand (workflow_dispatch on `main`) and read
+3. Run production verification by hand (workflow_dispatch on `main`, with
+   `expect_serving: vercel`) and read
    the apex, `www`, `http://` and `/states/LA` by hand.
 4. Keep the Worker script deployed with no routes for a week as the rollback,
    then delete it.
