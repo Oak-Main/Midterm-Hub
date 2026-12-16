@@ -7,8 +7,8 @@
 | GitHub `Oak-Main/Midterm-Hub`, `main` | Reviewed source for the current Next.js edition |
 | Vercel team `kevynsgrin-a11ys-projects`, project `midterm-hub` | Authoritative build and production deployment; project ID `prj_dp0jJnbJQBsJfiFXM7sfBvRXKCkA` |
 | Vercel Production environment | Tracks `main`; automatic custom-domain assignment enabled |
-| `https://midterm-hub.vercel.app` | Production upstream for the edge proxy |
-| Cloudflare `midtermwatch-vercel-proxy` | Serves the canonical apex and redirects `www` to `https://midtermwatch.com`; separate Worker release only when its code changes |
+| `midtermwatch.com`, `www.midtermwatch.com` | Vercel project domains since 2026-12-10 (Cloudflare DNS, DNS-only: apex `A` 76.76.21.21, `www` `CNAME` cname.vercel-dns.com); `www` 308s to the apex in Vercel |
+| Cloudflare `midtermwatch-vercel-proxy` | **Retired**: off the domains 2026-12-10, script deleted 2026-12-16 (`docs/proxy-retirement-2026-12-13.md`) |
 | GitHub `test` workflow | Python tests; frontend typecheck, lint, build and required export regressions on pushes and PRs |
 | `.github/workflows/pages.yml` — **Static export validation** | Build and export regressions on `main`, manual runs and the existing weekly schedule; no publishing, Pages configuration, OIDC or Pages write permissions |
 | **Vercel production verification** | Read-only check after a push to `main`, or manually on `main`; waits for the exact commit's Vercel status, then checks the canonical site |
