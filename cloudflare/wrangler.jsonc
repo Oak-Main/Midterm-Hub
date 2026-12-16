@@ -4,16 +4,12 @@
   "main": "src/worker.js",
   "compatibility_date": "2026-07-31",
   "workers_dev": false,
-  "routes": [
-    {
-      "pattern": "midtermwatch.com",
-      "custom_domain": true
-    },
-    {
-      "pattern": "www.midtermwatch.com",
-      "custom_domain": true
-    }
-  ],
+  // RETIRED 2026-12-16: the Worker script was deleted and Vercel serves
+  // midtermwatch.com directly (docs/proxy-retirement-2026-12-13.md). The
+  // Custom Domain routes were removed so a stray `wrangler deploy` cannot
+  // put the proxy back in front of Vercel. Restoring it is a deliberate,
+  // owner-only DNS change.
+  "routes": [],
   "observability": {
     "enabled": true
   }

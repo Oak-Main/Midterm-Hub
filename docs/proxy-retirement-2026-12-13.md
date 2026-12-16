@@ -15,7 +15,10 @@
 >
 > **Do not run `wrangler deploy` in `cloudflare/`**: its `routes` would
 > re-attach both Custom Domains and put the proxy back in front of Vercel.
-> What is left is deleting the Worker script (owner) and then `cloudflare/`.
+> **2026-12-16:** PR #107 merged (the gate verified `serving: vercel`,
+> `dpl_3sHdDEjgw1GeJ2nPTVyayJ6RawQz`) and the Worker script was deleted on
+> Kevyn's OK. `cloudflare/` stays because tests import its redirect logic;
+> its routes are now empty so it cannot re-attach the domains.
 
 Checked 2026-12-13 for workflow row SU-3. Nothing here was changed. This note
 explains the item and does not retire anything.
