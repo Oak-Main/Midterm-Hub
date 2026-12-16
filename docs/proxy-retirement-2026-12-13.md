@@ -42,11 +42,15 @@ Vercel can do that job itself.
 ## Order of work, when Kevyn decides to retire it
 
 1. A PR that makes `verify-production.mjs` accept direct Vercel serving: no
-   Worker headers, with the `www` 308 coming from Vercel.
+   Worker headers, with the `www` 308 coming from Vercel. Done 2026-12-16: the
+   gate now records `serving` (`worker` or `vercel`) in its receipt, retries
+   while the two are mixed, and a manual run can demand one host with the
+   `expect_serving` input (`MW_EXPECT_SERVING`).
 2. Owner: add `midtermwatch.com` and `www.midtermwatch.com` to the Vercel
    project `midterm-hub`. Then remove the Worker's two Custom Domains and set
    the DNS records Vercel shows.
-3. Run production verification by hand (workflow_dispatch on `main`) and read
+3. Run production verification by hand (workflow_dispatch on `main`, with
+   `expect_serving: vercel`) and read
    the apex, `www`, `http://` and `/states/LA` by hand.
 4. Keep the Worker script deployed with no routes for a week as the rollback,
    then delete it.

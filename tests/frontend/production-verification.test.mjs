@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { validatePage, vercelDeployment, verifyProduction } from '../../scripts/verify-production.mjs';
+import { assertServing, servingPath, validatePage, vercelDeployment, verifyProduction } from '../../scripts/verify-production.mjs';
 
 const sha = 'a'.repeat(40);
 const deployment = 'dpl_Release123';
@@ -125,4 +125,50 @@ test('an ordinary visitor response cannot hide stale fallback or an old cached d
     };
     await assert.rejects(verifyProduction({ sha, expectedStatus, request, attempts: 1, log: () => {} }), stale ? /stale fallback/ : /expected Vercel deployment/);
   }
+});
+
+// Proxy retirement (docs/proxy-retirement-2026-12-13.md): the gate must accept
+// either host, record which one served, and refuse a half-propagated mix.
+const hostHeaders = {
+  worker: (url) => (url.startsWith('https://www.') ? { server: 'cloudflare' } : { server: 'cloudflare', 'x-mw-cache': 'MISS' }),
+  vercel: () => ({ server: 'Vercel', 'x-vercel-id': 'iad1::abc' }),
+};
+function servedBy(host, override = () => null) {
+  const mock = mockRequest();
+  return async (url, options) => {
+    const real = await mock.request(url, options);
+    if (url.startsWith('https://api.github.com/')) return real;
+    const pick = override(url) ?? host;
+    const headers = new Headers(real.headers);
+    for (const [k, v] of Object.entries(hostHeaders[pick](url))) headers.set(k, v);
+    return new Response(real.body, { status: real.status, headers });
+  };
+}
+
+test('serving path is read from Worker and Vercel response headers', () => {
+  assert.equal(servingPath(new Response(null, { headers: { server: 'cloudflare', 'x-mw-cache': 'HIT' } })), 'worker');
+  assert.equal(servingPath(new Response(null, { headers: { server: 'cloudflare' } })), 'worker');
+  assert.equal(servingPath(new Response(null, { headers: { server: 'Vercel' } })), 'vercel');
+  assert.equal(servingPath(new Response(null)), 'unknown');
+  assert.throws(() => assertServing([{ path: '/', serving: 'vercel' }], 'pages'), /MW_EXPECT_SERVING/);
+});
+
+for (const host of ['worker', 'vercel']) {
+  test(`production acceptance records ${host} serving and accepts it by default and when expected`, async () => {
+    for (const expectServing of ['any', host]) {
+      const receipt = await verifyProduction({ sha, expectedStatus, request: servedBy(host), attempts: 1, expectServing });
+      assert.equal(receipt.outcome, 'verified');
+      assert.equal(receipt.serving, host);
+    }
+  });
+}
+
+test('an explicit expectation rejects the other host', async () => {
+  await assert.rejects(verifyProduction({ sha, expectedStatus, request: servedBy('worker'), attempts: 1, expectServing: 'vercel', log: () => {} }), /expected vercel to serve midtermwatch\.com, saw worker/);
+  await assert.rejects(verifyProduction({ sha, expectedStatus, request: servedBy('vercel'), attempts: 1, expectServing: 'worker', log: () => {} }), /expected worker/);
+});
+
+test('a half-propagated cutover (Worker apex, Vercel www) is retried, not accepted', async () => {
+  const request = servedBy('worker', url => (url.startsWith('https://www.') ? 'vercel' : null));
+  await assert.rejects(verifyProduction({ sha, expectedStatus, request, attempts: 1, log: () => {} }), /mixed serving paths.*www=vercel/);
 });
