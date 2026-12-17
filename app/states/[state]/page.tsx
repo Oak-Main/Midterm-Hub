@@ -1,3 +1,4 @@
+import { december15Special } from '@/lib/dec15-specials';
 import type { Metadata } from 'next';
 import { LA_DEC12_RESULTS } from '@/lib/la-dec12-results';
 import Link from 'next/link';
@@ -12,9 +13,10 @@ import { guideFor, pageMetadata, refreshHtml } from '@/lib/refresh';
 import { ElectionDayFaq } from '@/components/election-day-faq';
 export const dynamicParams = false;
 export function generateStaticParams() { return states.map(([state]) => ({ state: state.toLowerCase() })); }
-export async function generateMetadata({ params }: { params: Promise<{ state: string }> }): Promise<Metadata> { const { state } = await params; const guide = guideFor(state); if (!guide) return { title: 'State not found' }; const general = forState(guide.state).some(row => row.election_type === 'general' && row.election_date === '2026-11-03'); const description = guide.state === 'LA' ? 'Louisiana’s December 12, 2026 election: absentee ballot receipt deadline, parish and sample-ballot lookup, poll hours and November 3 archive.' : general ? `${guide.name}'s 2026 general election is Tuesday, November 3, 2026. Registration, mail-ballot and early-voting deadlines, poll hours and the official results page.` : `${guide.name}'s November 3 election: registration by method, ballot applications and returns, early voting and poll hours.`; return { twitter: { card: 'summary_large_image' as const }, ...pageMetadata(`${guide.name} 2026 Election Results, Dates & Poll Hours`, description, `/states/${state.toLowerCase()}/`) }; }
+export async function generateMetadata({ params }: { params: Promise<{ state: string }> }): Promise<Metadata> { const { state } = await params; const guide = guideFor(state); if (!guide) return { title: 'State not found' }; const general = forState(guide.state).some(row => row.election_type === 'general' && row.election_date === '2026-11-03'); const description = december15Special(guide.state)?.description ?? (guide.state === 'LA' ? 'Louisiana’s December 12, 2026 election: absentee ballot receipt deadline, parish and sample-ballot lookup, poll hours and November 3 archive.' : general ? `${guide.name}'s 2026 general election is Tuesday, November 3, 2026. Registration, mail-ballot and early-voting deadlines, poll hours and the official results page.` : `${guide.name}'s November 3 election: registration by method, ballot applications and returns, early voting and poll hours.`); return { twitter: { card: 'summary_large_image' as const }, ...pageMetadata(`${guide.name} 2026 Election Results, Dates & Poll Hours`, description, `/states/${state.toLowerCase()}/`) }; }
 export default async function StatePage({ params }: { params: Promise<{ state: string }> }) {
   const { state } = await params; const guide = guideFor(state); if (!guide) notFound();
+  const special = december15Special(guide.state);
   const archive = forState(guide.state).filter(row => row.election_date < '2026-11-03');
   return <article className="mx-auto max-w-7xl px-5 py-14 lg:px-8"><BreadcrumbData name={guide.name} path={`/states/${state}/`} parent={{ name: 'States', path: '/states/' }} /><nav className="rule-label" aria-label="Breadcrumb"><Link href="/states/">States</Link> / {guide.state}</nav><h1 className="mt-5 font-serif text-5xl font-bold">{guide.name} voting guide</h1>
     {guide.state === 'AR' && <RefreshContent html={refreshHtml('local/arkansas-senate-district-18.html')} />}
@@ -46,19 +48,19 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
         <RefreshContent html={refreshHtml('runoffs/la.html')} />
         <RunoffRegistration state={guide.state} />
       </section>
-    ) : <>
+    ) : special ? null : <>
       <p className="mt-5 max-w-2xl text-lg"><strong>{guide.name}’s 2026 general election is Tuesday, November 3, 2026.</strong> Polls close at the times listed below; results post on the election authority’s official page — linked below and from the results page.</p><EditionNote /><p className="my-5"><a className="editorial-link" href={guide.official_url} target="_blank" rel="noopener noreferrer">Open the election authority’s current instructions</a></p><p className="-mt-2 mb-5"><Link className="editorial-link" href={`/results/${state}/`}>{`2026 ${guide.name} results: poll closing times and the official results page →`}</Link></p>
     </>}
     {guide.state === 'FL' && <RefreshContent html={refreshHtml('local/miami-dade-municipal-runoffs.html')} />}
     {guide.state === 'NJ' && <RefreshContent html={refreshHtml('local/stillwater-school-election.html')} />}
     {guide.state === 'TX' && <RefreshContent html={refreshHtml('local/texas-december-elections.html')} />}
-    {guide.state === 'LA' ? (
+    {guide.state === 'LA' || special ? (
       <details className="mt-10 border-t pt-6">
         <summary className="cursor-pointer font-bold">November 3, 2026 election archive</summary>
         <EditionNote />
-        <p className="my-5"><a className="editorial-link" href={guide.official_url} target="_blank" rel="noopener noreferrer">Official 2026 election calendar (PDF)</a></p>
+        <p className="my-5"><a className="editorial-link" href={guide.official_url} target="_blank" rel="noopener noreferrer">{special ? 'Election authority website' : 'Official 2026 election calendar (PDF)'}</a></p>
         <p className="my-5"><Link className="editorial-link" href={`/results/${state}/`}>November 3 results and poll-closing record →</Link></p>
-        <RefreshContent html={refreshHtml('states/la.html')} />
+        <RefreshContent html={refreshHtml(`states/${state}.html`)} />
         <ElectionDayFaq state={state} />
       </details>
     ) : <>

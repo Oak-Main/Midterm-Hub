@@ -16,7 +16,7 @@ import { ElectionDayFaq, homeFaqSchemaItems } from '@/components/election-day-fa
 // counting to post_election (docs/RESULTS-NIGHT.md, flip 3).
 const beforeCloseLead = 'Election Day is Tuesday, November 3, 2026. Polls close starting 6 PM ET tonight — live results begin ~8 PM ET.';
 // Facts: last verified close 12:00 a.m. ET Nov 4 (content/election-night/poll-close-2026.json); official results links (official-results.json); this site reports no counts or calls. Worded to hold for both counting and post_election.
-const afterCloseLead = 'Election Day was Tuesday, November 3. The last verified poll close was midnight ET on November 4; final closing times in New Hampshire, North Dakota and western Alaska were not independently verified. Find each state’s official results page here — this site reports no vote counts and calls no races.';
+const afterCloseLead = 'Election Day was Tuesday, November 3. The last verified poll close was midnight ET on November 4; final closing times in New Hampshire, North Dakota and western Alaska were not independently verified. Find each state’s official results page here. Selected state guides show dated, unofficial counts. Midterm Watch calls no races.';
 // Meta description for the same states, kept under the 160-character snippet budget (tests/test_site_regressions.py).
 const afterCloseDescription = 'Election Day was Nov 3; last verified poll close midnight ET Nov 4 (NH, ND, western Alaska unverified). Official results links — no vote counts, no race calls.';
 const leadSentence: Record<EditionState, string> = { awaiting_polls: beforeCloseLead, election_day: beforeCloseLead, counting: afterCloseLead, post_election: afterCloseLead };
@@ -88,7 +88,7 @@ export default function Home() {
     <section id="election-day-results-status" className="border-b"><div className="mx-auto max-w-7xl px-5 py-10 lg:px-8"><div className="border-l-4 border-secondary bg-card p-6" data-edition-state={electionStatus.edition_state}>
       <h2 className="rule-label text-secondary">Election Day results · November 3, 2026</h2>
       <p className="mt-2 text-lg"><strong>{lead}</strong></p>
-      <p className="mt-2 text-muted-foreground">First closes: Indiana and Kentucky at 6 PM ET; the last verified close is midnight ET (Alaska and Hawaii). This site links each state’s official results page — it does not publish vote counts or call races. <Link className="editorial-link font-bold" href="/results/">Live results status and poll-closing times →</Link></p>
+      <p className="mt-2 text-muted-foreground">First closes: Indiana and Kentucky at 6 PM ET; the last verified close is midnight ET (Alaska and Hawaii). This site links each state’s official results page. <Link className="editorial-link font-bold" href="/results/">Results status and poll-closing times →</Link></p>
       <p className="mt-3 font-mono text-xs text-muted-foreground">Status: {editionLabels[electionStatus.edition_state]} · updated {timestampLabel(electionStatus.updated_at)}</p>
     </div></div></section>
     <section id="midterm-coverage-counts" className="border-b bg-primary text-primary-foreground"><div className="mx-auto grid max-w-7xl grid-cols-2 px-5 md:grid-cols-4">{[['435', 'House districts'], ['35', 'Senate contests'], ['36', 'Governor races'], ['51', 'State/DC voting guides']].map(([number, label]) => <div className="border-l border-primary-foreground/20 px-4 py-6" key={label}><strong className="font-serif text-4xl text-highlight">{number}</strong><span className="mt-2 block text-sm">{label}</span></div>)}</div></section>

@@ -26,9 +26,9 @@ test('built Louisiana page shows the unofficial counts with the read time', { sk
 });
 
 const gaPage = new URL('../../out/states/ga/index.html', import.meta.url);
-test('Louisiana FAQ names its one count; other states keep the no-counts line', { skip: existsSync(page) && existsSync(gaPage) ? false : 'no static export' }, () => {
+test('Louisiana FAQ links its runoff counts and Georgia keeps its guide-specific disclaimer', { skip: existsSync(page) && existsSync(gaPage) ? false : 'no static export' }, () => {
   const la = readFileSync(page, 'utf8').replaceAll('<!-- -->', '');
   assert.doesNotMatch(la, /does not publish vote counts/);
   assert.match(la, /href="#louisiana-december-results">the December 12 U\.S\. House runoff counts<\/a>, unofficial, as the Louisiana Secretary of State reports them\. It calls no races\./);
-  assert.match(readFileSync(gaPage, 'utf8'), /This site does not publish vote counts or call races\./);
+  assert.match(readFileSync(gaPage, 'utf8'), /This guide does not publish vote counts or call races\./);
 });

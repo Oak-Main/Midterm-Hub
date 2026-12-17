@@ -4,7 +4,7 @@ canonical_url: "https://midtermwatch.com/"
 route: "/"
 article_id: "midterm-watch-home"
 last_updated: "2026-12-14"
-content_sha256: "b321e4aedd22fd9dfad396e3be8c87a0f6114d6830b4dd28b07dea323a883e77"
+content_sha256: "7b4d8021f6705cbce63a3174ee45631cd44268771d264db14dcbef692b295e33"
 description: "Louisiana voted Dec. 12; the Secretary of State posts the official results. Under the 20th Amendment, the 120th Congress begins at noon on Jan. 3, 2027."
 ---
 The 2026 midterms · after the Louisiana runoffs
@@ -26,9 +26,9 @@ After Election Day · November 3
 
 ## Election Day results · November 3, 2026
 
-Election Day was Tuesday, November 3. The last verified poll close was midnight ET on November 4; final closing times in New Hampshire, North Dakota and western Alaska were not independently verified. Find each state’s official results page here — this site reports no vote counts and calls no races.
+Election Day was Tuesday, November 3. The last verified poll close was midnight ET on November 4; final closing times in New Hampshire, North Dakota and western Alaska were not independently verified. Find each state’s official results page here. Selected state guides show dated, unofficial counts. Midterm Watch calls no races.
 
-First closes: Indiana and Kentucky at 6 PM ET; the last verified close is midnight ET (Alaska and Hawaii). This site links each state’s official results page — it does not publish vote counts or call races. Live results status and poll-closing times →
+First closes: Indiana and Kentucky at 6 PM ET; the last verified close is midnight ET (Alaska and Hawaii). This site links each state’s official results page. Results status and poll-closing times →
 
 Status: After the election · updated Nov 6, 2026, 5:05 p.m. ET
 
@@ -86,9 +86,9 @@ Open the state voting guides for registration information from the Tuesday, Octo
 
 Midterm Watch summarizes the statutory November 3, 2026 general election date, verified nationwide poll-closing waves from 6 PM ET to midnight ET, and official state election-authority results portals across all 50 states and DC without publishing live vote counts or race calls.
 
-### When is Election Day 2026?
+### When was Election Day 2026?
 
-Election Day is Tuesday, November 3, 2026 . Every state holds its general election that day.
+Election Day was Tuesday, November 3, 2026 . Every state held its general election that day.
 
 ### What time do polls close?
 
@@ -96,7 +96,7 @@ Polls close in waves from 6 PM ET (Indiana and Kentucky) to midnight ET (Alaska 
 
 ### Where are 2026 results?
 
-Each state’s election authority posts official results. Midterm Watch links every state’s results page and closing time; it does not publish vote counts or call races. Results status for all 50 states and DC →
+Each state’s election authority posts official results. Selected state guides show dated, unofficial counts. Midterm Watch calls no races. Results status for all 50 states and DC →
 
 ## When to use Midterm Watch vs. your state election office
 
