@@ -4,7 +4,13 @@ import test from 'node:test';
 
 const out = new URL('../../out/', import.meta.url);
 const skip = process.env.REQUIRE_STATIC_EXPORT !== '1' && !existsSync(new URL('index.html', out));
-const html = route => readFileSync(new URL(route + 'index.html', out), 'utf8').replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '').replaceAll('<!-- -->', '');
+function html(route) {
+  const document = readFileSync(new URL(route + 'index.html', out), 'utf8');
+  const start = document.indexOf('<main');
+  const end = document.indexOf('</main>', start);
+  assert.ok(start >= 0 && end > start, route + ' must have a main landmark');
+  return document.slice(start, end);
+}
 
 for (const [code, district, votes] of [
   ['ia', 'iowa-senate-district-11', ['174', '19']],
