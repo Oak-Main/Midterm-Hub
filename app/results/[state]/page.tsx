@@ -1,3 +1,4 @@
+import { december15Special } from '@/lib/dec15-specials';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -42,6 +43,7 @@ export default async function StateResultsPage({ params }: { params: Promise<{ s
   const row = rowFor(state);
   const results = resultsRowFor(state);
   if (!row || !results) notFound();
+  const special = december15Special(state);
   const code = row.state;
   const general = forState(code).find(election => election.election_type === 'general' && election.election_date === '2026-11-03');
   // Conditional runoffs come from content/refresh/content-package.json, the same
@@ -57,6 +59,13 @@ export default async function StateResultsPage({ params }: { params: Promise<{ s
     <BreadcrumbData name={`${row.name} 2026 results`} path={`/results/${state}/`} parent={{ name: 'Result status', path: '/results/' }} />
     <nav className="rule-label" aria-label="Breadcrumb"><Link href="/results/">Result status</Link> / {row.name}</nav>
     <h1 className="mt-5 font-serif text-5xl font-bold">{row.name} 2026 election results</h1>
+    {special && <>
+      <section className="mt-6 border-l-4 border-secondary bg-card p-5">
+        <h2 className="font-serif text-2xl font-bold">December 15, 2026 special election</h2>
+        <Link className="editorial-link font-bold" href={'/states/' + state.toLowerCase() + '/#' + special.anchor}>Unofficial results for {special.label}</Link>
+      </section>
+      <h2 className="mt-8 font-serif text-2xl font-bold">November 3, 2026 general election</h2>
+    </>}
     {code === 'CA' && <section className="mt-7 border-l-4 border-secondary bg-card p-6" aria-labelledby="california-certification-heading">
       <h2 id="california-certification-heading" className="font-serif text-2xl font-bold">California certified the November 3 statewide results</h2>
       <p className="mt-2">The California Secretary of State certified the statewide results of the November 3, 2026 general election on <time dateTime="2026-12-11">December 11, 2026</time>. The county records below show what each election office reported at the time.</p>
