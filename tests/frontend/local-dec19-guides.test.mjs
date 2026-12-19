@@ -1,0 +1,31 @@
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
+import test from 'node:test';
+
+const out = new URL('../../out/', import.meta.url);
+const skip = process.env.REQUIRE_STATIC_EXPORT !== '1' && !existsSync(new URL('index.html', out));
+
+function section(state, id) {
+  const html = readFileSync(new URL(`states/${state}/index.html`, out), 'utf8');
+  const start = html.indexOf(`<section id="${id}"`);
+  const end = html.indexOf('</section>', start);
+  assert.ok(start >= 0 && end > start, `${state} district note`);
+  return html.slice(start, end);
+}
+
+test('Mississippi Senate 34 has a district-only Saturday deadline and official lookup', { skip }, () => {
+  const note = section('ms', 'mississippi-senate-district-34');
+  assert.match(note, /only for eligible voters in Senate District 34/);
+  assert.match(note, /2026-12-19T12:00:00-06:00/);
+  assert.match(note, /noon CT \/ 10 a\.m\. PT/);
+  assert.match(note, /boundaries adopted in 2022/);
+  assert.match(note, /myelectionday\.sos\.state\.ms\.us/);
+});
+
+test('Miami-Dade state primaries include ballot tracking and retain the separate municipal instructions', { skip }, () => {
+  const note = section('fl', 'miami-dade-january-26-special-elections');
+  assert.match(note, /2026-12-28/);
+  assert.match(note, /2027-01-14T17:00:00-05:00/);
+  assert.match(note, /track your ballot/);
+  assert.match(note, /<li><strong>Cutler Bay Council Seat 2:/);
+});
