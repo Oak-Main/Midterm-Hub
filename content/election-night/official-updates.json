@@ -12156,6 +12156,408 @@
       "caveats": [
         "Earlier county-level certification records remain preserved below for provenance. See the official Statement of Vote PDFs for certified contest-by-contest totals."
       ]
+    },
+    {
+      "id": "UT-2026-11-23-state-general-election-certification",
+      "state": "UT",
+      "kind": "certification",
+      "status": "Certified unanimously by the State Board of Canvassers on November 23",
+      "authority": "Utah State Board of Canvassers",
+      "group_title": "Utah \u00b7 November 23 state certification",
+      "summary": "Under Utah State Code 20A-4-306(1), the State Board of Canvassers met on November 23, 2026 and voted unanimously to certify the 2026 General Election results.",
+      "contests": [
+        {
+          "contest": "U.S. House, Utah District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ut-1/",
+          "candidates": "See the election authority\u2019s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The State Board of Canvassers certified the 2026 general election on November 23, 2026.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Utah District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ut-2/",
+          "candidates": "See the election authority\u2019s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The State Board of Canvassers certified the 2026 general election on November 23, 2026.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Utah District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ut-3/",
+          "candidates": "See the election authority\u2019s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The State Board of Canvassers certified the 2026 general election on November 23, 2026.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Utah District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/ut-4/",
+          "candidates": "See the election authority\u2019s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "The State Board of Canvassers certified the 2026 general election on November 23, 2026.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "Utah State Senate",
+          "coverage": "Covered at chamber level",
+          "race_path": null,
+          "candidates": "See the election authority\u2019s district-by-district results",
+          "scope_kind": "full_contest",
+          "scope": "Covered chamber, general-election contests certified by the board",
+          "before": null,
+          "after": null,
+          "change": "Certified by the State Board of Canvassers on November 23, 2026.",
+          "coverage_path": "/down-ballot/legislatures/"
+        },
+        {
+          "contest": "Utah House of Representatives",
+          "coverage": "Covered at chamber level",
+          "race_path": null,
+          "candidates": "See the election authority\u2019s district-by-district results",
+          "scope_kind": "full_contest",
+          "scope": "Covered chamber, general-election contests certified by the board",
+          "before": null,
+          "after": null,
+          "change": "Certified by the State Board of Canvassers on November 23, 2026.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ltgovernor.utah.gov/uncategorized/2026-general-election-canvass/",
+          "title": "Office of the Lieutenant Governor \u00b7 2026 General Election Canvass",
+          "publisher": "Utah Office of the Lieutenant Governor",
+          "version": "November 23, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-21T18:29:00Z"
+        },
+        {
+          "url": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026",
+          "title": "Utah 2026 General Election results portal",
+          "publisher": "Utah Office of the Lieutenant Governor",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-21T18:29:00Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-11-23",
+        "effective": null,
+        "certified": "2026-11-23",
+        "printed": null,
+        "first_observed": "2026-12-21",
+        "last_checked": "2026-12-21T18:29:00Z"
+      },
+      "caveats": [
+        "The canvass notice confirms unanimous certification without listing contest-by-contest vote totals. See the official Utah results portal for returns."
+      ]
+    },
+    {
+      "id": "HI-2026-11-24-state-general-election-certification",
+      "state": "HI",
+      "kind": "certification",
+      "certification_date_unstated": true,
+      "status": "Published as Certified Reports by the Office of Elections",
+      "authority": "Hawaii Office of Elections",
+      "group_title": "Hawaii \u00b7 Certified 2026 general-election reports",
+      "summary": "The Hawaii Office of Elections lists the November 3, 2026 general-election PDFs as Certified Reports, last updated November 24, 2026 at 7:37 a.m. The statewide summary report is labeled FINAL and includes both U.S. House districts and the governor/lieutenant governor ticket.",
+      "contests": [
+        {
+          "contest": "Governor and Lieutenant Governor",
+          "coverage": "Governor race coverage",
+          "race_path": null,
+          "candidates": "Josh Green / Derek S.K. Kawakami (D) and Gary Cordery / Daniel Anthony (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Green / Kawakami (D) 279,445 \u00b7 Cordery / Anthony (R) 105,258",
+          "change": "Certified statewide summary report published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/governors/"
+        },
+        {
+          "contest": "U.S. House, Hawaii District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/hi-1/",
+          "candidates": "Ed Case (D), Adriel C. Lam (R), Jordan S. Conley (G) and Nathan M. Berning (N)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Ed Case (D) 126,337 \u00b7 Adriel C. Lam (R) 40,308 \u00b7 Jordan S. Conley (G) 7,011 \u00b7 Nathan M. Berning (N) 2,348",
+          "change": "Certified statewide summary report published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Hawaii District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/hi-2/",
+          "candidates": "Jill N. Tokuda (D) and Brenton Awa (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": "Jill N. Tokuda (D) 129,931 \u00b7 Brenton Awa (R) 65,441",
+          "change": "Certified statewide summary report published. An earlier tally is unavailable for comparison.",
+          "coverage_path": "/house/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://elections.hawaii.gov/election-results/",
+          "title": "Hawaii Office of Elections \u00b7 2026 General Election Certified Reports index",
+          "publisher": "Hawaii Office of Elections",
+          "version": "Last updated November 24, 2026, 7:37 a.m.",
+          "sha256": null,
+          "checked_at": "2026-12-21T18:29:00Z"
+        },
+        {
+          "url": "https://elections.hawaii.gov/wp-content/results/2026%20General/histatewide.pdf",
+          "title": "General Election 2026 statewide summary report (FINAL)",
+          "publisher": "Hawaii Office of Elections",
+          "version": "Printed November 10, 2026, 8:00 p.m.",
+          "sha256": "f59ac156768347faf26fa2ff71a02227b66625c3461058ddbc3e65647c276fec",
+          "checked_at": "2026-12-21T18:29:00Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-11-24",
+        "effective": null,
+        "certified": null,
+        "printed": "11/10/2026 at 08:00:08 pm (time zone not stated)",
+        "first_observed": "2026-12-21",
+        "last_checked": "2026-12-21T18:29:00Z"
+      },
+      "caveats": [
+        "The Office of Elections page labels the PDF package Certified Reports and shows Last Updated November 24, 2026 without stating the separate signature date."
+      ]
+    },
+    {
+      "id": "NJ-2026-12-02-state-general-election-certification",
+      "state": "NJ",
+      "kind": "certification",
+      "certification_date_unstated": true,
+      "status": "Official 2026 general-election PDFs published by the Division of Elections",
+      "authority": "New Jersey Division of Elections / Board of State Canvassers",
+      "group_title": "New Jersey \u00b7 Official 2026 general-election results",
+      "summary": "The New Jersey Division of Elections publishes official 2026 general-election PDFs for U.S. Senate, all 12 U.S. House districts, and statewide voter turnout following the December 2, 2026 Board of State Canvassers meeting noticed to certify federal results.",
+      "contests": [
+        {
+          "contest": "U.S. Senate",
+          "coverage": "U.S. Senate race coverage",
+          "race_path": null,
+          "candidates": "See the official Division of Elections U.S. Senate PDF",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Official U.S. Senate county-by-county PDF published by the Division of Elections.",
+          "coverage_path": "/senate/"
+        },
+        {
+          "contest": "U.S. House, New Jersey District 1",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nj-1/",
+          "candidates": "See the election authority\u2019s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Official U.S. House district PDF published by the Division of Elections.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New Jersey District 2",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nj-2/",
+          "candidates": "See the election authority\u2019s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Official U.S. House district PDF published by the Division of Elections.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New Jersey District 3",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nj-3/",
+          "candidates": "See the election authority\u2019s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Official U.S. House district PDF published by the Division of Elections.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New Jersey District 4",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nj-4/",
+          "candidates": "See the election authority\u2019s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Official U.S. House district PDF published by the Division of Elections.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New Jersey District 5",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nj-5/",
+          "candidates": "See the election authority\u2019s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Official U.S. House district PDF published by the Division of Elections.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New Jersey District 6",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nj-6/",
+          "candidates": "See the election authority\u2019s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Official U.S. House district PDF published by the Division of Elections.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New Jersey District 7",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nj-7/",
+          "candidates": "See the election authority\u2019s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Official U.S. House district PDF published by the Division of Elections.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New Jersey District 8",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nj-8/",
+          "candidates": "See the election authority\u2019s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Official U.S. House district PDF published by the Division of Elections.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New Jersey District 9",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nj-9/",
+          "candidates": "See the election authority\u2019s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Official U.S. House district PDF published by the Division of Elections.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New Jersey District 10",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nj-10/",
+          "candidates": "See the election authority\u2019s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Official U.S. House district PDF published by the Division of Elections.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New Jersey District 11",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nj-11/",
+          "candidates": "See the election authority\u2019s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Official U.S. House district PDF published by the Division of Elections.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, New Jersey District 12",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/nj-12/",
+          "candidates": "See the election authority\u2019s contest record",
+          "scope_kind": "full_contest",
+          "scope": "Full contest",
+          "before": null,
+          "after": null,
+          "change": "Official U.S. House district PDF published by the Division of Elections.",
+          "coverage_path": "/house/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.nj.gov/state/elections/election-information-2026.shtml",
+          "title": "New Jersey Division of Elections \u00b7 2026 Election Information and Results",
+          "publisher": "New Jersey Division of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-21T18:29:00Z"
+        },
+        {
+          "url": "https://www.nj.gov/state/assets/pdf/meeting-notice/njelections/njelections-bosc-2026-1202-meeting-notice.pdf",
+          "title": "Board of State Canvassers public meeting notice (December 2, 2026)",
+          "publisher": "New Jersey Department of State",
+          "version": "December 2, 2026",
+          "sha256": "86388fdf1ec4a44ddd508b0b5c6376b3a6319be05779194a3fe8091e08651857",
+          "checked_at": "2026-12-21T18:29:00Z"
+        },
+        {
+          "url": "https://www.nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-results-us-senate.pdf",
+          "title": "Official 2026 general-election U.S. Senate results (PDF)",
+          "publisher": "New Jersey Division of Elections",
+          "version": null,
+          "sha256": "f914f12dd56bbc4605dd914417650269bc5d47514bdbb19c0c74c6d7b71ace6d",
+          "checked_at": "2026-12-21T18:29:00Z"
+        },
+        {
+          "url": "https://www.nj.gov/state/elections/assets/pdf/election-results/2026/2026-official-general-voter-turnout.pdf",
+          "title": "Official 2026 general-election voter turnout (PDF)",
+          "publisher": "New Jersey Division of Elections",
+          "version": null,
+          "sha256": "e34fa30f3b631b6d79ae1c211005e3564434e8d475a0e5d19c5a2e610f35ee93",
+          "checked_at": "2026-12-21T18:29:00Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": null,
+        "printed": null,
+        "first_observed": "2026-12-21",
+        "last_checked": "2026-12-21T18:29:00Z"
+      },
+      "caveats": [
+        "The linked meeting notice schedules the Board of State Canvassers for December 2, 2026, and the Division posts official PDFs, without attaching a signed certificate date on the reviewed index."
+      ]
     }
   ]
 }
