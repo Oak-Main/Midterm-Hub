@@ -4,8 +4,8 @@ export function december15Special(state: string) {
     case 'IA':
       return {
         anchor: 'iowa-senate-district-11-results',
-        label: 'Iowa Senate District 11 (Marion County only)',
-        description: 'Unofficial December 15, 2026 Iowa Senate District 11 results for Marion County only. See county sources and the November 3 election archive.',
+        label: 'Iowa Senate District 11',
+        description: 'Unofficial December 15, 2026 Iowa Senate District 11 results across Marion and Warren counties. See state and county sources and the November 3 election archive.',
       };
     case 'AR':
       return {

@@ -13,7 +13,7 @@ function html(route) {
 }
 
 for (const [code, district, votes] of [
-  ['ia', 'iowa-senate-district-11', ['174', '19']],
+  ['ia', 'iowa-senate-district-11', ['174', '904', '1,078', '19', '485', '504']],
   ['ar', 'arkansas-senate-district-18', ['2,134', '666', '275', '85']],
 ]) {
   test(code + ' separates December 15 results from the November archive', { skip }, () => {
@@ -32,13 +32,13 @@ for (const [code, district, votes] of [
     assert.match(results, /December 15, 2026 special election.*November 3, 2026 general election/s);
     assert.deepEqual([...special.matchAll(/<td>([\d,]+)<\/td>/g)].map(m => m[1]), votes);
     if (code === 'ia') {
-      assert.match(special, /Marion County only/);
-      assert.match(special, /7 of 7 eligible Marion County precincts/);
-      assert.match(special, /194 ballots cast, 193 recorded a vote/);
-      assert.match(special, /Districtwide totals are pending verification/);
+      assert.match(special, /districtwide \(Marion and Warren counties\)/);
+      assert.match(special, /33 of 33 precincts/);
+      assert.match(special, /2026-12-17T12:56:15-06:00/);
+      assert.match(special, /electionresults\.iowa\.gov\/IA\/127774\//);
       assert.match(special, /marioncountyiowa\.gov\/files\/election_results\/[^"]+\.pdf/);
       assert.match(special, /warrencountyia\.gov/);
-      assert.match(results, /Iowa Senate District 11 \(Marion County only\)/);
+      assert.match(results, /Unofficial results for Iowa Senate District 11/);
     } else {
       assert.match(special, /108 of 108 precincts/);
       assert.match(special, /3,160 votes/);

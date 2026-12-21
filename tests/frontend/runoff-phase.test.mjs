@@ -173,21 +173,21 @@ const louisianaLookupUrl = 'https://voterportal.sos.la.gov/';
 const georgiaLookupUrl = 'https://mvp.sos.ga.gov/s/';
 
 function assertLouisianaActions(html) {
+  assert.ok(html.includes('href="https://voterportal.sos.la.gov/Graphical"'));
   const sampleBallot = html.indexOf('href="' + sampleBallotUrl + '"');
   const pollingPlace = html.indexOf('href="' + louisianaLookupUrl + '"', sampleBallot);
-  assert.ok(sampleBallot >= 0 && sampleBallot < pollingPlace, 'the ballot lookup comes before Election Day locations');
-  assert.match(html.slice(sampleBallot, pollingPlace), /If your ballot lists a contest/);
+  assert.ok(sampleBallot >= 0 && sampleBallot < pollingPlace, 'the ballot lookup precedes polling-place lookup');
   assert.match(html, /Early voting(?: dates)?<\//);
   assert.doesNotMatch(html, /Early voting \(ended\)/);
   assert.doesNotMatch(html, /voterportal\.sos\.la\.gov\/earlyvoting/);
   assert.match(html, /November 28–December 5, excluding Sunday November 29, 8:30 a\.m\.–6 p\.m\..{0,6}Central time/s);
 }
 
-test('Louisiana runoff guidance links to the ballot and Election Day locations and keeps local hours', () => {
+test('Louisiana runoff guidance links results and archived ballot/location lookups', () => {
   const fragment = readFileSync(new URL('../../content/refresh/fragments/runoffs/la.html', import.meta.url), 'utf8');
   assertLouisianaActions(fragment);
-  assert.match(fragment, /request deadline is 4:30 p\.m\. Central time on December 8 and the registrar’s receipt deadline is 4:30 p\.m\. Central time on December 11/);
-  assert.match(fragment, /<a href="https:\/\/www\.sos\.la\.gov\/elections-voting\/election-dates">Military and overseas voters have different deadlines\.<\/a>/);
+  assert.match(fragment, /request deadline was 4:30 p\.m\. Central time on December 8 and the registrar’s receipt deadline was 4:30 p\.m\. Central time on December 11/);
+  assert.match(fragment, /<a href="https:\/\/www\.sos\.la\.gov\/elections-voting\/election-dates">Military and overseas voters had different deadlines\.<\/a>/);
   assert.match(fragment, /7 a\.m\.–8 p\.m\. Central time on Saturday December 12/);
 });
 
@@ -223,32 +223,33 @@ test('built runoff guides show the local next actions', { skip: freshExport ? fa
     const guide = readExport(path);
     assert.match(guide, /Poll hours for participating precincts: 7 a\.m\. to 7 p\.m\. Central time/);
     assert.match(guide, /In-person absentee voting ended at noon Central time on November 28/);
-    assert.match(guide, /receive the ballot by 5 p\.m\. Central time on December 8/);
+    assert.match(guide, /had to receive the ballot by 5 p\.m\. Central time on December 8/);
   }
   const texas = readExport('states/tx');
-  assert.match(texas, /id="webb-laredo-district-eight"[^<]*<\/h3>\s*<p>Election Day: Saturday, December 5, 2026/);
-  assert.match(texas, /id="webb-joint-general-runoff"[^<]*<\/h3>\s*<p>Election Day: Saturday, December 12, 2026/);
-  assert.match(texas, /Early voting ended December 1/);
-  assert.match(texas, /to receive ballot-by-mail applications for this runoff expired December 1/);
-  assert.match(texas, /id="el-paso-city-runoff".*Saturday, December 12, 2026.*hours in Mountain time/s);
+  assert.match(texas, /id="webb-laredo-district-eight"[^<]*<\/h3>\s*<p>Voting ended <time datetime="2026-12-05">Saturday, December 5, 2026<\/time>/);
+  assert.match(texas, /id="webb-joint-general-runoff"[^<]*<\/h3>\s*<p>Voting ended <time datetime="2026-12-12">Saturday, December 12, 2026<\/time>/);
+  assert.match(texas, /early voting ended December 1/);
+  assert.match(texas, /ballot-by-mail application deadline expired December 1/);
+  assert.match(texas, /id="el-paso-city-runoff".*Saturday, December 12, 2026.*2,603.*971.*2,024.*times in Mountain time/s);
 
   const hub = readExport('states');
   assert.ok(hub.includes('href="/states/tx/#corpus-christi-runoff"'));
   assert.ok(hub.includes('href="/states/fl/#el-portal-runoff"'));
   const corpus = texas.match(/<section id="corpus-christi-runoff"[\s\S]*?<\/section>/)?.[0] ?? '';
-  assert.match(corpus, /December 12, 2026, from 7 a\.m\. to 7 p\.m\. Central time/);
-  assert.match(corpus, /November 30 through Friday, December 4, from 8 a\.m\. to 5 p\.m\./);
-  assert.match(corpus, /December 7 and Tuesday, December 8, from 7 a\.m\. to 7 p\.m\./);
-  assert.match(corpus, /application expired Tuesday, December 1, at 5 p\.m\./);
-  assert.match(corpus, /Texas voter portal/);
-  assert.match(corpus, /Runoff Election Day Resources/);
+  assert.match(corpus, /Completed December 12 Corpus Christi municipal runoff/);
+  assert.match(corpus, /November 30 through December 4 \(8 a\.m\.–5 p\.m\. CT\) and December 7–8 \(7 a\.m\.–7 p\.m\. CT\)/);
+  assert.match(corpus, /deadline expired Tuesday, December 1, at 5 p\.m\./);
+  assert.match(corpus, /15,261/);
+  assert.match(corpus, /december-12th-joint-runoff-unofficial-cumulative-results\.pdf/);
 
   const florida = readExport('states/fl');
   const elPortal = florida.match(/<section id="el-portal-runoff"[\s\S]*?<\/section>/)?.[0] ?? '';
-  assert.match(elPortal, /December 8, 2026, vote at your assigned precinct between 7 a\.m\. and 7 p\.m\. Eastern time/);
-  assert.match(elPortal, /request deadline expired Thursday, November 26, at 5 p\.m\./);
-  assert.match(elPortal, /must receive your completed ballot by 7 p\.m\. Eastern time on Tuesday, December 8/);
-  assert.match(elPortal, /does not provide prepaid return postage/);
+  assert.match(elPortal, /Completed December 8 Village of El Portal municipal runoff/);
+  assert.match(elPortal, /enr\.electionsfl\.org\/DAD\/4135\/Summary\//);
+  assert.match(elPortal, /official December 8 El Portal runoff results/);
+  assert.match(elPortal, /Kerby J\. Altidor 262 \(69\.68%\)/);
+  assert.match(elPortal, /Odabachian 211 \(56\.42%\)/);
+  assert.match(elPortal, /request deadline expired November 26 at 5 p\.m\./);
   assert.ok(elPortal.includes('href="https://www.votemiamidade.gov/elections/voters/information.page"'));
   assert.doesNotMatch(elPortal, /November 19|early voting/i);
   const decemberFirst = florida.match(/<section id="miami-dade-municipal-runoffs"[\s\S]*?<\/section>/)?.[0] ?? '';
