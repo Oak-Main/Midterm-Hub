@@ -38,7 +38,7 @@ for (const [code, district, votes] of [
       assert.match(special, /electionresults\.iowa\.gov\/IA\/127774\//);
       assert.match(special, /marioncountyiowa\.gov\/files\/election_results\/[^"]+\.pdf/);
       assert.match(special, /warrencountyia\.gov/);
-      assert.match(results, /Unofficial results for Iowa Senate District 11/);
+      assert.match(results.replaceAll('<!-- -->', ''), /Unofficial results for Iowa Senate District 11/);
     } else {
       assert.match(special, /108 of 108 precincts/);
       assert.match(special, /3,160 votes/);

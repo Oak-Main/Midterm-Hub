@@ -230,7 +230,7 @@ test('built runoff guides show the local next actions', { skip: freshExport ? fa
   assert.match(texas, /id="webb-joint-general-runoff"[^<]*<\/h3>\s*<p>Voting ended <time datetime="2026-12-12">Saturday, December 12, 2026<\/time>/);
   assert.match(texas, /early voting ended December 1/);
   assert.match(texas, /ballot-by-mail application deadline expired December 1/);
-  assert.match(texas, /id="el-paso-city-runoff".*Saturday, December 12, 2026.*2,603.*971.*2,024.*times in Mountain time/s);
+  assert.match(texas, /id="el-paso-city-runoff".*Saturday, December 12, 2026.*times in Mountain time.*2,603.*971.*2,024/s);
 
   const hub = readExport('states');
   assert.ok(hub.includes('href="/states/tx/#corpus-christi-runoff"'));
