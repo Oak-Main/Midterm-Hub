@@ -11,9 +11,9 @@
       "checked_at": "2026-11-25T02:09:24Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Under General Election – November 3, 2026, open the State Certification of General Election Results.",
+      "notes": "Under General Election \u2013 November 3, 2026, open the State Certification of General Election Results.",
       "label_seen": "State Certification of General Election Results",
-      "visitor_note": "Under General Election – November 3, 2026, open the State Certification of General Election Results."
+      "visitor_note": "Under General Election \u2013 November 3, 2026, open the State Certification of General Election Results."
     },
     {
       "state": "AK",
@@ -59,15 +59,16 @@
     {
       "state": "CA",
       "name": "California",
-      "authority": "California Secretary of State (election results site)",
-      "url": "https://electionresults.sos.ca.gov/",
-      "requested_url": "https://electionresults.sos.ca.gov/",
+      "authority": "California Secretary of State",
+      "url": "https://www.sos.ca.gov/elections/prior-elections/statewide-election-results/general-election-november-3-2026/statement-vote",
+      "requested_url": "https://www.sos.ca.gov/elections/prior-elections/statewide-election-results/general-election-november-3-2026/statement-vote",
       "http_status": 200,
-      "checked_at": "2026-11-14T08:22:39Z",
+      "checked_at": "2026-12-21T18:18:00Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Read the official page on November 14, 2026. The posted 2026 general-election results are labeled unofficial; no certification act is established by this source.",
-      "label_seen": "Unofficial Election Results"
+      "notes": "Secretary of State Shirley N. Weber, Ph.D. certified the November 3, 2026 general election on December 11, 2026 (PR26-148; 13,532,557 ballots cast, 58.15% of registered voters).",
+      "label_seen": "General Election - Statement of Vote, November 3, 2026",
+      "visitor_note": "Secretary of State Shirley N. Weber certified the November 3, 2026 general election on December 11, 2026."
     },
     {
       "state": "CO",
@@ -93,7 +94,7 @@
       "page_kind": "2026_general",
       "pending": false,
       "notes": "Election Center linked from the Secretary of the State's election results page (portal.ct.gov/sots). Plain headless-browser check at 2026-11-10T17:46:46Z: selecting '11/03/2026 -- November 2026 State Election' shows statewide results with 169 of 169 towns completely reported; the statewide view displays no official/unofficial label, while the election's town data is marked '( *Unofficial Results )' (checked 2026-11-10T17:21:03Z). The host redirects to ctemspublic.tgstg.net.",
-      "visitor_note": "In the Election Center, choose “11/03/2026 -- November 2026 State Election” to see the 2026 results."
+      "visitor_note": "In the Election Center, choose \u201c11/03/2026 -- November 2026 State Election\u201d to see the 2026 results."
     },
     {
       "state": "DE",
@@ -119,7 +120,7 @@
       "checked_at": "2026-12-05T09:09:22Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "DCBOE’s results portal labels the general-election returns Certified Results. The citywide page was last updated December 2.",
+      "notes": "DCBOE\u2019s results portal labels the general-election returns Certified Results. The citywide page was last updated December 2.",
       "label_seen": "Certified Results",
       "visitor_note": "DCBOE has posted certified returns and final ranked-choice reports."
     },
@@ -133,9 +134,9 @@
       "checked_at": "2026-11-19T14:15:39Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Florida Election Watch now labels its November 3 returns “Official Election Results”. See the dated state records below for the scope of each certification.",
+      "notes": "Florida Election Watch now labels its November 3 returns \u201cOfficial Election Results\u201d. See the dated state records below for the scope of each certification.",
       "label_seen": "Official Election Results",
-      "visitor_note": "Florida Election Watch now labels its November 3 returns “Official Election Results”. See the dated state records below for the scope of each certification."
+      "visitor_note": "Florida Election Watch now labels its November 3 returns \u201cOfficial Election Results\u201d. See the dated state records below for the scope of each certification."
     },
     {
       "state": "GA",
@@ -251,9 +252,9 @@
       "checked_at": "2026-12-01T03:34:52Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "The linked November 3 statewide returns include U.S. Senate, with separate district and runoff information available through the Secretary of State’s election results portal.",
+      "notes": "The linked November 3 statewide returns include U.S. Senate, with separate district and runoff information available through the Secretary of State\u2019s election results portal.",
       "label_seen": "Official Election Results",
-      "visitor_note": "The linked November 3 statewide returns include U.S. Senate, with separate district and runoff information available through the Secretary of State’s election results portal."
+      "visitor_note": "The linked November 3 statewide returns include U.S. Senate, with separate district and runoff information available through the Secretary of State\u2019s election results portal."
     },
     {
       "state": "ME",
@@ -305,7 +306,7 @@
       "checked_at": "2026-12-11T01:05:00Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "The Department’s directory includes a direct November 2026 general election link. Its November 23 news release confirms the state certification. The separate returns interface did not provide totals during this check.",
+      "notes": "The Department\u2019s directory includes a direct November 2026 general election link. Its November 23 news release confirms the state certification. The separate returns interface did not provide totals during this check.",
       "visitor_note": "Select November General in the 2026 section. The Board of State Canvassers certified the election on November 23."
     },
     {
@@ -331,7 +332,7 @@
       "checked_at": "2026-12-04T22:43:39Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "The Secretary of State’s certified-results index links the signed November 30 certificates and attached full contest totals for the U.S. Senate and all four U.S. House districts.",
+      "notes": "The Secretary of State\u2019s certified-results index links the signed November 30 certificates and attached full contest totals for the U.S. Senate and all four U.S. House districts.",
       "label_seen": "OFFICIAL 2026 GENERAL ELECTION CERTIFIED RESULTS",
       "visitor_note": "Open the signed certificates for the U.S. Senate and all four U.S. House districts."
     },
@@ -345,7 +346,7 @@
       "checked_at": "2026-12-05T09:02:47Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "The Secretary of State’s 2026 portal labels the returns Official Results, as announced by the Board of State Canvassers on December 4.",
+      "notes": "The Secretary of State\u2019s 2026 portal labels the returns Official Results, as announced by the Board of State Canvassers on December 4.",
       "visitor_note": "The Board of State Canvassers announced the official returns on December 4.",
       "label_seen": "Official Results"
     },
@@ -371,9 +372,9 @@
       "checked_at": "2026-12-01T03:34:52Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Open the Board of State Canvassers’ official report for the November 3 election.",
+      "notes": "Open the Board of State Canvassers\u2019 official report for the November 3 election.",
       "label_seen": "OFFICIAL REPORT",
-      "visitor_note": "Open the Board of State Canvassers’ official report for the November 3 election."
+      "visitor_note": "Open the Board of State Canvassers\u2019 official report for the November 3 election."
     },
     {
       "state": "NV",
@@ -435,7 +436,7 @@
       "checked_at": "2026-12-11T01:05:00Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "The Board’s results directory links the certified November 3, 2026 general election workbook.",
+      "notes": "The Board\u2019s results directory links the certified November 3, 2026 general election workbook.",
       "label_seen": "Download the Certified Results from the 2026 General Election.",
       "visitor_note": "Open the 2026 General Election download for the certified workbook."
     },
@@ -462,8 +463,8 @@
       "checked_at": "2026-11-19T14:15:39Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "The Secretary of State links these contest totals in the State Canvassing Board’s November 18 certification announcement.",
-      "visitor_note": "The Secretary of State links these contest totals in the State Canvassing Board’s November 18 certification announcement."
+      "notes": "The Secretary of State links these contest totals in the State Canvassing Board\u2019s November 18 certification announcement.",
+      "visitor_note": "The Secretary of State links these contest totals in the State Canvassing Board\u2019s November 18 certification announcement."
     },
     {
       "state": "OH",
@@ -475,7 +476,7 @@
       "checked_at": "2026-12-05T09:02:47Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "The Secretary of State’s elections page links to the November 3 official results, and the signed statewide canvass is dated December 4.",
+      "notes": "The Secretary of State\u2019s elections page links to the November 3 official results, and the signed statewide canvass is dated December 4.",
       "visitor_note": "The Secretary of State certified the contests listed in the signed statewide canvass on December 4."
     },
     {
@@ -501,7 +502,7 @@
       "checked_at": "2026-12-11T01:05:00Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "The Secretary of State’s December 10 certification release links this official abstract.",
+      "notes": "The Secretary of State\u2019s December 10 certification release links this official abstract.",
       "label_seen": "General Election Abstract of Votes",
       "visitor_note": "Secretary of State Tobias Read certified the November 3 general election on December 10."
     },
@@ -515,7 +516,7 @@
       "checked_at": "2026-12-11T01:05:00Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "The Department of State announced Secretary Al Schmidt’s certification on December 8 and links its official general election returns site.",
+      "notes": "The Department of State announced Secretary Al Schmidt\u2019s certification on December 8 and links its official general election returns site.",
       "visitor_note": "The Department of State confirmed the November 3 general election certification on December 8."
     },
     {
@@ -542,7 +543,7 @@
       "page_kind": "2026_general",
       "pending": false,
       "notes": "State Election Commission results index (HTTP 200, plain fetch at 2026-11-10T17:36:48Z) lists 'Statewide General Election' (enr-scvotes.org/SC/127300/) and, separately, 'Statewide General Election Recount' (enr-scvotes.org/SC/127592/). The index itself is linked because the results host refused automated checks and its contents were not inspected.",
-      "visitor_note": "On the State Election Commission results page, choose “Statewide General Election”; the separate “Statewide General Election Recount” entry is a different listing."
+      "visitor_note": "On the State Election Commission results page, choose \u201cStatewide General Election\u201d; the separate \u201cStatewide General Election Recount\u201d entry is a different listing."
     },
     {
       "state": "SD",
@@ -581,7 +582,7 @@
       "page_kind": "2026_general",
       "pending": false,
       "notes": "The Secretary of State's election data directory directs visitors here for live returns and official canvassed results. The state also hosts an early November 4 snapshot. A state certification date was not verified.",
-      "visitor_note": "Select the November 3, 2026 general election on the Secretary of State’s results portal."
+      "visitor_note": "Select the November 3, 2026 general election on the Secretary of State\u2019s results portal."
     },
     {
       "state": "UT",
