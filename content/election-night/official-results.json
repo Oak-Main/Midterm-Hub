@@ -90,11 +90,12 @@
       "url": "https://ctemspublic.pcctg.net/",
       "requested_url": "https://ctemspublic.pcctg.net/",
       "http_status": 200,
-      "checked_at": "2026-11-10T17:46:46Z",
+      "checked_at": "2026-12-21T18:29:00Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Election Center linked from the Secretary of the State's election results page (portal.ct.gov/sots). Plain headless-browser check at 2026-11-10T17:46:46Z: selecting '11/03/2026 -- November 2026 State Election' shows statewide results with 169 of 169 towns completely reported; the statewide view displays no official/unofficial label, while the election's town data is marked '( *Unofficial Results )' (checked 2026-11-10T17:21:03Z). The host redirects to ctemspublic.tgstg.net.",
-      "visitor_note": "In the Election Center, choose \u201c11/03/2026 -- November 2026 State Election\u201d to see the 2026 results."
+      "notes": "Checked December 21, 2026. The Connecticut public election results portal displays Official Results following the November 25 official canvass.",
+      "visitor_note": "The public reporting portal displays Official Results following the November 25 state canvass.",
+      "label_seen": "Official Results"
     },
     {
       "state": "DE",
@@ -158,23 +159,26 @@
       "url": "https://elections.hawaii.gov/election-results/",
       "requested_url": "https://elections.hawaii.gov/election-results/",
       "http_status": 200,
-      "checked_at": "2026-11-10T17:41:11Z",
+      "checked_at": "2026-12-21T18:29:00Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Plain headless-browser check at 2026-11-10T17:41:11Z: the page names 'General Election November 3, 2026', with 2026 general-election results posted as PDF reports."
+      "notes": "Checked December 21, 2026. The Office of Elections page lists November 3, 2026 general-election Certified Reports (PDF format), last updated November 24, 2026 at 7:37 a.m.",
+      "label_seen": "Certified Reports (PDF format)",
+      "visitor_note": "The Office of Elections publishes Certified Reports for the November 3, 2026 general election, last updated November 24, 2026."
     },
     {
       "state": "ID",
       "name": "Idaho",
       "authority": "Idaho Secretary of State",
-      "url": "https://results.voteidaho.gov/results/public/id/elections/nov2026",
-      "requested_url": "https://results.voteidaho.gov/results/public/id/elections/nov2026",
+      "url": "https://voteidaho.gov/",
+      "requested_url": "https://voteidaho.gov/",
       "http_status": 200,
-      "checked_at": "2026-11-10T17:41:20Z",
+      "checked_at": "2026-12-21T18:29:00Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Plain headless-browser check at 2026-11-10T17:41:20Z: the page names 'General Election - November 3, 2026' and displays the label 'UNOFFICIAL RESULTS', with 2026 general-election results posted.",
-      "label_seen": "UNOFFICIAL RESULTS"
+      "notes": "Checked December 21, 2026. VoteIdaho.gov labels the November 3, 2026 general election results as Official Results and links the post-election audit report.",
+      "label_seen": "Official Results",
+      "visitor_note": "VoteIdaho.gov posts Official Results for the November 3, 2026 general election and the post-election audit report."
     },
     {
       "state": "IL",
@@ -196,10 +200,11 @@
       "url": "https://enr.indianavoters.in.gov/site/index.html",
       "requested_url": "https://enr.indianavoters.in.gov/site/index.html",
       "http_status": 200,
-      "checked_at": "2026-11-10T17:41:30Z",
+      "checked_at": "2026-12-21T18:29:00Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Plain headless-browser check at 2026-11-10T17:41:30Z: the page names 'Indiana Election Results November 3, 2026', with 2026 general-election results posted."
+      "notes": "Checked December 21, 2026. The Indiana Election Division results portal states November 2026 general-election results are final, subject to pending local recounts or special elections.",
+      "visitor_note": "The Election Division portal states November 2026 general-election results are final, subject to pending local recounts or special elections."
     },
     {
       "state": "IA",
@@ -404,13 +409,14 @@
       "state": "NJ",
       "name": "New Jersey",
       "authority": "New Jersey Department of State, Division of Elections",
-      "url": "https://www.nj.gov/state/elections/election-night-results.shtml",
-      "requested_url": "https://www.nj.gov/state/elections/election-night-results.shtml",
+      "url": "https://www.nj.gov/state/elections/election-information-2026.shtml",
+      "requested_url": "https://www.nj.gov/state/elections/election-information-2026.shtml",
       "http_status": 200,
-      "checked_at": "2026-11-02T23:29:54Z",
+      "checked_at": "2026-12-21T18:29:00Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Page is titled 2026 Election Night Results. It states: 'The Division of Elections does not post any official or unofficial results on Election Night. The best source for election night results are the local county websites linked below.' It then lists each county's results site. Statewide certified results are published later by the Division (nj.gov/state/elections/election-results.shtml, also 200)."
+      "notes": "Checked December 21, 2026. The Division of Elections publishes official 2026 general-election PDFs for U.S. Senate, all 12 U.S. House districts, and voter turnout. The Board of State Canvassers noticed a December 2, 2026 meeting to certify results.",
+      "visitor_note": "The Division of Elections publishes official 2026 general-election PDFs for U.S. Senate, all 12 U.S. House districts, and voter turnout."
     },
     {
       "state": "NM",
@@ -563,13 +569,14 @@
       "state": "TN",
       "name": "Tennessee",
       "authority": "Tennessee Secretary of State",
-      "url": "https://elections.tn.gov/categories/governor/offices",
-      "requested_url": "https://elections.tn.gov/",
+      "url": "https://sos.tn.gov/elections/results",
+      "requested_url": "https://sos.tn.gov/elections/results",
       "http_status": 200,
-      "checked_at": "2026-11-02T23:42:58Z",
+      "checked_at": "2026-12-21T18:29:00Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Election Night Reporting Dashboard (redirects to /categories/governor/offices); page nav reads 'November 3, 2026 Election'. This host is the one the TN SOS Aug 6 press release names for election-night results. No results yet."
+      "notes": "Checked December 21, 2026. The Secretary of State publishes November 3, 2026 general-election PDFs by office, county, and precinct dated December 1, 2026. The gubernatorial vote is constitutionally certified by the General Assembly.",
+      "visitor_note": "The Secretary of State publishes November 3, 2026 results PDFs by office, county, and precinct dated December 1, 2026."
     },
     {
       "state": "TX",
@@ -591,11 +598,11 @@
       "url": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026",
       "requested_url": "https://electionresults.utah.gov/results/public/Utah/elections/General11032026",
       "http_status": 200,
-      "checked_at": "2026-11-10T17:35:44Z",
+      "checked_at": "2026-12-21T18:29:00Z",
       "page_kind": "2026_general",
       "pending": false,
-      "notes": "Plain headless-browser check at 2026-11-10T17:35:44Z: the page names '2026 General Election November 3, 2026' and displays the label 'UNOFFICIAL RESULTS', with 2026 general-election results posted. Located via https://electionresults.utah.gov/results/public/Utah.",
-      "label_seen": "UNOFFICIAL RESULTS"
+      "notes": "Checked December 21, 2026. The Utah State Board of Canvassers met November 23, 2026 and voted unanimously to certify the 2026 General Election results (Utah State Code 20A-4-306(1)).",
+      "visitor_note": "The State Board of Canvassers voted unanimously to certify the 2026 General Election results on November 23, 2026."
     },
     {
       "state": "VT",
