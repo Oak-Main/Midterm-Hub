@@ -38,3 +38,20 @@ test('Miami-Dade state primaries include ballot tracking and retain the separate
   assert.match(note, /track your ballot/);
   assert.match(note, /<li><strong>Cutler Bay Council Seat 2:/);
 });
+
+test('Florida separates current ID rules from the scheduled January 1 change without telling every voter to re-register', { skip }, () => {
+  const html = readFileSync(new URL('states/fl/index.html', out), 'utf8');
+  const note = section('fl', 'florida-voter-rules-january-2027');
+  assert.match(note, /Current rules apply through/);
+  assert.match(note, /scheduled to change <time datetime="2027-01-01">/i);
+  assert.match(note, /No longer accepted:<\/strong> student IDs, debit or credit cards/);
+  assert.match(note, /does not require current voters to register again/);
+  assert.match(note, /show photo ID, not separate proof of citizenship/);
+  assert.match(note, /Court challenges are pending/);
+  assert.match(note, /no order blocking the January 1 changes/);
+  assert.match(note, /rel1796927192176692/);
+  const january = html.indexOf('id="miami-dade-january-26-special-elections"');
+  const rules = html.indexOf('id="florida-voter-rules-january-2027"');
+  const archive = html.indexOf('Florida · November 3, 2026');
+  assert.ok(january >= 0 && rules > january && archive > rules, 'the note sits between the January elections and the 2026 archive');
+});

@@ -22,6 +22,7 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
     {guide.state === 'AR' && <RefreshContent html={refreshHtml('local/arkansas-senate-district-18.html')} />}
     {guide.state === 'IA' && <RefreshContent html={refreshHtml('local/iowa-senate-district-11.html')} />}
     {guide.state === 'FL' && <RefreshContent html={refreshHtml('local/miami-dade-january-26-special-elections.html')} />}
+    {guide.state === 'FL' && <RefreshContent html={refreshHtml('local/florida-voter-rules-january-2027.html')} />}
     {guide.state === 'MS' && <RefreshContent html={refreshHtml('local/mississippi-senate-district-34.html')} />}
     {guide.state === 'LA' ? (
       <section className="mt-5 max-w-3xl" aria-labelledby="louisiana-december-heading">
