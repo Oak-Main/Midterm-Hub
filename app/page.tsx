@@ -16,9 +16,9 @@ import { ElectionDayFaq, homeFaqSchemaItems } from '@/components/election-day-fa
 // counting to post_election (docs/RESULTS-NIGHT.md, flip 3).
 const beforeCloseLead = 'Election Day is Tuesday, November 3, 2026. Polls close starting 6 PM ET tonight — live results begin ~8 PM ET.';
 // Facts: last verified close 12:00 a.m. ET Nov 4 (content/election-night/poll-close-2026.json); official results links (official-results.json); this site reports no counts or calls. Worded to hold for both counting and post_election.
-const afterCloseLead = 'Election Day was Tuesday, November 3. The last verified poll close was midnight ET on November 4; final closing times in New Hampshire, North Dakota and western Alaska were not independently verified. Find each state’s official results page here. Selected state guides show dated, unofficial counts. Midterm Watch calls no races.';
+const afterCloseLead = 'Election Day was Tuesday, November 3. The last verified poll close was midnight ET on November 4; final closing times in New Hampshire, North Dakota and western Alaska were not independently verified. Find each state’s official results page here. House, Senate and governor pages name the winner where certified state totals are on file. Midterm Watch makes no calls of its own.';
 // Meta description for the same states, kept under the 160-character snippet budget (tests/test_site_regressions.py).
-const afterCloseDescription = 'Election Day was Nov 3; last verified poll close midnight ET Nov 4 (NH, ND, western Alaska unverified). Official results links — no vote counts, no race calls.';
+const afterCloseDescription = 'Election Day was Nov 3; last verified poll close midnight ET Nov 4 (NH, ND, western Alaska unverified). Official results links — certified winners where on file.';
 const leadSentence: Record<EditionState, string> = { awaiting_polls: beforeCloseLead, election_day: beforeCloseLead, counting: afterCloseLead, post_election: afterCloseLead };
 const lead = leadSentence[electionStatus.edition_state];
 
@@ -69,7 +69,7 @@ export default function Home() {
             {' '}Track all 435 House races, compare election forecasts, and find the voting rules that apply to your state and method.
           </p><div className="max-w-lg"><StateSelector /></div>
           <nav aria-label="Election coverage" className="flex flex-wrap gap-5 font-bold"><Link className="editorial-link" href="/house/">House</Link><Link className="editorial-link" href="/senate/">Senate</Link><Link className="editorial-link" href="/governors/">Governors</Link><Link className="editorial-link" href="/down-ballot/">Down-ballot</Link><Link className="editorial-link" href="/results/">Results</Link></nav>
-          <p className="font-mono text-xs text-muted-foreground">Last updated: 2026-12-14 · Post-runoff status ahead of the January 3, 2027 convening of the 120th U.S. Congress.</p>
+          <p className="font-mono text-xs text-muted-foreground">Last updated: 2026-12-24 · Post-runoff status ahead of the January 3, 2027 convening of the 120th U.S. Congress.</p>
         </div></div>
         <RunoffDesk editionState={electionStatus.edition_state} mastheadCaption={mastheadCaption} />
       </div>
@@ -150,7 +150,7 @@ export default function Home() {
     <section id="when-to-use-midterm-watch" className="mx-auto max-w-7xl border-t px-5 py-14 lg:px-8">
       <div className="rule-label">Scope &amp; official boundaries</div>
       <h2 className="mt-3 font-serif text-4xl font-bold">When to use Midterm Watch vs. your state election office</h2>
-      <p className="mt-3 max-w-3xl text-muted-foreground">Midterm Watch operates as a non-partisan, source-linked research directory published by Oak and Main Developers LLC with zero sponsorships, zero political PAC funding, and zero personal data collection. Official state and county election authorities remain the sole binding source for personal voter records, live vote counts, and certified election certificates.</p>
+      <p className="mt-3 max-w-3xl text-muted-foreground">Midterm Watch operates as a non-partisan, source-linked research directory published by Oak and Main Developers LLC with no sponsorships and no political PAC funding. It never asks for personal or voter information; the <Link className="editorial-link" href="/privacy/">privacy policy</Link> explains how page visits are counted. Official state and county election authorities remain the sole binding source for personal voter records, live vote counts, and certified election certificates.</p>
       <div className="mt-8 grid gap-5 md:grid-cols-2">
         <div className="border bg-card p-6">
           <h3 className="font-serif text-2xl font-bold">Use MidtermWatch.com if...</h3>

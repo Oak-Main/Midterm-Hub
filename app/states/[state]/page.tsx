@@ -7,10 +7,14 @@ import { ElectionCard } from '@/components/election-card';
 import { RunoffRegistration } from '@/components/runoff-registration';
 import { EditionNote } from '@/components/edition-note';
 import { RefreshContent } from '@/components/refresh-content';
+import { LocalNotice } from '@/components/local-notice';
+import { noticesFor } from '@/lib/local-notices';
 import { BreadcrumbData } from '@/components/structured-data';
 import { forState, states } from '@/lib/data';
-import { guideFor, pageMetadata, refreshHtml } from '@/lib/refresh';
+import { guideFor, pageMetadata, refreshHtml, stateGuideHtml } from '@/lib/refresh';
 import { ElectionDayFaq } from '@/components/election-day-faq';
+// Eastern date of the build. It can only end a notice, never extend one.
+const builtOn = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
 export const dynamicParams = false;
 export function generateStaticParams() { return states.map(([state]) => ({ state: state.toLowerCase() })); }
 export async function generateMetadata({ params }: { params: Promise<{ state: string }> }): Promise<Metadata> { const { state } = await params; const guide = guideFor(state); if (!guide) return { title: 'State not found' }; const general = forState(guide.state).some(row => row.election_type === 'general' && row.election_date === '2026-11-03'); const description = december15Special(guide.state)?.description ?? (guide.state === 'LA' ? 'Louisiana’s December 12, 2026 election: absentee ballot receipt deadline, parish and sample-ballot lookup, poll hours and November 3 archive.' : general ? `${guide.name}'s 2026 general election was Tuesday, November 3, 2026. Archived registration, mail-ballot and early-voting deadlines, poll hours and the official results page.` : `${guide.name}'s November 3 election: registration by method, ballot applications and returns, early voting and poll hours.`); return { twitter: { card: 'summary_large_image' as const }, ...pageMetadata(`${guide.name} 2026 Election Results, Dates & Poll Hours`, description, `/states/${state.toLowerCase()}/`) }; }
@@ -21,8 +25,7 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
   return <article className="mx-auto max-w-7xl px-5 py-14 lg:px-8"><BreadcrumbData name={guide.name} path={`/states/${state}/`} parent={{ name: 'States', path: '/states/' }} /><nav className="rule-label" aria-label="Breadcrumb"><Link href="/states/">States</Link> / {guide.state}</nav><h1 className="mt-5 font-serif text-5xl font-bold">{guide.name} voting guide</h1>
     {guide.state === 'AR' && <RefreshContent html={refreshHtml('local/arkansas-senate-district-18.html')} />}
     {guide.state === 'IA' && <RefreshContent html={refreshHtml('local/iowa-senate-district-11.html')} />}
-    {guide.state === 'FL' && <RefreshContent html={refreshHtml('local/miami-dade-january-26-special-elections.html')} />}
-    {guide.state === 'FL' && <RefreshContent html={refreshHtml('local/florida-voter-rules-january-2027.html')} />}
+    {noticesFor(guide.state).map(notice => <LocalNotice key={notice.file} notice={notice} html={refreshHtml(notice.file)} builtOn={builtOn} />)}
     {guide.state === 'MS' && <RefreshContent html={refreshHtml('local/mississippi-senate-district-34.html')} />}
     {guide.state === 'LA' ? (
       <section className="mt-5 max-w-3xl" aria-labelledby="louisiana-december-heading">
@@ -36,12 +39,12 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
             <tbody>{race.choices.map(choice => <tr key={choice.name}><td>{choice.name}</td><td className="text-right tabular-nums">{choice.votes.toLocaleString('en-US')}</td><td className="text-right tabular-nums">{Math.round(choice.votes / race.choices.reduce((sum, item) => sum + item.votes, 0) * 100)}%</td></tr>)}</tbody>
           </table>)}
         </div>
-        <p className="mt-4 text-lg"><strong>Absentee ballot receipt deadline: Friday, December 11 at <time dateTime="2026-12-11T16:30:00-06:00">4:30 p.m. CT / 2:30 p.m. PT</time>.</strong> For most absentee voters, the parish registrar must receive the completed ballot by that time. Military, overseas and hospitalized voters have separate receipt deadlines.</p>
-        <p className="mt-4">Voting is limited to precincts with a contest. Polls in those precincts are open from 7 a.m. to 8 p.m. CT. Check the ballot for your parish, ward and precinct before heading to the polls.</p>
-        <p className="mt-4">The Secretary of State&rsquo;s <a className="editorial-link" href="https://voterportal.sos.la.gov/candidateinquiry">candidate inquiry</a> lists these contests: U.S. Representative runoffs in the 5th and 6th Congressional Districts; a special primary for State Senator, 14th Senatorial District (East Baton Rouge); district judge races in the 12th, 18th, 22nd, 27th and 30th Judicial District Courts; district attorney races in the 2nd and 31st Judicial District Courts; and City of Shreveport contests for mayor, City Court judge and District F council.</p>
+        <p className="mt-4 text-lg"><strong>The absentee ballot receipt deadline was Friday, December 11 at <time dateTime="2026-12-11T16:30:00-06:00">4:30 p.m. CT / 2:30 p.m. PT</time>.</strong> For most absentee voters, the parish registrar had to receive the completed ballot by that time. Military, overseas and hospitalized voters had separate receipt deadlines.</p>
+        <p className="mt-4">Voting has ended. It was limited to precincts with a contest, where polls were open from 7 a.m. to 8 p.m. CT.</p>
+        <p className="mt-4">The Secretary of State&rsquo;s <a className="editorial-link" href="https://voterportal.sos.la.gov/candidateinquiry">candidate inquiry</a> listed these contests: U.S. Representative runoffs in the 5th and 6th Congressional Districts; a special primary for State Senator, 14th Senatorial District (East Baton Rouge); district judge races in the 12th, 18th, 22nd, 27th and 30th Judicial District Courts; district attorney races in the 2nd and 31st Judicial District Courts; and City of Shreveport contests for mayor, City Court judge and District F council.</p>
         <ul className="my-5 flex flex-wrap gap-x-5 gap-y-2">
-          <li><a className="editorial-link" href="https://voterportal.sos.la.gov/Home/ParishLogin">Look up your parish</a></li>
-          <li><a className="editorial-link" href="https://voterportal.sos.la.gov/sampleballot">Check your sample ballot</a></li>
+          <li><a className="editorial-link" href="https://voterportal.sos.la.gov/Home/ParishLogin">Parish lookup</a></li>
+          <li><a className="editorial-link" href="https://voterportal.sos.la.gov/sampleballot">Sample ballot lookup</a></li>
           <li><a className="editorial-link" href="https://www.sos.la.gov/media/x2jfrc1e/louisiana-election-quick-facts.pdf">Official parish list and deadline exceptions</a></li>
           <li><a className="editorial-link" href="https://www.sos.la.gov/elections-voting/election-dates">Official election dates and instructions</a></li>
           <li><a className="editorial-link" href="https://voterportal.sos.la.gov/Graphical">Official December 12 results</a></li>
@@ -62,10 +65,10 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
         <EditionNote />
         <p className="my-5"><a className="editorial-link" href={guide.official_url} target="_blank" rel="noopener noreferrer">{special ? 'Election authority website' : 'Official 2026 election calendar (PDF)'}</a></p>
         <p className="my-5"><Link className="editorial-link" href={`/results/${state}/`}>November 3 results and poll-closing record →</Link></p>
-        <RefreshContent html={refreshHtml(`states/${state}.html`)} />
+        <RefreshContent html={stateGuideHtml(state)} />
         <ElectionDayFaq state={state} />
       </details>
     ) : <>
-      <RefreshContent html={refreshHtml(`states/${state}.html`)} />{['GA', 'MS'].includes(guide.state) && <section className="mt-10"><h2 className="font-serif text-3xl font-bold">Conditional runoff</h2><RunoffRegistration state={guide.state} /><RefreshContent html={refreshHtml(`runoffs/${state}.html`)} /></section>}<ElectionDayFaq state={state} />
+      <RefreshContent html={stateGuideHtml(state)} />{['GA', 'MS'].includes(guide.state) && <section className="mt-10"><h2 className="font-serif text-3xl font-bold">Conditional runoff</h2><RunoffRegistration state={guide.state} /><RefreshContent html={refreshHtml(`runoffs/${state}.html`)} /></section>}<ElectionDayFaq state={state} />
     </>}{archive.length > 0 && <details className="mt-12 border-t pt-6"><summary className="cursor-pointer font-bold">Historical calendar records · original source-check dates retained</summary><p className="my-5 text-sm text-muted-foreground">These archived records concern earlier elections and are not current registration instructions.</p><div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">{archive.map(row => <ElectionCard key={row.id} election={row} />)}</div></details>}</article>;
 }

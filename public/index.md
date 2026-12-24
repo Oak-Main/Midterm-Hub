@@ -3,8 +3,8 @@ title: "Every race. Every deadline. Follow the sources."
 canonical_url: "https://midtermwatch.com/"
 route: "/"
 article_id: "midterm-watch-home"
-last_updated: "2026-12-14"
-content_sha256: "7b4d8021f6705cbce63a3174ee45631cd44268771d264db14dcbef692b295e33"
+last_updated: "2026-12-24"
+content_sha256: "36bc196fa122669a61cbb343689daa646947fb3bd60671a448f2e903cba1492d"
 description: "Louisiana voted Dec. 12; the Secretary of State posts the official results. Under the 20th Amendment, the 120th Congress begins at noon on Jan. 3, 2027."
 ---
 The 2026 midterms · after the Louisiana runoffs
@@ -13,7 +13,7 @@ The 2026 midterms · after the Louisiana runoffs
 
 Next: under the 20th Amendment , the 120th Congress begins at noon on Sunday, January 3, 2027, unless Congress sets a different day by law. Louisiana’s December 12 election included U.S. House runoffs in the 5th and 6th Congressional Districts; the Secretary of State posts the official results . Track all 435 House races, compare election forecasts, and find the voting rules that apply to your state and method.
 
-Last updated: 2026-12-14 · Post-runoff status ahead of the January 3, 2027 convening of the 120th U.S. Congress.
+Last updated: 2026-12-24 · Post-runoff status ahead of the January 3, 2027 convening of the 120th U.S. Congress.
 
 After Election Day · November 3
 
@@ -26,7 +26,7 @@ After Election Day · November 3
 
 ## Election Day results · November 3, 2026
 
-Election Day was Tuesday, November 3. The last verified poll close was midnight ET on November 4; final closing times in New Hampshire, North Dakota and western Alaska were not independently verified. Find each state’s official results page here. Selected state guides show dated, unofficial counts. Midterm Watch calls no races.
+Election Day was Tuesday, November 3. The last verified poll close was midnight ET on November 4; final closing times in New Hampshire, North Dakota and western Alaska were not independently verified. Find each state’s official results page here. House, Senate and governor pages name the winner where certified state totals are on file. Midterm Watch makes no calls of its own.
 
 First closes: Indiana and Kentucky at 6 PM ET; the last verified close is midnight ET (Alaska and Hawaii). This site links each state’s official results page. Results status and poll-closing times →
 
@@ -96,11 +96,11 @@ Polls close in waves from 6 PM ET (Indiana and Kentucky) to midnight ET (Alaska 
 
 ### Where are 2026 results?
 
-Each state’s election authority posts official results. Selected state guides show dated, unofficial counts. Midterm Watch calls no races. Results status for all 50 states and DC →
+Each state’s election authority posts official results. House, Senate and governor pages here name the winner where certified state totals are on file. Midterm Watch makes no calls of its own. Results status for all 50 states and DC →
 
 ## When to use Midterm Watch vs. your state election office
 
-Midterm Watch operates as a non-partisan, source-linked research directory published by Oak and Main Developers LLC with zero sponsorships, zero political PAC funding, and zero personal data collection. Official state and county election authorities remain the sole binding source for personal voter records, live vote counts, and certified election certificates.
+Midterm Watch operates as a non-partisan, source-linked research directory published by Oak and Main Developers LLC with no sponsorships and no political PAC funding. It never asks for personal or voter information; the privacy policy explains how page visits are counted. Official state and county election authorities remain the sole binding source for personal voter records, live vote counts, and certified election certificates.
 
 ### Use MidtermWatch.com if...
 

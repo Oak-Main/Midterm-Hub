@@ -1,5 +1,11 @@
 # Results night runbook, November 3–4, 2026
 
+> Since December 24, 2026, House, Senate and governor pages name a winner where a
+> state certification with vote totals is on file (`lib/certified-results.ts`).
+> Certified records go in `content/election-night/official-updates.json`; a new
+> Senate or governor record also needs its candidates in `statewide-candidates.json`.
+> Everything below is the election-night plan as it stood in November.
+
 Operator: Kevyn. This site never calls a race and carries no vote counts. On
 election night it shows poll-closing times where verified, election-office
 fallbacks elsewhere, a link to each

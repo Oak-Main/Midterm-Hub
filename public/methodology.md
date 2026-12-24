@@ -3,15 +3,15 @@ title: "Evidence before certainty."
 canonical_url: "https://midtermwatch.com/methodology/"
 route: "/methodology/"
 article_id: "election-research-methodology"
-last_updated: "2026-12-14"
-content_sha256: "2801d4a6f11e6ec3672f2be402700821d422c25460b291b0ec48bb986ce7f412"
+last_updated: "2026-12-24"
+content_sha256: "41d7ed8da3b92d07d71cb491e635cb78d042773db2a293e9806525f5d1468a14"
 description: "How Midterm Watch separates voting facts, polling, attributed forecasts, editorial comparisons and election results."
 ---
 Standards desk
 
 # Evidence before certainty.
 
-Last updated: 2026-12-14 · Evidence rules, forecast attribution, and certification hierarchy for the 2026 U.S. midterms.
+Last updated: 2026-12-24 · Evidence rules, forecast attribution, and certification hierarchy for the 2026 U.S. midterms.
 
 Midterm Watch separates official voting statutes, original polling surveys, attributed pre-election forecasts, editorial comparison labels, and certified state election returns into distinct provenance layers. Every claim retains its actual retrieval date and primary source link so dated forecasts are never confused with official post-election results or congressional certification.
 
@@ -67,7 +67,7 @@ Midterm Watch distinguishes five evidentiary stages between pre-election modelin
 | Pre-election forecast | Named forecast publisher with retrieval date | Historical probabilistic estimate only; never an election result or race call. |
 | Election-night unofficial tally | State or county election results portal | Preliminary reported returns subject to provisional, absentee, and canvass updates. |
 | Amended return or recount | County clerk, canvassing board, or Secretary of State report | Documents local reporting-unit corrections or recount adjustments; not statewide certification. |
-| Certified state abstract | State Canvassing Board or Secretary of State certification | Establishes official state-level results on the state’s statutory canvass schedule. |
+| Certified state abstract | State Canvassing Board or Secretary of State certification | Establishes official state-level results on the state’s statutory canvass schedule. The only evidence from which a race page here names a winner. |
 | Congressional credentials | Signed Certificate of Election ( House Clerk / Senate Secretary ) | Required for seating and oath of office when the 120th Congress convenes Jan. 3, 2027. |
 
 ## When to use this methodology vs. legal authority guidance

@@ -1,0 +1,698 @@
+{
+ "note": "Full names and parties for the statewide candidates in official-updates.json. Votes and certification always come from official-updates.json; this file never supplies a total or a winner. For governor, name is the candidate for governor. A null party was not confirmed.",
+ "party_sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections",
+   "checked_at": "2026-12-24"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/2026_United_States_gubernatorial_elections",
+   "checked_at": "2026-12-24"
+  }
+ ],
+ "governor_notes": {
+  "AL": "The State Canvassing Board’s certified returns are the record here. The document does not record a separate declaration by the Legislature."
+ },
+ "senate": {
+  "WY": [
+   {
+    "record_name": "Hageman",
+    "name": "Harriet Hageman",
+    "party": "R"
+   },
+   {
+    "record_name": "Byrd",
+    "name": "James Byrd",
+    "party": "D"
+   }
+  ],
+  "SC": [
+   {
+    "record_name": "Andrews",
+    "name": "Annie Andrews",
+    "party": "D"
+   },
+   {
+    "record_name": "Graham",
+    "name": "Darline Graham",
+    "party": "R"
+   },
+   {
+    "record_name": "Whitener",
+    "name": "Kasie Whitener",
+    "party": "Libertarian"
+   },
+   {
+    "record_name": "Hackett",
+    "name": "Mark Hackett",
+    "party": "Constitution"
+   }
+  ],
+  "OK": [
+   {
+    "record_name": "Hern",
+    "name": "Kevin Hern",
+    "party": "R"
+   },
+   {
+    "record_name": "Thomas",
+    "name": "N'Kiyla Jasmine Thomas",
+    "party": "D"
+   },
+   {
+    "record_name": "White",
+    "name": "Sevier White",
+    "party": "Libertarian"
+   },
+   {
+    "record_name": "Meinhardt",
+    "name": "Ron Meinhardt",
+    "party": "Independent"
+   },
+   {
+    "record_name": "Stinnett",
+    "name": "Curtis Stinnett",
+    "party": "Independent"
+   }
+  ],
+  "SD": [
+   {
+    "record_name": "Rounds",
+    "name": "Mike Rounds",
+    "party": "R"
+   },
+   {
+    "record_name": "Bengs",
+    "name": "Brian L. Bengs",
+    "party": "Independent"
+   }
+  ],
+  "DE": [
+   {
+    "record_name": "Coons",
+    "name": "Chris Coons",
+    "party": "D"
+   },
+   {
+    "record_name": "Katz",
+    "name": "Michael Katz",
+    "party": "R"
+   }
+  ],
+  "FL": [
+   {
+    "record_name": "Ashley Moody",
+    "name": "Ashley Moody",
+    "party": "R"
+   },
+   {
+    "record_name": "Angie Nixon",
+    "name": "Angie Nixon",
+    "party": "D"
+   },
+   {
+    "record_name": "Neil J. Gillespie",
+    "name": "Neil J. Gillespie",
+    "party": "Independent"
+   }
+  ],
+  "AL": [
+   {
+    "record_name": "Barry Moore",
+    "name": "Barry Moore",
+    "party": "R"
+   },
+   {
+    "record_name": "Everett Wess",
+    "name": "Everett Wess",
+    "party": "D"
+   }
+  ],
+  "AK": [
+   {
+    "record_name": "Gerald L. Heikes",
+    "name": "Gerald L. Heikes",
+    "party": "R"
+   },
+   {
+    "record_name": "Mary Peltola",
+    "name": "Mary Peltola",
+    "party": "D"
+   },
+   {
+    "record_name": "Daniel J. Sullivan Jr.",
+    "name": "Daniel J. Sullivan Jr.",
+    "party": "R"
+   },
+   {
+    "record_name": "Dan S. Sullivan",
+    "name": "Dan S. Sullivan",
+    "party": "R"
+   }
+  ],
+  "CO": [
+   {
+    "record_name": "John Hickenlooper",
+    "name": "John Hickenlooper",
+    "party": "D"
+   },
+   {
+    "record_name": "Mark Baisley",
+    "name": "Mark Baisley",
+    "party": "R"
+   }
+  ],
+  "IA": [
+   {
+    "record_name": "Josh Turek",
+    "name": "Josh Turek",
+    "party": "D"
+   },
+   {
+    "record_name": "Ashley Hinson",
+    "name": "Ashley Hinson",
+    "party": "R"
+   }
+  ],
+  "NE": [
+   {
+    "record_name": "Pete Ricketts",
+    "name": "Pete Ricketts",
+    "party": "R"
+   },
+   {
+    "record_name": "Dan Osborn",
+    "name": "Dan Osborn",
+    "party": "Independent"
+   }
+  ],
+  "NM": [
+   {
+    "record_name": "Ben Ray Luján",
+    "name": "Ben Ray Luján",
+    "party": "D"
+   },
+   {
+    "record_name": "Larry E. Marker",
+    "name": "Larry E. Marker",
+    "party": "R"
+   }
+  ],
+  "KS": [
+   {
+    "record_name": "Adam Hamilton",
+    "name": "Adam Hamilton",
+    "party": "D"
+   },
+   {
+    "record_name": "Roger Marshall",
+    "name": "Roger Marshall",
+    "party": "R"
+   },
+   {
+    "record_name": "David C Graham",
+    "name": "David C Graham",
+    "party": "Libertarian"
+   }
+  ],
+  "MS": [
+   {
+    "record_name": "Scott Colom",
+    "name": "Scott Colom",
+    "party": "D"
+   },
+   {
+    "record_name": "Cindy Hyde-Smith",
+    "name": "Cindy Hyde-Smith",
+    "party": "R"
+   },
+   {
+    "record_name": "Ty Pinkins",
+    "name": "Ty Pinkins",
+    "party": "Independent"
+   }
+  ],
+  "MA": [
+   {
+    "record_name": "Edward J. Markey",
+    "name": "Edward J. Markey",
+    "party": "D"
+   },
+   {
+    "record_name": "John Deaton",
+    "name": "John Deaton",
+    "party": "R"
+   },
+   {
+    "record_name": "Shiva Ayyadurai",
+    "name": "Shiva Ayyadurai",
+    "party": "Independent"
+   },
+   {
+    "record_name": "Joe Tache",
+    "name": "Joe Tache",
+    "party": "Party for Socialism and Liberation"
+   }
+  ],
+  "OH": [
+   {
+    "record_name": "Sherrod Brown",
+    "name": "Sherrod Brown",
+    "party": "D"
+   },
+   {
+    "record_name": "Jon Husted",
+    "name": "Jon Husted",
+    "party": "R"
+   },
+   {
+    "record_name": "William B. Redpath",
+    "name": "William B. Redpath",
+    "party": "Libertarian"
+   },
+   {
+    "record_name": "Greg Levy",
+    "name": "Greg Levy",
+    "party": "Independent"
+   }
+  ],
+  "IL": [
+   {
+    "record_name": "Juliana Stratton",
+    "name": "Juliana Stratton",
+    "party": "D"
+   },
+   {
+    "record_name": "Don Tracy",
+    "name": "Don Tracy",
+    "party": "R"
+   },
+   {
+    "record_name": "Whitfield Harrington Jr",
+    "name": "Whitfield Harrington Jr",
+    "party": "Independent"
+   }
+  ],
+  "NC": [
+   {
+    "record_name": "Roy Cooper",
+    "name": "Roy Cooper",
+    "party": "D"
+   },
+   {
+    "record_name": "Michael Whatley",
+    "name": "Michael Whatley",
+    "party": "R"
+   },
+   {
+    "record_name": "Shannon W. Bray",
+    "name": "Shannon W. Bray",
+    "party": "Libertarian"
+   },
+   {
+    "record_name": "Michael Dublin",
+    "name": "Michael Dublin",
+    "party": "Green"
+   }
+  ],
+  "OR": [
+   {
+    "record_name": "Jeff Merkley",
+    "name": "Jeff Merkley",
+    "party": "D"
+   },
+   {
+    "record_name": "David Brock Smith",
+    "name": "David Brock Smith",
+    "party": "R"
+   },
+   {
+    "record_name": "Chris Henry",
+    "name": "Chris Henry",
+    "party": "Progressive"
+   },
+   {
+    "record_name": "Gary Lyndon Dye",
+    "name": "Gary Lyndon Dye",
+    "party": "Libertarian"
+   }
+  ]
+ },
+ "governors": {
+  "WY": [
+   {
+    "record_name": "Barlow",
+    "name": "Eric Barlow",
+    "party": "R"
+   },
+   {
+    "record_name": "Casner",
+    "name": "Kenneth R. Casner",
+    "party": "D"
+   },
+   {
+    "record_name": "Bextel",
+    "name": "Rebecca Bextel",
+    "party": null
+   }
+  ],
+  "SC": [
+   {
+    "record_name": "Wilson / Reichenbach",
+    "name": "Alan Wilson",
+    "party": "R"
+   },
+   {
+    "record_name": "Johnson / Skardon",
+    "name": "Jermaine Johnson",
+    "party": "D"
+   },
+   {
+    "record_name": "Addison / Brewer",
+    "name": "Michael Addison",
+    "party": "United Citizens"
+   },
+   {
+    "record_name": "Hakim / Karr",
+    "name": "Walid Hakim",
+    "party": "Green"
+   }
+  ],
+  "OK": [
+   {
+    "record_name": "Mazzei",
+    "name": "Mike Mazzei",
+    "party": "R"
+   },
+   {
+    "record_name": "Munson",
+    "name": "Cyndi Munson",
+    "party": "D"
+   },
+   {
+    "record_name": "Bush",
+    "name": "Orlando Lynn Bush",
+    "party": "Independent"
+   },
+   {
+    "record_name": "Brooks",
+    "name": "Robert E. Brooks Sr.",
+    "party": "Independent"
+   },
+   {
+    "record_name": "Griffin",
+    "name": "Jerry Griffin",
+    "party": "Independent"
+   }
+  ],
+  "VT": [
+   {
+    "record_name": "Scott",
+    "name": "Phil Scott",
+    "party": "R"
+   },
+   {
+    "record_name": "Janoo",
+    "name": "Amanda Janoo",
+    "party": "D"
+   },
+   {
+    "record_name": "Goodband",
+    "name": "June Goodband",
+    "party": "Green Mountain"
+   },
+   {
+    "record_name": "Judd",
+    "name": "Brian Judd",
+    "party": "Independent"
+   },
+   {
+    "record_name": "Roy",
+    "name": "Dean Roy",
+    "party": "Freedom and Unity"
+   }
+  ],
+  "SD": [
+   {
+    "record_name": "Rhoden / Venhuizen",
+    "name": "Larry Rhoden",
+    "party": "R"
+   },
+   {
+    "record_name": "Ahlers / McCleerey",
+    "name": "Dan Ahlers",
+    "party": "D"
+   }
+  ],
+  "FL": [
+   {
+    "record_name": "Byron Donalds and Bryan Avila",
+    "name": "Byron Donalds",
+    "party": "R"
+   },
+   {
+    "record_name": "David Jolly and Gwen Graham",
+    "name": "David Jolly",
+    "party": "D"
+   },
+   {
+    "record_name": "Scott Eckhard Jewett and Nicole Skelly",
+    "name": "Scott Eckhard Jewett",
+    "party": "Libertarian"
+   },
+   {
+    "record_name": "Charles Burkett and Ruben A. Coto",
+    "name": "Charles Burkett",
+    "party": "Independent"
+   },
+   {
+    "record_name": "Frank J. Russo and Rachel Rodriguez",
+    "name": "Frank J. Russo",
+    "party": "Independent"
+   },
+   {
+    "record_name": "Moliere \"Moe\" Dimanche and Benjiman Rojas",
+    "name": "Moliere \"Moe\" Dimanche",
+    "party": "Independent"
+   },
+   {
+    "record_name": "Dean Ocean Abrams and Joe Van Vactor",
+    "name": "Dean Ocean Abrams",
+    "party": "Independent"
+   },
+   {
+    "record_name": "Jeffrey Peter \"Dr. Jeff\" Datto and Juan Santana",
+    "name": "Jeffrey Peter \"Dr. Jeff\" Datto",
+    "party": "Independent"
+   },
+   {
+    "record_name": "Kathy Anderson and Daniel Nokovich",
+    "name": "Kathy Anderson",
+    "party": null
+   },
+   {
+    "record_name": "Erik Morris and LeRoy Alaways",
+    "name": "Erik Morris",
+    "party": null
+   }
+  ],
+  "AL": [
+   {
+    "record_name": "Tommy Tuberville",
+    "name": "Tommy Tuberville",
+    "party": "R"
+   },
+   {
+    "record_name": "Doug Jones",
+    "name": "Doug Jones",
+    "party": "D"
+   }
+  ],
+  "AK": [
+   {
+    "record_name": "Bronson/Church",
+    "name": "Dave Bronson",
+    "party": "R"
+   },
+   {
+    "record_name": "Kreiss-Tomkins/Johnson",
+    "name": "Jonathan Kreiss-Tomkins",
+    "party": "D"
+   },
+   {
+    "record_name": "Taylor/English",
+    "name": "Treg Taylor",
+    "party": "R"
+   },
+   {
+    "record_name": "Wilson/Shower",
+    "name": "Bernadette Wilson",
+    "party": "R"
+   }
+  ],
+  "AZ": [
+   {
+    "record_name": "Katie Hobbs / John Giles",
+    "name": "Katie Hobbs",
+    "party": "D"
+   },
+   {
+    "record_name": "Andy Biggs / Sine Kerr",
+    "name": "Andy Biggs",
+    "party": "R"
+   }
+  ],
+  "CO": [
+   {
+    "record_name": "Phil Weiser / Lesley Dahlkemper",
+    "name": "Phil Weiser",
+    "party": "D"
+   },
+   {
+    "record_name": "Victor Marx / George Washington Markert",
+    "name": "Victor Marx",
+    "party": "R"
+   }
+  ],
+  "NE": [
+   {
+    "record_name": "Jim Pillen / Joe Kelly",
+    "name": "Jim Pillen",
+    "party": "R"
+   },
+   {
+    "record_name": "Lynne Walz / Ben Steffen",
+    "name": "Lynne Walz",
+    "party": "D"
+   }
+  ],
+  "NM": [
+   {
+    "record_name": "Deb Haaland / Stephanie Garcia Richard",
+    "name": "Deb Haaland",
+    "party": "D"
+   },
+   {
+    "record_name": "Greggory D. Hull / David M. Gallegos",
+    "name": "Greggory D. Hull",
+    "party": "R"
+   }
+  ],
+  "KS": [
+   {
+    "record_name": "Cindy Holscher / KC Ohaebosim",
+    "name": "Cindy Holscher",
+    "party": "D"
+   },
+   {
+    "record_name": "Ty Masterson / Jeffrey Klemp",
+    "name": "Ty Masterson",
+    "party": "R"
+   }
+  ],
+  "MD": [
+   {
+    "record_name": "Wes Moore and Aruna Miller",
+    "name": "Wes Moore",
+    "party": "D"
+   },
+   {
+    "record_name": "Dan Cox and Rob Krop",
+    "name": "Dan Cox",
+    "party": "R"
+   }
+  ],
+  "MA": [
+   {
+    "record_name": "Healey and Driscoll",
+    "name": "Maura Healey",
+    "party": "D"
+   },
+   {
+    "record_name": "Minogue and Oliver",
+    "name": "Mike Minogue",
+    "party": "R"
+   },
+   {
+    "record_name": "James and Kittredge",
+    "name": "Andrea James",
+    "party": "Independent"
+   }
+  ],
+  "OH": [
+   {
+    "record_name": "Amy Acton and David Pepper",
+    "name": "Amy Acton",
+    "party": "D"
+   },
+   {
+    "record_name": "Vivek Ramaswamy and Robert A. McColley",
+    "name": "Vivek Ramaswamy",
+    "party": "R"
+   },
+   {
+    "record_name": "Don Kissick and James L. Mills",
+    "name": "Don Kissick",
+    "party": "Libertarian"
+   }
+  ],
+  "IL": [
+   {
+    "record_name": "JB Pritzker ticket",
+    "name": "JB Pritzker",
+    "party": "D"
+   },
+   {
+    "record_name": "Darren Bailey ticket",
+    "name": "Darren Bailey",
+    "party": "R"
+   },
+   {
+    "record_name": "Collin Corbett ticket",
+    "name": "Collin Corbett",
+    "party": "Independent"
+   }
+  ],
+  "OR": [
+   {
+    "record_name": "Tina Kotek",
+    "name": "Tina Kotek",
+    "party": "D"
+   },
+   {
+    "record_name": "Christine Drazan",
+    "name": "Christine Drazan",
+    "party": "R"
+   },
+   {
+    "record_name": "Brett Smith",
+    "name": "Brett Smith",
+    "party": "Pacific Green"
+   }
+  ],
+  "NY": [
+   {
+    "record_name": "Kathy C. Hochul and Adrienne E. Adams",
+    "name": "Kathy C. Hochul",
+    "party": "D"
+   },
+   {
+    "record_name": "Bruce A. Blakeman and Todd Hood",
+    "name": "Bruce A. Blakeman",
+    "party": "R"
+   }
+  ],
+  "HI": [
+   {
+    "record_name": "Green / Kawakami",
+    "name": "Josh Green",
+    "party": "D"
+   },
+   {
+    "record_name": "Cordery / Anthony",
+    "name": "Gary Cordery",
+    "party": "R"
+   }
+  ]
+ }
+}

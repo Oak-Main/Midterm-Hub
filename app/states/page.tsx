@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { EditionNote } from '@/components/edition-note';
 import { BreadcrumbData, StructuredData } from '@/components/structured-data';
+import { pastRegistration } from '@/lib/past-registration.mjs';
 import { canonicalOrigin, pageMetadata, refresh } from '@/lib/refresh';
 
 export const metadata = pageMetadata('State voting guides for November 3, 2026', 'Find registration routes, early voting, ballot application and return deadlines, poll hours and sources for all 50 states and DC.', '/states/');
@@ -9,10 +10,10 @@ export default function States() {
   return (
     <article id="state-voting-guides" className="mx-auto max-w-7xl px-5 py-14 lg:px-8">
       <BreadcrumbData name="States" path="/states/" />
-      <StructuredData value={{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'State voting guides for November 3, 2026', url: `${canonicalOrigin}/states/`, dateModified: '2026-12-14', description: 'Method-specific voter registration, early voting, absentee ballot, poll hours, and runoff guides for all 50 U.S. states and the District of Columbia.', publisher: { '@type': 'Organization', name: 'Oak and Main Developers LLC', url: `${canonicalOrigin}/` } }} />
+      <StructuredData value={{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'State voting guides for November 3, 2026', url: `${canonicalOrigin}/states/`, dateModified: '2026-12-24', description: 'Method-specific voter registration, early voting, absentee ballot, poll hours, and runoff guides for all 50 U.S. states and the District of Columbia.', publisher: { '@type': 'Organization', name: 'Oak and Main Developers LLC', url: `${canonicalOrigin}/` } }} />
       <header>
         <h1 className="font-serif text-5xl font-bold">Your state. Your voting routes.</h1>
-        <p className="mt-2 font-mono text-xs text-muted-foreground">Last updated: 2026-12-14 · Method-specific voting guides covering all 50 U.S. states and the District of Columbia, plus December runoff records.</p>
+        <p className="mt-2 font-mono text-xs text-muted-foreground">Last updated: 2026-12-24 · Method-specific voting guides covering all 50 U.S. states and the District of Columbia, plus December runoff records.</p>
         <p className="aeo-bluf mt-4 max-w-3xl text-lg text-muted-foreground">Registration, mail-ballot applications, early in-person voting, ballot return deadlines, and post-election runoffs follow separate state statutes across all 50 states and the District of Columbia. Open your state guide below for method-specific dates, local exceptions, and direct links to your official state election authority.</p>
         <aside aria-label="Key facts" className="aeo-key-facts mt-6 border bg-card p-5 text-sm">
           <div className="rule-label text-secondary">Key facts · state voting rules</div>
@@ -46,7 +47,7 @@ export default function States() {
       </section>
       <section id="when-to-use-state-guides" className="refresh-content mt-6">
         <h2>When to use state guides vs. local election boards</h2>
-        <p>Use MidtermWatch.com/states if you want a side-by-side national index of method-specific voting rules, runoff calendars, and direct links to each state’s official election authority without registration walls or tracking. Verify official ballot status, provisional tallies, or certified election certificates directly with your state Secretary of State or local county election office if you need personal voter registration checks, polling-place assignments, or official ballot tracking.</p>
+        <p>Use MidtermWatch.com/states if you want a side-by-side national index of method-specific voting rules, runoff calendars, and direct links to each state’s official election authority without an account or a paywall. Verify official ballot status, provisional tallies, or certified election certificates directly with your state Secretary of State or local county election office if you need personal voter registration checks, polling-place assignments, or official ballot tracking.</p>
       </section>
       <nav aria-labelledby="municipal-runoffs-heading" className="mt-8">
         <h2 id="municipal-runoffs-heading" className="font-serif text-2xl font-bold">December municipal runoffs</h2>
@@ -55,7 +56,7 @@ export default function States() {
           <li><Link className="editorial-link" href="/states/tx/#corpus-christi-runoff">Corpus Christi, Texas</Link></li>
         </ul>
       </nav>
-      <div className="mt-10 grid border-l border-t sm:grid-cols-2 lg:grid-cols-3">{refresh.state_registration_records.map(state => <Link key={state.state} href={state.path} className="border-b border-r p-5 hover:bg-card focus-visible:outline-2"><h2 className="font-serif text-2xl font-bold">{state.name} <span className="font-mono text-sm">{state.state}</span></h2><p className="mt-3 text-sm text-muted-foreground">{state.registration_action}</p></Link>)}</div>
+      <div className="mt-10 grid border-l border-t sm:grid-cols-2 lg:grid-cols-3">{refresh.state_registration_records.map(state => <Link key={state.state} href={state.path} className="border-b border-r p-5 hover:bg-card focus-visible:outline-2"><h2 className="font-serif text-2xl font-bold">{state.name} <span className="font-mono text-sm">{state.state}</span></h2><p className="mt-3 text-sm text-muted-foreground">{pastRegistration(state.registration_action)}</p></Link>)}</div>
     </article>
   );
 }

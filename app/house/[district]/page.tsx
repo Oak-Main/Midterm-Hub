@@ -8,13 +8,21 @@ import { houseDistricts, pageMetadata, refresh, refreshHtml } from '@/lib/refres
 import { officialUpdates } from '@/lib/election-night-data';
 import { officialUpdatesForPath } from '@/lib/election-night';
 import { OfficialUpdateLinks } from '@/components/official-updates';
+import { RaceResult } from '@/components/certified-results';
+import { candidateLabel, voteLabel } from '@/lib/certified-results';
+import { certifiedFor } from '@/lib/certified-results-data';
 
 export const dynamicParams = false;
 export function generateStaticParams() { return houseDistricts.map(district => ({ district })); }
 export async function generateMetadata({ params }: { params: Promise<{ district: string }> }): Promise<Metadata> {
   const { district } = await params;
   const race = refresh.house_races.find(row => row.district.toLowerCase() === district);
-  return race ? pageMetadata(`${race.district} House election 2026`, `Candidates, dated DDHQ and Cook ratings, the editorial outlook and voting guide for ${race.district}.`, `/house/${district}/`) : { title: 'Race not found' };
+  if (!race) return { title: 'Race not found' };
+  const result = certifiedFor('house', race.district);
+  const description = result
+    ? `${candidateLabel(result.winner)} won ${race.district} with ${voteLabel(result.winner.votes)} votes in the state’s certified record. See the totals, the state document and the archived ratings.`
+    : `Candidates, dated DDHQ and Cook ratings, the editorial outlook and voting guide for ${race.district}.`;
+  return pageMetadata(`${race.district} House election 2026`, description, `/house/${district}/`);
 }
 export default async function HouseRace({ params }: { params: Promise<{ district: string }> }) {
   const { district } = await params;
@@ -22,7 +30,11 @@ export default async function HouseRace({ params }: { params: Promise<{ district
   if (!race) notFound();
   return <article className="mx-auto max-w-6xl px-5 py-14 lg:px-8"><BreadcrumbData name={race.district} path={`/house/${district}/`} parent={{ name: 'House races', path: '/house/' }} />
     <nav aria-label="Breadcrumb" className="rule-label"><Link href="/house/">House races</Link> / {race.district}</nav>
-    <h1 className="mt-5 font-serif text-5xl font-bold">{race.district} · 2026 House election</h1><EditionNote />
+    <h1 className="mt-5 font-serif text-5xl font-bold">{race.district} · 2026 House election</h1>
+    <RaceResult office="house" raceKey={race.district} state={race.state} />
+    <h2 className="mt-12 font-serif text-3xl font-bold">Before the election: archived ratings</h2>
+    <p className="mt-3 max-w-3xl text-muted-foreground">These ratings were published before anyone voted. They are kept as a dated record and say nothing about who won.</p>
+    <EditionNote />
     <RefreshContent html={refreshHtml(`races/house/${district}.html`)} />
     {/* Official post-election documents touching this contest; the ratings above remain the dated pre-election record. */}
     <OfficialUpdateLinks events={officialUpdatesForPath(officialUpdates, `/house/${district}/`)} heading="Official updates after the election" path={`/house/${district}/`} />

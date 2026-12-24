@@ -4,8 +4,7 @@ A curation-first data pipeline for U.S. **off-cycle and local election** dates a
 deadlines. It powers two products from one audited SQLite store:
 
 1. a static, SEO-focused consumer directory of election dates/deadlines, and
-2. versioned flat-file exports (CSV + changelog) sold to PACs, advocacy groups, and
-   prediction markets.
+2. versioned flat-file exports (CSV + changelog), free to download.
 
 **Accuracy is the entire product.** Every design decision protects data integrity:
 deterministic identity, content hashing, an all-or-nothing intake, and — most
@@ -143,8 +142,8 @@ Design & engineering notes:
 - **Provenance-first**: every election page shows a source citation, confidence
   level, and verification metadata — accuracy rendered as UI.
 
-The public edition is deployed by Vercel's Git integration from `main`, behind
-the Cloudflare proxy. `.github/workflows/pages.yml` now validates the static
+The public edition is deployed by Vercel's Git integration from `main`;
+Cloudflare provides DNS only. `.github/workflows/pages.yml` now validates the static
 export only; the duplicate GitHub Pages publisher is retired. The separate
 **Vercel production verification** workflow checks the exact release on the
 canonical domain. See [DEPLOY.md](DEPLOY.md) for the accepted host configuration,
