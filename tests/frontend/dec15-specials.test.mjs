@@ -46,11 +46,12 @@ for (const [code, district, votes] of [
     }
   });
 }
-test('Home, FAQ structured data and Markdown describe dated counts consistently', { skip }, () => {
+test('Home, FAQ structured data and Markdown describe certified winners consistently', { skip }, () => {
   const home = readFileSync(new URL('index.html', out), 'utf8');
   const schema = [...home.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)].map(match => match[1]).join(' ');
   for (const text of [html(''), schema, readFileSync(new URL('index.md', out), 'utf8')]) {
-    assert.match(text, /Selected state guides show dated, unofficial counts\. Midterm Watch calls no races\./);
+    assert.match(text, /name the winner where certified state totals are on file\. Midterm Watch makes no calls of its own\./);
+    assert.doesNotMatch(text, /calls no races/);
     assert.doesNotMatch(text, /reports no vote counts|does not publish vote counts/);
   }
 });

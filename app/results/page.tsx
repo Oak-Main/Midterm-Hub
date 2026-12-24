@@ -93,10 +93,11 @@ export default function Results() {
       <StructuredData value={resultsFaqJsonLd} />
       <header>
         <h1 className="font-serif text-5xl font-bold">Forecasts and results stay separate.</h1>
-        <p className="mt-2 font-mono text-xs text-muted-foreground">Last updated: 2026-12-14 · Verified November 3, 2026 poll-closing reference, official state results portals for all 51 jurisdictions, and certification rules ahead of the January 3, 2027 120th Congress seating.</p>
+        <p className="mt-2 font-mono text-xs text-muted-foreground">Last updated: 2026-12-24 · Verified November 3, 2026 poll-closing reference, official state results portals for all 51 jurisdictions, and certification rules ahead of the January 3, 2027 120th Congress seating.</p>
         <div className="mt-7 border-l-4 border-secondary bg-card p-6" data-edition-state={electionStatus.edition_state}>
           <p className="rule-label text-secondary">{`Status: ${editionLabels[electionStatus.edition_state]}`}</p>
           <p className="aeo-bluf mt-2"><strong>No live results or election calls are published here.</strong> This site has no live vote-count or election-call feed. Its dated pre-election estimates are not results, even after polls close. Consult election authorities for official results. {statusSentence[electionStatus.edition_state]}</p>
+          <p className="mt-3">Certified winners, where state totals are on file: <Link className="editorial-link font-bold" href="/house/#certified-winners">House</Link> · <Link className="editorial-link font-bold" href="/senate/#certified-winners">Senate</Link> · <Link className="editorial-link font-bold" href="/governors/#certified-winners">Governors</Link></p>
           {/* KEVYN-WRITE: two sentences stating what this site reports (official poll-closing times, links to each election authority's results page, the publication rules below) and what it does not (vote counts, projections, race calls, AP or other licensed results) | facts: content/election-night/*.json; Projected requires a named call provider (table below); out-of-scope list in the Nov 2 results-night task */}
           <p className="mt-3 font-mono text-xs text-muted-foreground">Status updated {timestampLabel(electionStatus.updated_at)}</p>
         </div>

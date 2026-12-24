@@ -13,22 +13,14 @@ function section(state, id) {
   return html.slice(start, end);
 }
 
-test('Mississippi Senate 34 has poll hours above the Saturday deadline, 2022 boundaries, and official lookup', { skip }, () => {
+test('Mississippi Senate 34 reads as a finished election, with no instruction to vote', { skip }, () => {
   const note = section('ms', 'mississippi-senate-district-34');
-  const hoursIndex = note.indexOf('Election Day poll hours:');
-  const absenteeIndex = note.indexOf('In-person absentee deadline');
-  assert.ok(hoursIndex >= 0 && absenteeIndex > hoursIndex, 'poll hours should appear above the absentee deadline');
-  assert.match(note, /only for eligible voters in Senate District 34/);
-  assert.match(note, /2026-12-22T07:00:00-06:00/);
-  assert.match(note, /2026-12-22T19:00:00-06:00/);
-  assert.match(note, /7 a\.m\..*7 p\.m\. CT.*5 a\.m\..*5 p\.m\. PT/);
-  assert.match(note, /Voters in line at 7 p\.m\. CT may cast a ballot/);
-  assert.match(note, /In-person absentee deadline \(passed\)/);
-  assert.match(note, /2026-12-19T12:00:00-06:00/);
-  assert.match(note, /noon CT \/ 10 a\.m\. PT/);
+  assert.match(note, /Completed <time datetime="2026-12-22">/);
+  assert.match(note, /Voting ended Tuesday, December 22, 2026/);
+  assert.match(note, /Polls were open/);
   assert.match(note, /boundaries adopted in 2022/);
-  assert.match(note, /2026%20County%20Election%20Handbook\.revised%2012-30-2025\.pdf#page=42/);
-  assert.match(note, /myelectionday\.sos\.state\.ms\.us\/VoterOutreach\/Pages\/VOSearch\.aspx/);
+  assert.match(note, /elections_results_2026_certified\.aspx/);
+  assert.doesNotMatch(note, /may cast a ballot|before traveling|Find your assigned polling place/);
 });
 
 test('Miami-Dade state primaries include ballot tracking and retain the separate municipal instructions', { skip }, () => {

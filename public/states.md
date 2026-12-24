@@ -3,13 +3,13 @@ title: "Your state. Your voting routes."
 canonical_url: "https://midtermwatch.com/states/"
 route: "/states/"
 article_id: "state-voting-guides"
-last_updated: "2026-12-14"
-content_sha256: "77182873734a352b4bffa6c8f95ca2adf780827141226fd955c06b50ef67f2cb"
+last_updated: "2026-12-24"
+content_sha256: "ffc20acb2f2f308a8f00be85700a7c325d7696a3d32af07bb2a1c2e4d5fdebfb"
 description: "Find registration routes, early voting, ballot application and return deadlines, poll hours and sources for all 50 states and DC."
 ---
 # Your state. Your voting routes.
 
-Last updated: 2026-12-14 · Method-specific voting guides covering all 50 U.S. states and the District of Columbia, plus December runoff records.
+Last updated: 2026-12-24 · Method-specific voting guides covering all 50 U.S. states and the District of Columbia, plus December runoff records.
 
 Registration, mail-ballot applications, early in-person voting, ballot return deadlines, and post-election runoffs follow separate state statutes across all 50 states and the District of Columbia. Open your state guide below for method-specific dates, local exceptions, and direct links to your official state election authority.
 
@@ -44,143 +44,143 @@ Every U.S. state administers voter registration, early voting, absentee ballot r
 
 ## When to use state guides vs. local election boards
 
-Use MidtermWatch.com/states if you want a side-by-side national index of method-specific voting rules, runoff calendars, and direct links to each state’s official election authority without registration walls or tracking. Verify official ballot status, provisional tallies, or certified election certificates directly with your state Secretary of State or local county election office if you need personal voter registration checks, polling-place assignments, or official ballot tracking.
+Use MidtermWatch.com/states if you want a side-by-side national index of method-specific voting rules, runoff calendars, and direct links to each state’s official election authority without an account or a paywall. Verify official ballot status, provisional tallies, or certified election certificates directly with your state Secretary of State or local county election office if you need personal voter registration checks, polling-place assignments, or official ballot tracking.
 
 ## Alabama AL
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Alaska AK
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Arizona AZ
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Arkansas AR
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## California CA
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## Colorado CO
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## Connecticut CT
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## Delaware DE
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## District of Columbia DC
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## Florida FL
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Georgia GA
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Hawaii HI
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## Idaho ID
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## Illinois IL
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## Indiana IN
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Iowa IA
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## Kansas KS
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Kentucky KY
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Louisiana LA
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Maine ME
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## Maryland MD
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## Massachusetts MA
 
-Check the registration deadline for your method.
+Registration for the November 3, 2026 election has closed. The deadline depended on the method.
 
 ## Michigan MI
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## Minnesota MN
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## Mississippi MS
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Missouri MO
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Montana MT
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## Nebraska NE
 
-The mail and online cutoffs have passed; in-person registration remains available through October 23.
+Registration for the November 3, 2026 election has closed. In-person registration was available through October 23.
 
 ## Nevada NV
 
-Online or in-person same-day registration remains available through Election Day. Registration on or after October 21 requires voting in person; check the Nevada ID and residence rules.
+Registration for the November 3, 2026 election has closed. Same-day registration was available through Election Day, and anyone registering on or after October 21 had to vote in person.
 
 ## New Hampshire NH
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## New Jersey NJ
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## New Mexico NM
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## New York NY
 
-Check the registration deadline for your method.
+Registration for the November 3, 2026 election has closed. The deadline depended on the method.
 
 ## North Carolina NC
 
-Same-day registration is available during early voting through October 31; it is generally unavailable on Election Day.
+Registration for the November 3, 2026 election has closed. Same-day registration was available during early voting through October 31.
 
 ## North Dakota ND
 
@@ -188,64 +188,64 @@ Voter registration is not required; eligibility and identification rules still a
 
 ## Ohio OH
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Oklahoma OK
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Oregon OR
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Pennsylvania PA
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Rhode Island RI
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## South Carolina SC
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## South Dakota SD
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Tennessee TN
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Texas TX
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Utah UT
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## Vermont VT
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## Virginia VA
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## Washington WA
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## West Virginia WV
 
-The ordinary registration deadline has passed.
+Registration for the November 3, 2026 election has closed.
 
 ## Wisconsin WI
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.
 
 ## Wyoming WY
 
-In-person registration remains available through Election Day; location, identification and ballot rules apply.
+Registration for the November 3, 2026 election has closed. In-person registration was available through Election Day.

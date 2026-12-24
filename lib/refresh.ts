@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import payload from '@/content/refresh/content-package.json';
 import sourcePayload from '@/content/refresh/source-register.json';
+import { pastStateGuide } from '@/lib/past-registration.mjs';
 import downloadPayload from '@/generated/refresh-downloads-manifest.json';
 
 export const refresh = payload;
@@ -18,10 +19,17 @@ export function refreshHtml(name: string) {
   return readFileSync(join(process.cwd(), 'content/refresh/fragments', name), 'utf8');
 }
 
+/** A state's November 3 guide with its registration note in the past tense. */
+export function stateGuideHtml(state: string) {
+  const guide = guideFor(state);
+  if (!guide) throw new Error(`No voting guide for ${state}`);
+  return pastStateGuide(refreshHtml(`states/${guide.state.toLowerCase()}.html`), guide.registration_action);
+}
+
 export const refreshSections = [
-  { slug: 'house', title: '2026 House races', description: 'All 435 House districts with separate DDHQ and Cook ratings, featured candidates and source links.', file: 'house.html' },
-  { slug: 'senate', title: '2026 Senate races', description: 'All 35 Senate contests with dated producer ratings and a transparent editorial comparison.', file: 'senate.html' },
-  { slug: 'governors', title: '2026 governor races', description: 'All 36 governor contests with dated forecast comparisons and their sources.', file: 'governors.html' },
+  { slug: 'house', title: '2026 House races', description: 'Certified winners where state totals are on file, then the archived ratings and candidates for all 435 House districts.', file: 'house.html' },
+  { slug: 'senate', title: '2026 Senate races', description: 'Certified winners where state totals are on file, then the archived ratings for all 35 Senate contests.', file: 'senate.html' },
+  { slug: 'governors', title: '2026 governor races', description: 'Certified winners where state totals are on file, then the archived ratings for all 36 governor contests.', file: 'governors.html' },
   { slug: 'polls', title: '2026 Senate polling', description: 'Seven original Senate surveys with fieldwork, samples, vote shares and methodological limits.', file: 'polls.html' },
   { slug: 'forecast', title: '2026 election forecast', description: 'Dated national House and Senate model estimates with attribution and uncertainty.', file: 'home.html' },
   { slug: 'voting', title: '2026 voting guides', description: 'Registration by method, early voting, mailed ballot applications, returns and poll hours for all 50 states and DC.', file: 'voting-deadlines.html' },
