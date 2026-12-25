@@ -3,13 +3,13 @@ title: "Forecasts and results stay separate."
 canonical_url: "https://midtermwatch.com/results/"
 route: "/results/"
 article_id: "us-midterm-election-results-status"
-last_updated: "2026-12-24"
-content_sha256: "9ee692126550b1b0b39739852aeeef7c084b231ab8c3a37889e561193d98a106"
+last_updated: "2027-01-03"
+content_sha256: "3281597485953984022ea2b774b13c3bb5325002467c8c5e8f64d867616b70ac"
 description: "State-by-state poll-closing information for the November 3, 2026 election: times where verified, election-office fallbacks elsewhere, and official results links for all 50 states and DC. No live counts or calls here."
 ---
 # Forecasts and results stay separate.
 
-Last updated: 2026-12-24 · Verified November 3, 2026 poll-closing reference, official state results portals for all 51 jurisdictions, and certification rules ahead of the January 3, 2027 120th Congress seating.
+Last updated: 2027-01-03 · Verified November 3, 2026 poll-closing reference, official state results portals for all 51 jurisdictions, and the certification rules for the 120th Congress, seated January 3, 2027.
 
 Status: After the election
 

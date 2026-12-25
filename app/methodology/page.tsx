@@ -76,7 +76,7 @@ export default function Methodology() {
               <tr><th scope="row">Election-night unofficial tally</th><td>State or county election results portal</td><td>Preliminary reported returns subject to provisional, absentee, and canvass updates.</td></tr>
               <tr><th scope="row">Amended return or recount</th><td>County clerk, canvassing board, or Secretary of State report</td><td>Documents local reporting-unit corrections or recount adjustments; not statewide certification.</td></tr>
               <tr><th scope="row">Certified state abstract</th><td>State Canvassing Board or Secretary of State certification</td><td>Establishes official state-level results on the state’s statutory canvass schedule. The only evidence from which a race page here names a winner.</td></tr>
-              <tr><th scope="row">Congressional credentials</th><td>Signed Certificate of Election (<a href="https://clerk.house.gov/">House Clerk</a> / <a href="https://www.senate.gov/about/officers-staff/secretary-of-the-senate.htm">Senate Secretary</a>)</td><td>Required for seating and oath of office when the 120th Congress convened Jan. 3, 2027.</td></tr>
+              <tr><th scope="row">Congressional credentials</th><td>Signed Certificate of Election (<a href="https://clerk.house.gov/">House Clerk</a> / <a href="https://www.senate.gov/about/officers-staff/secretary-of-the-senate.htm">Senate Secretary</a>)</td><td>Was required for seating and the oath of office when the 120th Congress convened Jan. 3, 2027.</td></tr>
             </tbody>
           </table>
         </div>
