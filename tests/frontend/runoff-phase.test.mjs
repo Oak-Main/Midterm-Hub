@@ -114,9 +114,9 @@ test('the calendar link requires current early-voting and absentee-return instru
   assert.equal(icsHasCurrentRunoffEvent(ics, runoff('GA')), false);
 });
 
-test('home page leads with the next dated item after the Louisiana runoffs', () => {
+test('home page leads with the start of the 120th Congress', () => {
   const source = readFileSync(new URL('../../app/page.tsx', import.meta.url), 'utf8');
-  assert.ok(source.includes('the 120th Congress begins at noon on Sunday, January 3, 2027, unless Congress sets a different day by law'));
+  assert.ok(source.includes('The 120th Congress began at noon on Sunday, January 3, 2027, the date set by the'));
   assert.ok(source.includes('href="https://constitution.congress.gov/constitution/amendment-20/"'));
   assert.ok(source.includes('Track all 435 House races'));
   assert.doesNotMatch(source, /UntilRunoffsEnd/, 'the hero no longer waits for the visitor date to drop the December 12 text');
@@ -136,10 +136,10 @@ const decode = html => html.replaceAll('&#x27;', "'").replaceAll('&quot;', '"').
 test('built home page: runoff title, description budget, Event data and section order', { skip: freshExport ? false : 'no fresh `npm run build` export in out/' }, () => {
   const home = readFileSync(new URL('../../out/index.html', import.meta.url), 'utf8');
   const title = decode(home.match(/<title>(.*?)<\/title>/)[1]);
-  assert.equal(title, 'The 120th Congress Begins Jan. 3, 2027 · Midterm Watch');
+  assert.equal(title, 'The 120th Congress Began Jan. 3, 2027 · Midterm Watch');
   assert.ok(title.length <= 70, `title is ${title.length} characters`);
   const description = decode(home.match(/<meta name="description" content="(.*?)"/)[1]);
-  assert.equal(description, 'Louisiana voted Dec. 12; the Secretary of State posts the official results. Under the 20th Amendment, the 120th Congress begins at noon on Jan. 3, 2027.');
+  assert.equal(description, 'The 120th Congress began at noon on Jan. 3, 2027, the date set by the 20th Amendment. See official 2026 midterm results, race by race and state by state.');
   assert.ok(description.length <= 160, `description is ${description.length} characters`);
 
   const blocks = [...home.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map(match => JSON.parse(match[1]));
@@ -155,8 +155,8 @@ test('built home page: runoff title, description budget, Event data and section 
 
   assert.ok(home.includes('The 2026 midterms · after the Louisiana runoffs'));
   const hero = home.slice(home.indexOf('<h1'), home.indexOf('aria-label="Election coverage"'));
-  assert.match(hero, /Next: under the .*20th Amendment.*, the 120th Congress begins at noon on Sunday, January 3, 2027/s);
-  assert.ok(hero.indexOf('120th Congress') < hero.indexOf('December 12'), 'the next dated item leads');
+  assert.match(hero, /The 120th Congress began at noon on Sunday, January 3, 2027, the date set by the .*20th Amendment/s);
+  assert.ok(hero.indexOf('120th Congress') < hero.indexOf('December 12'), 'the new Congress leads');
   assert.ok(hero.includes('href="https://voterportal.sos.la.gov/Graphical"'));
   // Built after December 12, the static aside is the post-election masthead, not a desk of past runoffs.
   assert.doesNotMatch(home, /data-runoff-desk/);

@@ -3,13 +3,13 @@ title: "Your state. Your voting routes."
 canonical_url: "https://midtermwatch.com/states/"
 route: "/states/"
 article_id: "state-voting-guides"
-last_updated: "2026-12-24"
-content_sha256: "ffc20acb2f2f308a8f00be85700a7c325d7696a3d32af07bb2a1c2e4d5fdebfb"
+last_updated: "2027-01-03"
+content_sha256: "45153997ca101ff5bb0abee63fd161c2fac8cef7ed084af842ba1b0e1239aa34"
 description: "Find registration routes, early voting, ballot application and return deadlines, poll hours and sources for all 50 states and DC."
 ---
 # Your state. Your voting routes.
 
-Last updated: 2026-12-24 · Method-specific voting guides covering all 50 U.S. states and the District of Columbia, plus December runoff records.
+Last updated: 2027-01-03 · Method-specific voting guides covering all 50 U.S. states and the District of Columbia, plus December runoff records.
 
 Registration, mail-ballot applications, early in-person voting, ballot return deadlines, and post-election runoffs follow separate state statutes across all 50 states and the District of Columbia. Open your state guide below for method-specific dates, local exceptions, and direct links to your official state election authority.
 
@@ -18,7 +18,7 @@ Registration, mail-ballot applications, early in-person voting, ballot return de
 - 51 jurisdiction guides: Midterm Watch documents method-specific voting rules for all 50 states and DC; confirm local county procedures through USA.gov State Election Offices . (https://www.usa.gov/state-election-office)
 - General election statutory date: Federal general elections took place Tuesday, November 3, 2026 under 2 U.S.C. § 7 , while North Dakota requires no voter registration under state law. (https://www.govinfo.gov/content/pkg/USCODE-2023-title2/html/USCODE-2023-title2-chap1-sec7.htm)
 - December 2026 runoffs: Separate statutory rules governed December 1 runoffs in Georgia and Mississippi, December 12 federal runoffs via the Louisiana Secretary of State , and local municipal runoffs in Florida and Texas. (https://voterportal.sos.la.gov/Graphical)
-- Next federal milestone: Newly elected and re-elected congressional representatives take office when the 120th U.S. Congress convenes on January 3, 2027 . (https://constitution.congress.gov/constitution/amendment-20/)
+- 120th Congress seated: Newly elected and re-elected members of Congress took office when the 120th U.S. Congress convened on January 3, 2027 . (https://constitution.congress.gov/constitution/amendment-20/)
 
 ### Key Facts
 

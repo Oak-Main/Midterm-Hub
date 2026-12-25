@@ -4,7 +4,7 @@
 
 ## Canonical Markdown Mirrors
 
-- [Every race. Every deadline. Follow the sources.](https://midtermwatch.com/index.md) — Louisiana voted Dec. 12; the Secretary of State posts the official results. Under the 20th Amendment, the 120th Congress begins at noon on Jan. 3, 2027.
+- [Every race. Every deadline. Follow the sources.](https://midtermwatch.com/index.md) — The 120th Congress began at noon on Jan. 3, 2027, the date set by the 20th Amendment. See official 2026 midterm results, race by race and state by state.
 - [Forecasts and results stay separate.](https://midtermwatch.com/results.md) — State-by-state poll-closing information for the November 3, 2026 election: times where verified, election-office fallbacks elsewhere, and official results links for all 50 states and DC. No live counts or calls here.
 - [Evidence before certainty.](https://midtermwatch.com/methodology.md) — How Midterm Watch separates voting facts, polling, attributed forecasts, editorial comparisons and election results.
 - [An election reference you can inspect.](https://midtermwatch.com/about.md) — A source-linked reference for US election races, voting rules and dated forecasts.

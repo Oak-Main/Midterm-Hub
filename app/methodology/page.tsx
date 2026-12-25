@@ -33,12 +33,12 @@ export default function Methodology() {
   return (
     <article id="election-research-methodology" className="mx-auto max-w-5xl px-5 py-14 lg:px-8">
       <BreadcrumbData name="Methodology" path="/methodology/" />
-      <StructuredData value={{ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Election research and forecast methodology', url: `${canonicalOrigin}/methodology/`, dateModified: '2026-12-24', publisher: { '@type': 'Organization', name: 'Oak and Main Developers LLC', url: `${canonicalOrigin}/` } }} />
+      <StructuredData value={{ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Election research and forecast methodology', url: `${canonicalOrigin}/methodology/`, dateModified: '2027-01-03', publisher: { '@type': 'Organization', name: 'Oak and Main Developers LLC', url: `${canonicalOrigin}/` } }} />
       <StructuredData value={methodologyFaqJsonLd} />
       <header>
         <p className="rule-label">Standards desk</p>
         <h1 className="mt-3 font-serif text-5xl font-bold">Evidence before certainty.</h1>
-        <p className="mt-2 font-mono text-xs text-muted-foreground">Last updated: 2026-12-24 · Evidence rules, forecast attribution, and certification hierarchy for the 2026 U.S. midterms.</p>
+        <p className="mt-2 font-mono text-xs text-muted-foreground">Last updated: 2027-01-03 · Evidence rules, forecast attribution, and certification hierarchy for the 2026 U.S. midterms.</p>
         <p className="aeo-bluf mt-4 max-w-3xl text-lg text-muted-foreground">Midterm Watch separates official voting statutes, original polling surveys, attributed pre-election forecasts, editorial comparison labels, and certified state election returns into distinct provenance layers. Every claim retains its actual retrieval date and primary source link so dated forecasts are never confused with official post-election results or congressional certification.</p>
         <aside aria-label="Key facts" className="aeo-key-facts mt-6 border bg-card p-5 text-sm">
           <div className="rule-label text-secondary">Key facts · verification rules</div>
@@ -76,7 +76,7 @@ export default function Methodology() {
               <tr><th scope="row">Election-night unofficial tally</th><td>State or county election results portal</td><td>Preliminary reported returns subject to provisional, absentee, and canvass updates.</td></tr>
               <tr><th scope="row">Amended return or recount</th><td>County clerk, canvassing board, or Secretary of State report</td><td>Documents local reporting-unit corrections or recount adjustments; not statewide certification.</td></tr>
               <tr><th scope="row">Certified state abstract</th><td>State Canvassing Board or Secretary of State certification</td><td>Establishes official state-level results on the state’s statutory canvass schedule. The only evidence from which a race page here names a winner.</td></tr>
-              <tr><th scope="row">Congressional credentials</th><td>Signed Certificate of Election (<a href="https://clerk.house.gov/">House Clerk</a> / <a href="https://www.senate.gov/about/officers-staff/secretary-of-the-senate.htm">Senate Secretary</a>)</td><td>Required for seating and oath of office when the 120th Congress convenes Jan. 3, 2027.</td></tr>
+              <tr><th scope="row">Congressional credentials</th><td>Signed Certificate of Election (<a href="https://clerk.house.gov/">House Clerk</a> / <a href="https://www.senate.gov/about/officers-staff/secretary-of-the-senate.htm">Senate Secretary</a>)</td><td>Was required for seating and the oath of office when the 120th Congress convened Jan. 3, 2027.</td></tr>
             </tbody>
           </table>
         </div>
