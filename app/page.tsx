@@ -25,13 +25,13 @@ const lead = leadSentence[electionStatus.edition_state];
 // Runoff-first edition (docs/runoff-desk-2026-11-15.md). Facts: conditional_runoffs in
 // content/refresh/content-package.json, checked 2026-11-15 (LA, MS) and 2026-11-02 (GA).
 // Keep the static metadata dated and review it after the December 12 election.
-// After December 12 (SU-3, 2026-12-13): the next dated item is the 120th Congress's first day,
-// January 3, 2027 under the 20th Amendment, Section 2 (constitution.congress.gov), unless Congress sets another day by law.
-const runoffDescription = 'Louisiana voted Dec. 12; the Secretary of State posts the official results. Under the 20th Amendment, the 120th Congress begins at noon on Jan. 3, 2027.';
+// From January 3, 2027: the 120th Congress has convened (20th Amendment, Section 2, constitution.congress.gov).
+// This page gives no seat counts.
+const runoffDescription = 'The 120th Congress began at noon on Jan. 3, 2027, the date set by the 20th Amendment. See official 2026 midterm results, race by race and state by state.';
 const descriptionFor: Record<EditionState, string> = { awaiting_polls: beforeCloseLead, election_day: beforeCloseLead, counting: afterCloseDescription, post_election: runoffDescription };
 const description = descriptionFor[electionStatus.edition_state];
 
-const title = 'The 120th Congress Begins Jan. 3, 2027';
+const title = 'The 120th Congress Began Jan. 3, 2027';
 // The layout's title template skips the root page, so the suffix is written out.
 export const metadata = { ...pageMetadata(title, description, '/'), title: { absolute: `${title} · Midterm Watch` } };
 const civilDate = (date: string) => new Intl.DateTimeFormat('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${date}T12:00:00Z`));
@@ -64,12 +64,12 @@ export default function Home() {
         <div className="paper-grid px-5 py-16 md:px-10 md:py-24 xl:pl-[max(2rem,calc((100vw-80rem)/2))]"><div className="flex flex-col gap-7 md:sticky md:top-10">
           <p className="rule-label">The 2026 midterms · after the Louisiana runoffs</p><h1 className="text-balance font-serif text-5xl font-bold leading-[1.02] tracking-tight md:text-7xl">Every race.<br />Every deadline.<br />Follow the sources.</h1>
           <p className="aeo-bluf max-w-2xl text-lg text-muted-foreground">
-            <strong>Next: under the <a className="editorial-link" href="https://constitution.congress.gov/constitution/amendment-20/">20th Amendment</a>, the 120th Congress begins at noon on Sunday, January 3, 2027, unless Congress sets a different day by law.</strong>
+            <strong>The 120th Congress began at noon on Sunday, January 3, 2027, the date set by the <a className="editorial-link" href="https://constitution.congress.gov/constitution/amendment-20/">20th Amendment</a>.</strong>
             {' '}Louisiana’s December 12 election included U.S. House runoffs in the 5th and 6th Congressional Districts; <a className="editorial-link" href="https://voterportal.sos.la.gov/Graphical">the Secretary of State posts the official results</a>.
             {' '}Track all 435 House races, compare election forecasts, and find the voting rules that apply to your state and method.
           </p><div className="max-w-lg"><StateSelector /></div>
           <nav aria-label="Election coverage" className="flex flex-wrap gap-5 font-bold"><Link className="editorial-link" href="/house/">House</Link><Link className="editorial-link" href="/senate/">Senate</Link><Link className="editorial-link" href="/governors/">Governors</Link><Link className="editorial-link" href="/down-ballot/">Down-ballot</Link><Link className="editorial-link" href="/results/">Results</Link></nav>
-          <p className="font-mono text-xs text-muted-foreground">Last updated: 2026-12-24 · Post-runoff status ahead of the January 3, 2027 convening of the 120th U.S. Congress.</p>
+          <p className="font-mono text-xs text-muted-foreground">Last updated: 2027-01-03 · The 120th U.S. Congress has convened.</p>
         </div></div>
         <RunoffDesk editionState={electionStatus.edition_state} mastheadCaption={mastheadCaption} />
       </div>
@@ -77,7 +77,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-5 py-6 lg:px-8">
           <div className="rule-label text-secondary">Key facts · primary sources</div>
           <ul className="mt-3 grid gap-3 text-sm text-muted-foreground md:grid-cols-2">
-            <li><strong>120th Congress seating:</strong> The 120th U.S. Congress convenes at 12:00 PM EST on Sunday, January 3, 2027 under the <a className="editorial-link" href="https://constitution.congress.gov/constitution/amendment-20/">U.S. Constitution, 20th Amendment, Section 2</a>, unless Congress appoints a different day by law.</li>
+            <li><strong>120th Congress seating:</strong> The 120th U.S. Congress convened on Sunday, January 3, 2027, under the <a className="editorial-link" href="https://constitution.congress.gov/constitution/amendment-20/">U.S. Constitution, 20th Amendment, Section 2</a>.</li>
             <li><strong>Federal election date:</strong> The 2026 U.S. midterm general election for all 435 House seats and 35 Senate seats was held Tuesday, November 3, 2026 under <a className="editorial-link" href="https://www.govinfo.gov/content/pkg/USCODE-2023-title2/html/USCODE-2023-title2-chap1-sec7.htm">2 U.S.C. § 7</a> and <a className="editorial-link" href="https://www.govinfo.gov/content/pkg/USCODE-2023-title2/html/USCODE-2023-title2-chap1-sec1.htm">2 U.S.C. § 1</a>.</li>
             <li><strong>Louisiana Dec. 12 runoffs:</strong> Official returns for Louisiana’s December 12, 2026 U.S. House runoffs are posted by the <a className="editorial-link" href="https://voterportal.sos.la.gov/Graphical">Louisiana Secretary of State</a>.</li>
             <li><strong>Official certification &amp; credentials:</strong> State authorities certify election abstracts and transmit Certificates of Election to the <a className="editorial-link" href="https://clerk.house.gov/">Clerk of the U.S. House</a> and the <a className="editorial-link" href="https://www.senate.gov/about/officers-staff/secretary-of-the-senate.htm">Secretary of the U.S. Senate</a>; the <a className="editorial-link" href="https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/">FEC</a> does not report live results.</li>
@@ -134,10 +134,10 @@ export default function Home() {
                 <td>Governors and Secretaries of State transmit signed Certificates of Election to the <a href="https://clerk.house.gov/">House Clerk</a> and <a href="https://www.senate.gov/about/officers-staff/secretary-of-the-senate.htm">Secretary of the Senate</a>.</td>
               </tr>
               <tr>
-                <th scope="row">120th U.S. Congress convenes</th>
+                <th scope="row">120th U.S. Congress convened</th>
                 <td>Sunday, January 3, 2027, 12:00 PM EST</td>
                 <td><a href="https://constitution.congress.gov/constitution/amendment-20/">U.S. Constitution, 20th Amendment, § 2</a></td>
-                <td>Members-elect present official credentials, take the constitutional oath of office, and convene the 120th Congress unless Congress sets another day by law.</td>
+                <td>Members-elect presented official credentials and took the constitutional oath of office as the 120th Congress convened.</td>
               </tr>
             </tbody>
           </table>
