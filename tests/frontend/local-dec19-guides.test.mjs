@@ -34,8 +34,8 @@ test('Miami-Dade state primaries include ballot tracking and retain the separate
 test('Florida separates current ID rules from the scheduled January 1 change without telling every voter to re-register', { skip }, () => {
   const html = readFileSync(new URL('states/fl/index.html', out), 'utf8');
   const note = section('fl', 'florida-voter-rules-january-2027');
-  assert.match(note, /Current rules apply through/);
-  assert.match(note, /scheduled to change <time datetime="2027-01-01">/i);
+  assert.match(note, /The earlier rules apply through/);
+  assert.match(note, /registration rules from <time datetime="2027-01-01">/i);
   assert.match(note, /No longer accepted:<\/strong> student IDs, debit or credit cards/);
   assert.match(note, /does not require current voters to register again/);
   assert.match(note, /show photo ID, not separate proof of citizenship/);
