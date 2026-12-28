@@ -52,7 +52,7 @@ test('a total that cannot be read, added up or matched stops the build', () => {
 test('only a full-contest state certification or canvass names a winner', () => {
   assert.equal(read(event()).results[0].winner.name, 'Ann Smith');
   assert.equal(read(event()).results[0].winner.party, 'D');
-  for (const kind of ['corrected_tally', 'completed_recount', 'local_certification', 'withdrawn_certification']) assert.deepEqual(read(event({ kind })).results, [], kind);
+  for (const kind of ['official_proclamation', 'corrected_tally', 'completed_recount', 'local_certification', 'withdrawn_certification']) assert.deepEqual(read(event({ kind })).results, [], kind);
   assert.deepEqual(read(event({}, { scope_kind: 'local_unit' })).results, []);
   const pending = read(event({}, { after: null }));
   assert.deepEqual([pending.results.length, pending.withoutTotals.length], [0, 1]);
@@ -100,7 +100,11 @@ test('built House pages answer first and never let a forecast stand in for a res
     const answer = html.indexOf('id="result"');
     assert.ok(answer > 0 && answer < html.indexOf('Research edition: October 20') && answer < html.indexOf('data-edition="2026-10-20"'), `${race.district}: result above the forecast`);
     const block = html.slice(answer, html.indexOf('</section>', answer));
-    if (result) {
+    if (['LA-5', 'LA-6'].includes(race.district)) {
+      assert.match(block, /data-result="official-proclamation"/, race.district);
+      assert.match(block, /Separate certificates of election have not been verified/, race.district);
+      assert.doesNotMatch(block, /November 3, 2026 result/);
+    } else if (result) {
       assert.ok(block.includes(`${result.winner.name} (${result.winner.party}) won</h2>`), race.district);
       assert.ok(block.includes(`href="${resultSources(result)[0].url}"`), `${race.district}: state document linked`);
     } else {

@@ -196,3 +196,18 @@ test('a dated office announcement may confirm certification without stating the 
   assert.ok(officialUpdateProblems([{ ...event, dates: base().dates }], codes, housePaths).length);
   assert.ok(officialUpdateProblems([{ ...event, kind: 'completed_recount' }], codes, housePaths).length);
 });
+
+
+test('December 28 reconciliation preserves proclamation, recount and local scope distinctions', () => {
+  const find = (id) => events.find(e => e.id === id);
+  const la = find('LA-2026-12-28-house-runoffs-proclamation');
+  assert.equal(la.kind, 'official_proclamation');
+  assert.equal(la.dates.certified, null);
+  assert.equal(la.contests.length, 2);
+  assert.deepEqual(la.contests.map(c => c.after), ['Firment 83,500 · Moore 60,719 (22,781-vote margin)', 'Banks 62,126 · Miguez 80,176 (18,050-vote margin)']);
+  assert.equal(find('TX-2026-12-22-house-61-recount').dates.certified, null);
+  assert.equal(find('IN-2026-12-16-senate-45-clark-recount-certification').contests[0].scope_kind, 'local_unit');
+  assert.equal(find('OH-2026-12-15-lucas-house-44-amended-return').contests[0].scope_kind, 'local_unit');
+  assert.equal(find('MN-2026-12-14-senate-4-recanvass').contests[0].after, null);
+  assert.ok(problemsFor({ ...base(), kind: 'official_proclamation', ...withDates({ certified: '2026-11-10' }) }).some(p => /only a certification event/.test(p)));
+});

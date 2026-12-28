@@ -47,7 +47,7 @@ export function ElectionDayFaq({ state }: { state?: string }) {
       { q: 'When was Election Day 2026?', a: <>Election Day was <strong>Tuesday, November 3, 2026</strong> — the general election in {name} was held that day.</> },
       { q: `What time do polls close in ${name}?`, a: <>{closeAnswer(code)}</> },
       { q: `Where are ${name} 2026 results?`, a: <>The {authorityShort} publishes official results. <Link className="editorial-link font-bold" href={`/results/${code.toLowerCase()}/`}>{name} poll-closing times and the official results page →</Link> {code === 'LA'
-        ? <>This guide shows only <a className="editorial-link font-bold" href="#louisiana-december-results">the December 12 U.S. House runoff counts</a>, unofficial, as the Louisiana Secretary of State reports them. It calls no races.</>
+        ? <>This guide shows only <a className="editorial-link font-bold" href="#louisiana-december-results">the December 12 U.S. House runoff counts</a>, officially proclaimed by the Louisiana Secretary of State on December 28. Separate certificates of election have not been verified. It makes no independent race calls.</>
         : special
           ? <>See <a className="editorial-link font-bold" href={'#' + special.anchor}>unofficial December 15 results for {special.label}</a>. Midterm Watch calls no races.</>
           : <>This guide does not publish vote counts or call races.</>}</> },
