@@ -12558,6 +12558,302 @@
       "caveats": [
         "The linked meeting notice schedules the Board of State Canvassers for December 2, 2026, and the Division posts official PDFs, without attaching a signed certificate date on the reviewed index."
       ]
+    },
+    {
+      "id": "IN-2026-12-16-senate-45-clark-recount-certification",
+      "state": "IN",
+      "kind": "local_certification",
+      "status": "Clark County recount results certified; not full-district certification",
+      "authority": "Indiana Recount Commission",
+      "group_title": "Indiana · Senate District 45 Clark County recount certificate",
+      "summary": "The Indiana Recount Commission signed a certificate on December 16 for the Clark County precincts in Senate District 45 that were subject to recount. The certified plurality is 439 votes for Chris Garten in those precincts.",
+      "contests": [
+        {
+          "contest": "Indiana Senate District 45",
+          "coverage": "State legislature, covered at chamber level",
+          "race_path": null,
+          "candidates": "Chris Garten (R), Nick Marshall (D), Larry Mahaney (L)",
+          "scope_kind": "local_unit",
+          "scope": "Clark County precincts subject to recount; not a district total",
+          "before": "Garten 19,056 · Marshall 18,615 · Mahaney 896 (441-vote county margin)",
+          "after": "Garten 19,048 · Marshall 18,609 · Mahaney 892 (439-vote county margin)",
+          "change": "The county margin narrowed by two votes; the named leader of the recounted precincts did not change.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.in.gov/sos/elections/files/SD%2045%20Recount%20Certificate.pdf",
+          "title": "Senate District 45 recount certificate",
+          "publisher": "Indiana Recount Commission",
+          "version": "Signed December 16, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-28T19:53:39Z"
+        },
+        {
+          "url": "https://www.in.gov/counties/clarkcountyclerkofcourts/voting-and-elections/files/2026%20Official%20General%20Election%20Results%20Summary.pdf#page=2",
+          "title": "Official Clark County general-election summary, page 2",
+          "publisher": "Clark County Election Board",
+          "version": "Run date November 13, 2026, 12:59 p.m.",
+          "sha256": null,
+          "checked_at": "2026-12-28T19:53:39Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": "2026-12-16",
+        "printed": "Filing stamp December 15, 2026, 3:55 p.m.; signature dated December 16, 2026",
+        "first_observed": "2026-12-18",
+        "last_checked": "2026-12-28T19:53:39Z"
+      },
+      "caveats": [
+        "The certificate's signed date is December 16 despite a December 15 filing stamp. A separate publication date is not stated. It covers only specified Clark County precincts; no amended districtwide certificate was verified."
+      ]
+    },
+    {
+      "id": "MN-2026-12-14-senate-4-recanvass",
+      "state": "MN",
+      "kind": "official_canvass",
+      "status": "Official recanvass to correct a typographic error; separate amended certificate not verified",
+      "authority": "Minnesota State Canvassing Board / Secretary of State",
+      "group_title": "Minnesota · Senate District 4 December 14 recanvass",
+      "summary": "The Secretary of State confirms the board met again on December 14 to recanvass the District 4 recount to correct a typographic error in the recount canvassing report. The December 8 certificate register now lists a December 14 status change.",
+      "contests": [
+        {
+          "contest": "Minnesota Senate District 4",
+          "coverage": "State legislature, covered at chamber level",
+          "race_path": null,
+          "candidates": "Austin Peterson (R), Rob Kupec (DFL)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": null,
+          "change": "The public announcement identifies a typographic correction but does not give the corrected report text or corrected totals. The earlier December 8 certification remains separately documented.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-recounts/",
+          "title": "2026 state recounts — December 14 recanvass notice",
+          "publisher": "Minnesota Secretary of State",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-28T19:53:39Z"
+        },
+        {
+          "url": "https://officialdocuments.sos.mn.gov/Document/Details/161176",
+          "title": "State Canvassing Board certificate register, document 20263930",
+          "publisher": "Minnesota Secretary of State",
+          "version": "December 14 status change",
+          "sha256": null,
+          "checked_at": "2026-12-28T19:53:39Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": "2026-12-14",
+        "certified": null,
+        "printed": null,
+        "first_observed": "2026-12-28",
+        "last_checked": "2026-12-28T19:53:39Z"
+      },
+      "caveats": [
+        "The announcement does not identify a publication date, the typographic error, or a separate certification act. The corrected report was not available in the public register; no revised vote totals are inferred."
+      ]
+    },
+    {
+      "id": "OH-2026-12-15-lucas-house-44-amended-return",
+      "state": "OH",
+      "kind": "official_canvass",
+      "status": "Amended official Lucas County return; separate certification act date not verified",
+      "authority": "Lucas County Board of Elections",
+      "group_title": "Ohio · House District 44 Lucas County amended official return",
+      "summary": "The board's 2026 historic results archive links its amended official November 3 county summary, printed December 15 at 6:59 p.m. The District 44 row records the revised county-only candidate totals after reconciliation.",
+      "contests": [
+        {
+          "contest": "Ohio House District 44",
+          "coverage": "State legislature, covered at chamber level",
+          "race_path": null,
+          "candidates": "David J. Fournier (D), Edward L. Schimmel (R), Lyndsey A. Stough",
+          "scope_kind": "local_unit",
+          "scope": "Lucas County portion only; not a district total",
+          "before": null,
+          "after": "Fournier 21,925 · Schimmel 21,384 · Stough 1,977 (541-vote county margin)",
+          "change": "The amended official county return reports a 541-vote Fournier margin. The prior comparable return is not available in the county archive, and this is not an amended full-district result.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/13HkMQ8R7OSM8LPN1O6czvG_6f5-WzZ5C/view",
+          "title": "Amended Summary Results Report (page 3)",
+          "publisher": "Lucas County Board of Elections",
+          "version": "Official Summary Group Detail, 12/15/2026 06:59 PM",
+          "sha256": null,
+          "checked_at": "2026-12-28T19:53:39Z"
+        },
+        {
+          "url": "https://www.lucascountyohiovotes.gov/historic_election_results/index.php",
+          "title": "Historic Election Results — 2026 November General",
+          "publisher": "Lucas County Board of Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-28T19:53:39Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": null,
+        "printed": "December 15, 2026, 6:59 p.m. (time zone not stated)",
+        "first_observed": "2026-12-28",
+        "last_checked": "2026-12-28T19:53:39Z"
+      },
+      "caveats": [
+        "The county archive labels the file Official Results and the report labels itself Amended Official Results. A separate publication date, prior comparable county return, and signed certification act for this version were not available. Other counties are not included."
+      ]
+    },
+    {
+      "id": "TX-2026-12-22-house-61-recount",
+      "state": "TX",
+      "kind": "completed_recount",
+      "status": "Completed recount; unofficial post-recount totals pending verified canvass",
+      "authority": "Collin County Elections Administrator / County Judge",
+      "group_title": "Texas · House District 61 completed recount",
+      "summary": "The county's final recount report is signed December 22 by County Judge Chris Hill. The report records a five-vote Richardson lead, down from seven in the county's original official summary. The district lies wholly within Collin County under Plan H2316.",
+      "contests": [
+        {
+          "contest": "Texas House District 61",
+          "coverage": "State legislature, covered at chamber level",
+          "race_path": null,
+          "candidates": "Keresa Richardson (R), Brittany Black (D), Anissa Chilmeran (G)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Richardson 44,936 · Black 44,929 · Chilmeran 1,704 (7-vote margin)",
+          "after": "Richardson 44,935 · Black 44,930 · Chilmeran 1,705 (5-vote margin)",
+          "change": "The completed recount reduces Richardson’s margin from seven to five votes; the leader did not change.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.collincountytx.gov/docs/default-source/elections/election-results/texas-state-representative-district-61-recount-final-report---20261223.pdf",
+          "title": "Texas State Representative District 61 final recount report",
+          "publisher": "Collin County Elections Administrator",
+          "version": "Signed December 22, 2026; filename dated 20261223",
+          "sha256": null,
+          "checked_at": "2026-12-28T19:53:39Z"
+        },
+        {
+          "url": "https://www.collincountytx.gov/docs/default-source/elections/election-results/november-3-2026---general-and-special-elections---summary-results-report---offical-final.pdf#page=7",
+          "title": "Official November 3 general-election summary, page 7",
+          "publisher": "Collin County Elections Administrator",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-28T19:53:39Z"
+        },
+        {
+          "url": "https://www.collincountytx.gov/elections/election-results",
+          "title": "Election results archive and canvass disclaimer",
+          "publisher": "Collin County Elections Administrator",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-28T19:53:39Z"
+        },
+        {
+          "url": "https://data.capitol.texas.gov/dataset/71af633c-21bf-42cf-ad48-4fe95593a897/resource/71079e65-b9e5-4e5e-bac8-433e982f5365/download/planh2316_map_report_package_87s3.pdf#page=10",
+          "title": "Plan H2316 district population analysis, District 61",
+          "publisher": "Texas Legislative Council",
+          "version": "October 13, 2021",
+          "sha256": null,
+          "checked_at": "2026-12-28T19:53:39Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": "2026-12-22",
+        "certified": null,
+        "printed": "Signed December 22, 2026; archive filename dated December 23",
+        "first_observed": "2026-12-28",
+        "last_checked": "2026-12-28T19:53:39Z"
+      },
+      "caveats": [
+        "The county distinguishes recount reports from adoption at a canvass. A separate post-recount canvass or certification was not verified; do not treat these totals as a certified election result. A publication date is not stated."
+      ]
+    },
+    {
+      "id": "LA-2026-12-28-house-runoffs-proclamation",
+      "state": "LA",
+      "kind": "official_proclamation",
+      "status": "Official results proclaimed December 28; separate certificates of election not verified",
+      "authority": "Louisiana Secretary of State",
+      "group_title": "Louisiana · December 12 U.S. House runoff proclamation",
+      "summary": "The Secretary of State officially announced the December 12 runoff results for Congressional Districts 5 and 6 in one proclamation dated and posted December 28 under Louisiana R.S. 18:574. It identifies Gabe Firment and Blake Miguez as elected. Separate certificates of election were not verified.",
+      "contests": [
+        {
+          "contest": "U.S. House, Louisiana District 5 (December 12 runoff)",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/la-5/",
+          "candidates": "Gabe Firment (R), Patricia Pat Moore (D)",
+          "scope_kind": "full_contest",
+          "scope": "Full district runoff contest",
+          "before": "December 13 unofficial portal snapshot: Firment 83,499 · Moore 60,718 (22,781-vote margin)",
+          "after": "Firment 83,500 · Moore 60,719 (22,781-vote margin)",
+          "change": "Both candidates gained one vote. The proclaimed margin remains 22,781 votes.",
+          "coverage_path": "/house/"
+        },
+        {
+          "contest": "U.S. House, Louisiana District 6 (December 12 runoff)",
+          "coverage": "U.S. House race page",
+          "race_path": "/house/la-6/",
+          "candidates": "Chauna Banks (D), Blake Miguez (R)",
+          "scope_kind": "full_contest",
+          "scope": "Full district runoff contest",
+          "before": "December 13 unofficial portal snapshot: Banks 62,091 · Miguez 80,132 (18,041-vote margin)",
+          "after": "Banks 62,126 · Miguez 80,176 (18,050-vote margin)",
+          "change": "Banks gained 35 votes; Miguez gained 44. The proclaimed margin increases by nine votes.",
+          "coverage_path": "/house/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://classifieds.theadvocate.com/louisiana/public-notices/legal-legal-legal-legal-legal-legal-legal-legal-legal/AC1E05191dfca00286eQuc1EC64C",
+          "title": "Election Proclamation — Office of the Secretary of State, December 28 (legal notice)",
+          "publisher": "Louisiana Secretary of State",
+          "version": "Dated and posted December 28, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-28T19:53:39Z"
+        },
+        {
+          "url": "https://voterportal.sos.la.gov/Graphical",
+          "title": "Louisiana Secretary of State election-results portal (December 13 snapshot retained in earlier site record)",
+          "publisher": "Louisiana Secretary of State",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-13T19:38:00Z"
+        },
+        {
+          "url": "https://www.legis.la.gov/legis/LawPrint.aspx?d=81284",
+          "title": "Louisiana R.S. 18:1277 — separate certification of congressional votes",
+          "publisher": "Louisiana State Legislature",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-28T19:53:39Z"
+        }
+      ],
+      "dates": {
+        "published": "2026-12-28",
+        "effective": "2026-12-28",
+        "certified": null,
+        "printed": null,
+        "first_observed": "2026-12-28",
+        "last_checked": "2026-12-28T19:53:39Z"
+      },
+      "caveats": [
+        "This is an official proclamation of the December 12 runoff results, not a separately verified certificate of election. The earlier figures are the retained December 13 unofficial SOS snapshot; this update does not change the November 3 archive."
+      ]
     }
   ]
 }

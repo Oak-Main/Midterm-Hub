@@ -31,10 +31,10 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
       <section className="mt-5 max-w-3xl" aria-labelledby="louisiana-december-heading">
         <h2 id="louisiana-december-heading" className="font-serif text-3xl font-bold">Saturday, December 12, 2026 election</h2>
         <div className="mt-5 border-l-4 border-secondary bg-card p-5" id="louisiana-december-results">
-          <h3 className="font-serif text-2xl font-bold">U.S. House runoffs: unofficial results</h3>
-          <p className="mt-2 text-sm text-muted-foreground">As the <a className="editorial-link" href={LA_DEC12_RESULTS.source_url}>Louisiana Secretary of State</a> reports them: unofficial, not certified, with every precinct and every early and absentee report counted. Read <time dateTime={LA_DEC12_RESULTS.read_at}>{LA_DEC12_RESULTS.read_label}</time>. This site calls no races.</p>
+          <h3 className="font-serif text-2xl font-bold">U.S. House runoffs: official proclaimed results</h3>
+          <p className="mt-2 text-sm text-muted-foreground">The <a className="editorial-link" href={LA_DEC12_RESULTS.source_url}>Louisiana Secretary of State’s election proclamation</a> dated and posted <time dateTime={LA_DEC12_RESULTS.published_at}>{LA_DEC12_RESULTS.published_label}</time> officially announces these runoff totals and replaces the December 13 unofficial snapshot. Separate certificates of election have not been verified. See the <Link className="editorial-link" href="/results/la/#update-la-2026-12-28-house-runoffs-proclamation">documented changes</Link>. This site makes no independent race calls.</p>
           {LA_DEC12_RESULTS.races.map(race => <table key={race.contest} className="mt-4 w-full max-w-xl text-left text-sm">
-            <caption className="text-left font-bold">{race.contest} · {race.precincts_reporting} of {race.precincts_expected} precincts</caption>
+            <caption className="text-left font-bold">{race.contest}</caption>
             <thead><tr><th scope="col">Candidate</th><th scope="col" className="text-right">Votes</th><th scope="col" className="text-right">Share</th></tr></thead>
             <tbody>{race.choices.map(choice => <tr key={choice.name}><td>{choice.name}</td><td className="text-right tabular-nums">{choice.votes.toLocaleString('en-US')}</td><td className="text-right tabular-nums">{Math.round(choice.votes / race.choices.reduce((sum, item) => sum + item.votes, 0) * 100)}%</td></tr>)}</tbody>
           </table>)}

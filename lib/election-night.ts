@@ -180,9 +180,10 @@ export function officialResultsProblems(rows: readonly OfficialResultsRow[]): st
  * a district or statewide total, and nothing here certifies a contest unless
  * the competent authority's certification of the full contest is cited. */
 
-export type OfficialUpdateKind = 'official_canvass' | 'corrected_tally' | 'completed_recount' | 'local_certification' | 'certification' | 'amended_certification' | 'withdrawn_certification';
-export const OFFICIAL_UPDATE_KINDS: readonly OfficialUpdateKind[] = ['official_canvass', 'corrected_tally', 'completed_recount', 'local_certification', 'certification', 'amended_certification', 'withdrawn_certification'];
+export type OfficialUpdateKind = 'official_proclamation' | 'official_canvass' | 'corrected_tally' | 'completed_recount' | 'local_certification' | 'certification' | 'amended_certification' | 'withdrawn_certification';
+export const OFFICIAL_UPDATE_KINDS: readonly OfficialUpdateKind[] = ['official_proclamation', 'official_canvass', 'corrected_tally', 'completed_recount', 'local_certification', 'certification', 'amended_certification', 'withdrawn_certification'];
 export const officialUpdateLabels: Record<OfficialUpdateKind, string> = {
+  official_proclamation: 'Official proclamation',
   official_canvass: 'Official canvass',
   corrected_tally: 'Corrected tally',
   completed_recount: 'Completed recount',
@@ -283,7 +284,7 @@ export function officialUpdateProblems(events: readonly OfficialUpdateEvent[], s
     if (!certifying && event.dates.certified !== null) at('only a certification event carries a certification date; record a later certification as its own event');
     if (certifying && event.kind !== 'withdrawn_certification' && /unofficial/i.test(event.status)) at('a certification status must not call the result unofficial');
     if (event.kind === 'completed_recount' && !isDayOrInstant(event.dates.effective) && !isDayOrInstant(event.dates.published) && (!isDayOrInstant(event.dates.first_observed) || !event.caveats.some(note => /publication.*completion.*not stated/i.test(note)))) at('an undated completed recount needs first observation and an explicit missing publication/completion date caveat');
-    if (!certifying && event.kind !== 'official_canvass' && event.dates.certified === null && !/unofficial/i.test(event.status)) at('an event without a certification date must say it is unofficial');
+    if (!certifying && !['official_canvass', 'official_proclamation'].includes(event.kind) && event.dates.certified === null && !/unofficial/i.test(event.status)) at('an event without a certification date must say it is unofficial');
     if (event.kind === 'withdrawn_certification' && !/withdr/i.test(event.status)) at('a withdrawn certification must say so in its status');
 
     if (!event.contests.length) at('at least one contest');
