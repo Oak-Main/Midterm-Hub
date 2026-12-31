@@ -93,7 +93,7 @@ export default function Results() {
       <StructuredData value={resultsFaqJsonLd} />
       <header>
         <h1 className="font-serif text-5xl font-bold">Forecasts and results stay separate.</h1>
-        <p className="mt-2 font-mono text-xs text-muted-foreground">Last updated: 2026-12-24 · Verified November 3, 2026 poll-closing reference, official state results portals for all 51 jurisdictions, and certification rules ahead of the January 3, 2027 120th Congress seating.</p>
+        <p className="mt-2 font-mono text-xs text-muted-foreground">Last updated: 2027-01-03 · Verified November 3, 2026 poll-closing reference, official state results portals for all 51 jurisdictions, and the certification rules for the 120th Congress, seated January 3, 2027.</p>
         <div className="mt-7 border-l-4 border-secondary bg-card p-6" data-edition-state={electionStatus.edition_state}>
           <p className="rule-label text-secondary">{`Status: ${editionLabels[electionStatus.edition_state]}`}</p>
           <p className="aeo-bluf mt-2"><strong>No live results or election calls are published here.</strong> This site has no live vote-count or election-call feed. Its dated pre-election estimates are not results, even after polls close. Consult election authorities for official results. {statusSentence[electionStatus.edition_state]}</p>

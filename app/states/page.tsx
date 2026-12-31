@@ -10,10 +10,10 @@ export default function States() {
   return (
     <article id="state-voting-guides" className="mx-auto max-w-7xl px-5 py-14 lg:px-8">
       <BreadcrumbData name="States" path="/states/" />
-      <StructuredData value={{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'State voting guides for November 3, 2026', url: `${canonicalOrigin}/states/`, dateModified: '2026-12-24', description: 'Method-specific voter registration, early voting, absentee ballot, poll hours, and runoff guides for all 50 U.S. states and the District of Columbia.', publisher: { '@type': 'Organization', name: 'Oak and Main Developers LLC', url: `${canonicalOrigin}/` } }} />
+      <StructuredData value={{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'State voting guides for November 3, 2026', url: `${canonicalOrigin}/states/`, dateModified: '2027-01-03', description: 'Method-specific voter registration, early voting, absentee ballot, poll hours, and runoff guides for all 50 U.S. states and the District of Columbia.', publisher: { '@type': 'Organization', name: 'Oak and Main Developers LLC', url: `${canonicalOrigin}/` } }} />
       <header>
         <h1 className="font-serif text-5xl font-bold">Your state. Your voting routes.</h1>
-        <p className="mt-2 font-mono text-xs text-muted-foreground">Last updated: 2026-12-24 · Method-specific voting guides covering all 50 U.S. states and the District of Columbia, plus December runoff records.</p>
+        <p className="mt-2 font-mono text-xs text-muted-foreground">Last updated: 2027-01-03 · Method-specific voting guides covering all 50 U.S. states and the District of Columbia, plus December runoff records.</p>
         <p className="aeo-bluf mt-4 max-w-3xl text-lg text-muted-foreground">Registration, mail-ballot applications, early in-person voting, ballot return deadlines, and post-election runoffs follow separate state statutes across all 50 states and the District of Columbia. Open your state guide below for method-specific dates, local exceptions, and direct links to your official state election authority.</p>
         <aside aria-label="Key facts" className="aeo-key-facts mt-6 border bg-card p-5 text-sm">
           <div className="rule-label text-secondary">Key facts · state voting rules</div>
@@ -21,7 +21,7 @@ export default function States() {
             <li><strong>51 jurisdiction guides:</strong> Midterm Watch documents method-specific voting rules for all 50 states and DC; confirm local county procedures through <a className="editorial-link" href="https://www.usa.gov/state-election-office">USA.gov State Election Offices</a>.</li>
             <li><strong>General election statutory date:</strong> Federal general elections took place Tuesday, November 3, 2026 under <a className="editorial-link" href="https://www.govinfo.gov/content/pkg/USCODE-2023-title2/html/USCODE-2023-title2-chap1-sec7.htm">2 U.S.C. § 7</a>, while North Dakota requires no voter registration under state law.</li>
             <li><strong>December 2026 runoffs:</strong> Separate statutory rules governed December 1 runoffs in Georgia and Mississippi, December 12 federal runoffs via the <a className="editorial-link" href="https://voterportal.sos.la.gov/Graphical">Louisiana Secretary of State</a>, and local municipal runoffs in Florida and Texas.</li>
-            <li><strong>Next federal milestone:</strong> Newly elected and re-elected congressional representatives take office when the <a className="editorial-link" href="https://constitution.congress.gov/constitution/amendment-20/">120th U.S. Congress convenes on January 3, 2027</a>.</li>
+            <li><strong>120th Congress seated:</strong> Newly elected and re-elected members of Congress took office when the <a className="editorial-link" href="https://constitution.congress.gov/constitution/amendment-20/">120th U.S. Congress convened on January 3, 2027</a>.</li>
           </ul>
         </aside>
       </header>

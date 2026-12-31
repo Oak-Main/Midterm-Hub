@@ -3,23 +3,23 @@ title: "Every race. Every deadline. Follow the sources."
 canonical_url: "https://midtermwatch.com/"
 route: "/"
 article_id: "midterm-watch-home"
-last_updated: "2026-12-24"
-content_sha256: "36bc196fa122669a61cbb343689daa646947fb3bd60671a448f2e903cba1492d"
-description: "Louisiana voted Dec. 12; the Secretary of State posts the official results. Under the 20th Amendment, the 120th Congress begins at noon on Jan. 3, 2027."
+last_updated: "2027-01-03"
+content_sha256: "0c5102ca6e5a3da0ece098be9574209143a3d3ebf2acd5733051d569ba3f65dd"
+description: "The 120th Congress began at noon on Jan. 3, 2027, the date set by the 20th Amendment. See official 2026 midterm results, race by race and state by state."
 ---
 The 2026 midterms · after the Louisiana runoffs
 
 # Every race. Every deadline. Follow the sources.
 
-Next: under the 20th Amendment , the 120th Congress begins at noon on Sunday, January 3, 2027, unless Congress sets a different day by law. Louisiana’s December 12 election included U.S. House runoffs in the 5th and 6th Congressional Districts; the Secretary of State posts the official results . Track all 435 House races, compare election forecasts, and find the voting rules that apply to your state and method.
+The 120th Congress began at noon on Sunday, January 3, 2027, the date set by the 20th Amendment . Louisiana’s December 12 election included U.S. House runoffs in the 5th and 6th Congressional Districts; the Secretary of State posts the official results . Track all 435 House races, compare election forecasts, and find the voting rules that apply to your state and method.
 
-Last updated: 2026-12-24 · Post-runoff status ahead of the January 3, 2027 convening of the 120th U.S. Congress.
+Last updated: 2027-01-03 · The 120th U.S. Congress has convened.
 
 After Election Day · November 3
 
 ### Key facts
 
-- 120th Congress seating: The 120th U.S. Congress convenes at 12:00 PM EST on Sunday, January 3, 2027 under the U.S. Constitution, 20th Amendment, Section 2 , unless Congress appoints a different day by law. (https://constitution.congress.gov/constitution/amendment-20/)
+- 120th Congress seating: The 120th U.S. Congress convened on Sunday, January 3, 2027, under the U.S. Constitution, 20th Amendment, Section 2 . (https://constitution.congress.gov/constitution/amendment-20/)
 - Federal election date: The 2026 U.S. midterm general election for all 435 House seats and 35 Senate seats was held Tuesday, November 3, 2026 under 2 U.S.C. § 7 and 2 U.S.C. § 1 . (https://www.govinfo.gov/content/pkg/USCODE-2023-title2/html/USCODE-2023-title2-chap1-sec7.htm)
 - Louisiana Dec. 12 runoffs: Official returns for Louisiana’s December 12, 2026 U.S. House runoffs are posted by the Louisiana Secretary of State . (https://voterportal.sos.la.gov/Graphical)
 - Official certification & credentials: State authorities certify election abstracts and transmit Certificates of Election to the Clerk of the U.S. House and the Secretary of the U.S. Senate ; the FEC does not report live results. (https://clerk.house.gov/)
@@ -44,7 +44,7 @@ Federal statutes and state election codes govern every post-election milestone b
 | State canvass & certification | November–December 2026 (by state statute) | State Secretaries of State & canvassing boards ( USA.gov directory ) | County and state boards canvass provisional and absentee ballots, complete post-election audits, and sign official certified abstracts. |
 | Statutory recounts & runoffs | November–December 2026 (GA & MS Dec. 1; LA Dec. 12) | State election codes & parish/county boards | Close contests undergo statutory machine or hand recounts; states with majority-vote thresholds conduct December runoff elections. |
 | Certificate of Election transmission | Upon certification, prior to Jan. 3, 2027 | 2 U.S.C. §§ 1a, 1b & 2 U.S.C. § 26 | Governors and Secretaries of State transmit signed Certificates of Election to the House Clerk and Secretary of the Senate . |
-| 120th U.S. Congress convenes | Sunday, January 3, 2027, 12:00 PM EST | U.S. Constitution, 20th Amendment, § 2 | Members-elect present official credentials, take the constitutional oath of office, and convene the 120th Congress unless Congress sets another day by law. |
+| 120th U.S. Congress convened | Sunday, January 3, 2027, 12:00 PM EST | U.S. Constitution, 20th Amendment, § 2 | Members-elect presented official credentials and took the constitutional oath of office as the 120th Congress convened. |
 
 ## Dated forecast snapshots
 
