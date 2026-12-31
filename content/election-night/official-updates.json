@@ -7890,9 +7890,9 @@
       "state": "WA",
       "kind": "certification",
       "status": "Certified in the signed statewide canvass",
-      "group_title": "Washington\u2019s ten U.S. House and five Supreme Court contests",
+      "group_title": "Washington\u2019s ten U.S. House, five Supreme Court and Legislative District 35 Senate contests",
       "authority": "Washington Secretary of State Steve Hobbs",
-      "summary": "Secretary of State Steve Hobbs signed the statewide canvass of the November 3 general election on December 3. The same named-candidate totals and margins carry forward from the previously checked VoteWA returns for the ten U.S. House districts and five Supreme Court seats tracked here.",
+      "summary": "Secretary of State Steve Hobbs signed the statewide canvass of the November 3 general election on December 3. The same named-candidate totals and margins carry forward from the previously checked VoteWA returns for the ten U.S. House districts and five Supreme Court seats tracked here. The signed canvass also records the original full-district Legislative District 35 Senate certification.",
       "contests": [
         {
           "contest": "U.S. House, Washington District 1",
@@ -8073,6 +8073,18 @@
           "after": "Debra L. Stephens 1,854,147; Todd A. Bloom 1,060,801 (793,346-vote margin)",
           "change": "Unofficial VoteWA tally \u2192 certified canvass December 3. The margin held.",
           "coverage_path": "/down-ballot/courts/"
+        },
+        {
+          "contest": "Washington Senate Legislative District 35",
+          "coverage": "State legislative chamber coverage",
+          "race_path": null,
+          "candidates": "Drew C. MacEwen; Carolina Mejia",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": null,
+          "after": "MacEwen 39,491; Mejia 39,212; write-ins 91 (279-vote margin)",
+          "change": "Original statewide canvass certification dated December 3. A separate prior district tally was not verified for this addition; county recounts must not be treated as a district-wide amended certification.",
+          "coverage_path": "/down-ballot/legislatures/"
         }
       ],
       "sources": [
@@ -8082,7 +8094,7 @@
           "publisher": "Washington Secretary of State",
           "version": "Signed December 3, 2026",
           "sha256": "71882b10f79b4b3c0caad72519d8a960c4dfd7a799254b659e7f01e287b7c730",
-          "checked_at": "2026-12-04T00:54:10Z"
+          "checked_at": "2026-12-31T00:08:10Z"
         },
         {
           "url": "https://results.votewa.gov/results/public/washington/elections/20261103",
@@ -8115,7 +8127,7 @@
         "certified": "2026-12-03",
         "printed": null,
         "first_observed": "2026-12-03",
-        "last_checked": "2026-12-04T00:54:10Z"
+        "last_checked": "2026-12-31T00:08:10Z"
       },
       "caveats": [
         "The signed canvass gives the certification date. The election office does not state a separate web publication date.",
@@ -12853,6 +12865,282 @@
       },
       "caveats": [
         "This is an official proclamation of the December 12 runoff results, not a separately verified certificate of election. The earlier figures are the retained December 13 unofficial SOS snapshot; this update does not change the November 3 archive."
+      ]
+    },
+    {
+      "id": "MO-2026-12-15-house-69-recount-certification",
+      "state": "MO",
+      "kind": "amended_certification",
+      "status": "Post-recount district results certified by the Missouri Secretary of State",
+      "authority": "Missouri Secretary of State Denny Hoskins",
+      "group_title": "Missouri · House District 69 certified recount",
+      "summary": "The St. Charles County local election authority signed the recount findings on December 14. The Secretary of State certified those totals as the official district election results on December 15 under Section 115.601, RSMo. Miller's margin narrowed from 67 to 60 votes.",
+      "contests": [
+        {
+          "contest": "Missouri House District 69",
+          "coverage": "State legislature, covered at chamber level",
+          "race_path": null,
+          "candidates": "Scott Miller (R); Chris Chapman (D)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Miller 8,421 · Chapman 8,354 (67-vote margin)",
+          "after": "Miller 8,432 · Chapman 8,372 (60-vote margin)",
+          "change": "Completed recount and amended certification: Miller gained 11 votes and Chapman gained 18. The margin narrowed by seven votes; the winner did not change.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/2026HD69Recount/RecountCertification.pdf",
+          "title": "Official recount certification",
+          "publisher": "Missouri Secretary of State",
+          "version": "Signed December 15, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-31T00:04:08Z"
+        },
+        {
+          "url": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/2026HD69Recount/ReportofFindings.pdf",
+          "title": "Report of recount findings",
+          "publisher": "St. Charles County local election authority",
+          "version": "Signed December 14, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-31T00:04:08Z"
+        },
+        {
+          "url": "https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf#page=32",
+          "title": "Original official general-election results, District 69",
+          "publisher": "Missouri Secretary of State",
+          "version": "Pre-recount figures",
+          "sha256": null,
+          "checked_at": "2026-12-31T00:04:08Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": "2026-12-14",
+        "certified": "2026-12-15",
+        "printed": null,
+        "first_observed": "2026-12-30",
+        "last_checked": "2026-12-31T00:04:08Z"
+      },
+      "caveats": [
+        "The county findings and state certification give their signature dates, but neither states a separate publication date."
+      ]
+    },
+    {
+      "id": "AL-2026-12-10-senate-10-recount-certification",
+      "state": "AL",
+      "kind": "amended_certification",
+      "status": "Post-recount district results certified by the State Canvassing Board",
+      "authority": "Alabama State Canvassing Board",
+      "group_title": "Alabama · Senate District 10 certified recount",
+      "summary": "The State Canvassing Board certified the November 25 recount on December 10. Its district summary records 20,401 votes for Battles and 20,333 for Jones, with 176 write-ins. The earlier county-only recount reports are superseded for the district total.",
+      "contests": [
+        {
+          "contest": "Alabama Senate District 10",
+          "coverage": "State legislature, covered at chamber level",
+          "race_path": null,
+          "candidates": "Andrew Jones (R); Jesse Battles (I)",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Battles 20,392 · Jones 20,320 · write-ins 176 (72-vote margin)",
+          "after": "Battles 20,401 · Jones 20,333 · write-ins 176 (68-vote margin)",
+          "change": "Battles gained nine votes and Jones gained 13 relative to the prior state canvass; the margin narrowed by four votes and the winner did not change.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.sos.alabama.gov/sites/default/files/election-2026/State%20Certification%20of%20Senate%20District%2010%20Recount%20Results.pdf",
+          "title": "State certification of Senate District 10 recount results",
+          "publisher": "Alabama State Canvassing Board, published by Secretary of State",
+          "version": "Signed December 10, 2026; contains prior and revised district totals",
+          "sha256": null,
+          "checked_at": "2026-12-31T00:04:08Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": "2026-11-25",
+        "certified": "2026-12-10",
+        "printed": null,
+        "first_observed": "2026-12-10",
+        "last_checked": "2026-12-31T00:04:08Z"
+      },
+      "caveats": [
+        "The signed certification establishes the act date; the document does not state a separate publication date. The state summary is used rather than summing separate county reports."
+      ]
+    },
+    {
+      "id": "WA-2026-12-02-senate-35-thurston-recount-certification",
+      "state": "WA",
+      "kind": "local_certification",
+      "status": "Thurston County portion of mandatory machine recount certified; not a full-district amended certification",
+      "authority": "Thurston County Canvassing Board",
+      "group_title": "Washington · Senate District 35 Thurston County recount",
+      "summary": "The county signed the amended abstract for its portion of the mandatory machine recount on December 2. The previously verified county candidate counts did not change. The contest also includes Kitsap and Mason counties.",
+      "contests": [
+        {
+          "contest": "Washington Senate Legislative District 35",
+          "coverage": "State legislature, covered at chamber level",
+          "race_path": null,
+          "candidates": "Drew C. MacEwen (R); Carolina Mejia (D)",
+          "scope_kind": "local_unit",
+          "scope": "Thurston County portion only; not a district total",
+          "before": "MacEwen 15,059 · Mejia 16,723 · write-ins 37 (1,664-vote county margin for Mejia)",
+          "after": "MacEwen 15,059 · Mejia 16,723 · write-ins 37 (1,664-vote county margin for Mejia)",
+          "change": "The county recount confirmed its prior result and the county board certified the amended abstract.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.thurstoncountywa.gov/media/36120",
+          "title": "Mandatory machine recount amendment to certification",
+          "publisher": "Thurston County Canvassing Board",
+          "version": "Signed December 2, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-31T00:04:08Z"
+        },
+        {
+          "url": "https://www.thurstoncountywa.gov/media/36015",
+          "title": "Original official general-election results and certification",
+          "publisher": "Thurston County Canvassing Board",
+          "version": "Signed November 24, 2026",
+          "sha256": null,
+          "checked_at": "2026-12-31T00:04:08Z"
+        },
+        {
+          "url": "https://www.thurstoncountywa.gov/departments/auditor/elections/November-3-General-Election",
+          "title": "County general-election records",
+          "publisher": "Thurston County Auditor",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-31T00:04:08Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": "2026-12-02",
+        "certified": "2026-12-02",
+        "printed": null,
+        "first_observed": "2026-12-29",
+        "last_checked": "2026-12-31T00:04:08Z"
+      },
+      "caveats": [
+        "The amendment states the county certification date, not a separate publication date. This county document does not certify the full multi-county district."
+      ]
+    },
+    {
+      "id": "WA-2026-12-07-senate-35-kitsap-recount",
+      "state": "WA",
+      "kind": "completed_recount",
+      "status": "Completed Kitsap County machine recount; unofficial as a post-recount certification has not been verified",
+      "authority": "Kitsap County Auditor / Elections",
+      "group_title": "Washington · Senate District 35 Kitsap County recount",
+      "summary": "The county archive links the December 7 report as the completed Legislative District 35 Senate recount, identifying that contest as the only race recounted. Its candidate totals and write-ins match the original county report.",
+      "contests": [
+        {
+          "contest": "Washington Senate Legislative District 35",
+          "coverage": "State legislature, covered at chamber level",
+          "race_path": null,
+          "candidates": "Drew C. MacEwen (R); Carolina Mejia (D)",
+          "scope_kind": "local_unit",
+          "scope": "Kitsap County portion only; not a district total",
+          "before": "MacEwen 8,765 · Mejia 7,631 · write-ins 29 (1,134-vote county margin for MacEwen)",
+          "after": "MacEwen 8,765 · Mejia 7,631 · write-ins 29 (1,134-vote county margin for MacEwen)",
+          "change": "The county's completed recount report confirms the prior county totals. The report is labeled official, but a separately signed recount certification was not verified.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.kitsap.gov/auditor/Documents/Recount%20results%20GE%201126.html",
+          "title": "Completed recount cumulative results",
+          "publisher": "Kitsap County Elections",
+          "version": "Generated December 7, 2026, 1:00 p.m.",
+          "sha256": null,
+          "checked_at": "2026-12-31T00:04:08Z"
+        },
+        {
+          "url": "https://kitsap.gov/auditor/Documents/results.html",
+          "title": "Original official cumulative results",
+          "publisher": "Kitsap County Elections",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-31T00:04:08Z"
+        },
+        {
+          "url": "https://kitsap.gov/auditor/Pages/ElectionArchives.aspx",
+          "title": "County election results archive",
+          "publisher": "Kitsap County Auditor",
+          "version": null,
+          "sha256": null,
+          "checked_at": "2026-12-31T00:04:08Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": null,
+        "certified": null,
+        "printed": "December 7, 2026, 1:00 p.m.",
+        "first_observed": "2026-12-29",
+        "last_checked": "2026-12-31T00:04:08Z"
+      },
+      "caveats": [
+        "Publication and completion dates are not stated; December 7 is the report generation date, not an inferred certification date. The county archive explicitly identifies the report as recount results."
+      ]
+    },
+    {
+      "id": "AK-2026-12-01-house-29-recount",
+      "state": "AK",
+      "kind": "completed_recount",
+      "status": "Completed district recount with unofficial totals pending verification of amended certification",
+      "authority": "Alaska Division of Elections",
+      "summary": "The December 1 ranked-choice recount tabulation narrowed Gerald \"Garret\" Nelson's final-round lead over Steve Menard from four votes to three. The winner did not change.",
+      "contests": [
+        {
+          "contest": "Alaska House District 29",
+          "coverage": "State legislative chamber coverage",
+          "race_path": null,
+          "candidates": "Gerald \"Garret\" Nelson; Steve Menard; Kimberly Slone; Jessica I. Kusner-Kalarchik",
+          "scope_kind": "full_contest",
+          "scope": "Full district contest",
+          "before": "Final RCV round: Nelson 3,135; Menard 3,131 (4-vote margin). First round: Nelson 2,880; Slone 1,704; Kusner-Kalarchik 1,041; Menard 2,834.",
+          "after": "Final RCV round: Nelson 3,135; Menard 3,132 (3-vote margin). First round: Nelson 2,880; Slone 1,705; Kusner-Kalarchik 1,042; Menard 2,834.",
+          "change": "Original official ranked-choice report to completed recount with unofficial results: the final-round margin narrowed by one vote.",
+          "coverage_path": "/down-ballot/legislatures/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.elections.alaska.gov/enr/26GENR/results/RCV-HD29%20Recount.pdf",
+          "title": "House District 29 ranked-choice recount detailed report",
+          "publisher": "Alaska Division of Elections",
+          "version": "December 1, 2026 recount tabulation",
+          "sha256": null,
+          "checked_at": "2026-12-31T00:08:10Z"
+        },
+        {
+          "url": "https://www.elections.alaska.gov/enr/26GENR/results/RCV-HD29.pdf",
+          "title": "Original House District 29 ranked-choice detailed report",
+          "publisher": "Alaska Division of Elections",
+          "version": "November 23, 2026 official results",
+          "sha256": null,
+          "checked_at": "2026-12-31T00:08:10Z"
+        }
+      ],
+      "dates": {
+        "published": null,
+        "effective": "2026-12-01",
+        "certified": null,
+        "printed": "December 1, 2026, 1:42:41 p.m. (time zone not stated)",
+        "first_observed": null,
+        "last_checked": "2026-12-31T00:08:10Z"
+      },
+      "caveats": [
+        "December 1 is the report's tabulation date; the document does not state a separate publication or recount completion date. No amended certification has been verified.",
+        "The record was rechecked for this release on December 30, 2026; the original web publication date is not stated."
       ]
     }
   ]

@@ -211,3 +211,28 @@ test('December 28 reconciliation preserves proclamation, recount and local scope
   assert.equal(find('MN-2026-12-14-senate-4-recanvass').contests[0].after, null);
   assert.ok(problemsFor({ ...base(), kind: 'official_proclamation', ...withDates({ certified: '2026-11-10' }) }).some(p => /only a certification event/.test(p)));
 });
+
+test('December 30 reconciliation retains certification boundaries and recount margins', () => {
+  const find = id => events.find(e => e.id === id);
+  const mo = find('MO-2026-12-15-house-69-recount-certification');
+  assert.equal(mo.dates.certified, '2026-12-15');
+  assert.match(mo.contests[0].after, /60-vote margin/);
+  const al = find('AL-2026-12-10-senate-10-recount-certification');
+  assert.equal(al.dates.certified, '2026-12-10');
+  assert.match(al.contests[0].after, /68-vote margin/);
+  const ak = find('AK-2026-12-01-house-29-recount');
+  assert.equal(ak.dates.certified, null);
+  assert.match(ak.status, /unofficial/);
+  assert.match(ak.contests[0].after, /3-vote margin/);
+  const wa = find('WA-2026-12-03-state-canvass-certification');
+  assert.equal(wa.dates.certified, '2026-12-03');
+  assert.match(wa.contests.find(c => c.contest === 'Washington Senate Legislative District 35').after, /279-vote margin/);
+  const thurston = find('WA-2026-12-02-senate-35-thurston-recount-certification');
+  const kitsap = find('WA-2026-12-07-senate-35-kitsap-recount');
+  assert.equal(thurston.kind, 'local_certification');
+  assert.equal(thurston.contests[0].scope_kind, 'local_unit');
+  assert.equal(kitsap.kind, 'completed_recount');
+  assert.equal(kitsap.dates.certified, null);
+  assert.equal(kitsap.contests[0].scope_kind, 'local_unit');
+  assert.equal(kitsap.contests[0].after, kitsap.contests[0].before);
+});
